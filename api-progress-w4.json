@@ -930,6 +930,12 @@
    "url": "https://drive.google.com/drive/folders/1uOMY0vlzXk51AmXE95CBhAE7OGyDhYXz",
    "attempts": 2,
    "status": "failed"
+  },
+  {
+   "id": 536,
+   "name": "GBP (Google Business Profile) Verification Method",
+   "url": "https://drive.google.com/drive/folders/1mf15v3kYzbRblOUhAefzGVYT8G8lqzHt",
+   "attempts": 1
   }
  ]
 }
