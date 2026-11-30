@@ -930,6 +930,12 @@
    "url": "https://drive.google.com/drive/folders/1I9RbFLOfbVXL1gV5b4U7gsQTUVAp-ZEP",
    "attempts": 2,
    "status": "failed"
+  },
+  {
+   "id": 533,
+   "name": "AWS Certified Developer - Associate",
+   "url": "https://drive.google.com/drive/folders/1yIxSp9wK55POrIpq5BDSMSYgSLjEKM_8",
+   "attempts": 1
   }
  ]
 }
