@@ -935,7 +935,8 @@
    "id": 533,
    "name": "AWS Certified Developer - Associate",
    "url": "https://drive.google.com/drive/folders/1yIxSp9wK55POrIpq5BDSMSYgSLjEKM_8",
-   "attempts": 1
+   "attempts": 1,
+   "status": "failed"
   }
  ]
 }
