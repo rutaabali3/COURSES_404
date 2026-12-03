@@ -3683,6 +3683,15 @@
    "status": "done"
   },
   {
+   "id": 527,
+   "name": "Mastering Custom Chatbots with Assistants API and Voiceflow - Google Drive",
+   "url": "https://drive.google.com/drive/folders/1i4b4n0TDfjVD6AQDHhe1TaMsowX826_1",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1i4b4n0TDfjVD6AQDHhe1TaMsowX826_1",
+   "assets": 32
+  },
+  {
    "id": 528,
    "name": "Python 37 - Programming Language Basics",
    "url": "https://drive.google.com/drive/folders/1_-vrer9JgLVEYHEsWdeGmuFGUVCDMbwH",
@@ -3702,6 +3711,15 @@
    "url": "https://drive.google.com/drive/folders/1bl2FX2mlB2_0G_plj_zT036P1Gooj_Oe",
    "attempts": 2,
    "status": "failed"
+  },
+  {
+   "id": 531,
+   "name": "Revit Expert for Experienced BIM Modelers and Coordinators",
+   "url": "https://drive.google.com/drive/folders/1abLEcun7FH37nRvhVQDqCXlJf2fJ_sEJ",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1abLEcun7FH37nRvhVQDqCXlJf2fJ_sEJ",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1abLEcun7FH37nRvhVQDqCXlJf2fJ_sEJ (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 532,
@@ -3725,6 +3743,15 @@
    "status": "failed"
   },
   {
+   "id": 535,
+   "name": "AI for Bloggers SEO, Content Writing & Optimization",
+   "url": "https://drive.google.com/drive/folders/1NLhPGCxQPQqBl5ndUWlE6LhwWH1g04LP",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1NLhPGCxQPQqBl5ndUWlE6LhwWH1g04LP",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1NLhPGCxQPQqBl5ndUWlE6LhwWH1g04LP (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
    "id": 536,
    "name": "GBP (Google Business Profile) Verification Method",
    "url": "https://drive.google.com/drive/folders/1mf15v3kYzbRblOUhAefzGVYT8G8lqzHt",
@@ -3744,6 +3771,15 @@
    "url": "https://drive.google.com/drive/folders/1hNXw_914gqAMpoT8zOM0D1MyjVkfRCfi",
    "attempts": 1,
    "status": "done"
+  },
+  {
+   "id": 539,
+   "name": "eCommerce Website",
+   "url": "https://drive.google.com/drive/folders/1Qeywf8HZx_rkw_rJgDIVVpoi_Qks1rc3",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1Qeywf8HZx_rkw_rJgDIVVpoi_Qks1rc3",
+   "last_error": "incomplete_download (1/3 failed)"
   },
   {
    "id": 540,
