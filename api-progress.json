@@ -4,43 +4,55 @@
    "id": 1,
    "name": "🎉 YouTube Automation Course By Huzaifa ❤",
    "url": "https://drive.google.com/drive/folders/1VblPCD09WWpM9rjGZ1oWphf19M2WMQGq",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1VblPCD09WWpM9rjGZ1oWphf19M2WMQGq",
+   "assets": 8
   },
   {
    "id": 2,
    "name": "✨ Demand Curve - Your Startup's Growth Operating System 😎",
    "url": "https://drive.google.com/drive/folders/1ZpE5J5nye5MYIAleW0hzPS_7mBEkbIl6",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1ZpE5J5nye5MYIAleW0hzPS_7mBEkbIl6",
+   "last_error": "incomplete_download (290/663 failed)"
   },
   {
    "id": 3,
    "name": "🌟 Maria Wendt - I Love Money And Money Loves Me 📚",
    "url": "https://drive.google.com/drive/folders/1vNr7M6xJRLcUbp4xVYRBhHTiKnD6d8nK",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1vNr7M6xJRLcUbp4xVYRBhHTiKnD6d8nK",
+   "last_error": "incomplete_download (7/107 failed)"
   },
   {
    "id": 4,
    "name": "💎 Dan Henry – Get Clients University Monthly Live Workshop 🎀",
    "url": "https://drive.google.com/drive/folders/1pkj29ptzXuSIvyiE-DkQlnk_BwIEc4dX",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1pkj29ptzXuSIvyiE-DkQlnk_BwIEc4dX",
+   "last_error": "incomplete_download (27/169 failed)"
   },
   {
    "id": 5,
    "name": "🌈 Adi Singh — Davinci Resolve Video Editing Masterclass 🦋",
    "url": "https://drive.google.com/drive/folders/19VqFZ1iATm9fXmxwP6yUu8cKQ48r70aU",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-19VqFZ1iATm9fXmxwP6yUu8cKQ48r70aU",
+   "assets": 48
   },
   {
    "id": 6,
    "name": "🍀 0xFramer — AI Cartoon Hero Creation Course 🔖",
    "url": "https://drive.google.com/drive/folders/1LhUKs4cUmsMvSmZLgbIrOQowcsuk0Jzx",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1LhUKs4cUmsMvSmZLgbIrOQowcsuk0Jzx",
+   "assets": 16
   },
   {
    "id": 7,
@@ -53,50 +65,64 @@
    "id": 8,
    "name": "🎈 AI for Marketing – Growth School 🌜",
    "url": "https://drive.google.com/drive/folders/1vkVXhWmCq4Nu2UYP_j95UBKkmu1NqV-1",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1vkVXhWmCq4Nu2UYP_j95UBKkmu1NqV-1",
+   "assets": 13
   },
   {
    "id": 9,
    "name": "🌹 Amazon & Ai Passive Income Strategy 🎶",
    "url": "https://drive.google.com/drive/folders/1iuageSFVr5iR5WSC_JNxDibC8c5xv7Zr",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1iuageSFVr5iR5WSC_JNxDibC8c5xv7Zr",
+   "assets": 87
   },
   {
    "id": 10,
    "name": "⚡ TikTok Automation Batch 19 By Mohsin Ali 🤖",
    "url": "https://drive.google.com/drive/folders/1JMsO0t7y2KigBRtJdp2SjJpPBM-Z4M0_",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1JMsO0t7y2KigBRtJdp2SjJpPBM-Z4M0_",
+   "last_error": "incomplete_download (80/287 failed)"
   },
   {
    "id": 11,
    "name": "🎉 Iman Gadzhi – Pathway to Profit's ❤",
    "url": "https://drive.google.com/drive/folders/1rWo4UV1UP6Qzz1pwV0IdX0qGUaDAbpFG",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1rWo4UV1UP6Qzz1pwV0IdX0qGUaDAbpFG",
+   "last_error": "incomplete_download (1/82 failed)"
   },
   {
    "id": 12,
    "name": "✨ How To Earn $10k/month from Facebook Monetization 😎",
    "url": "https://drive.google.com/drive/folders/137Uj476VhG8RztkBMmmimyGtiJBtROCM",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-137Uj476VhG8RztkBMmmimyGtiJBtROCM",
+   "last_error": "no_videos_found"
   },
   {
    "id": 13,
    "name": "🌟 Ai & Digital Marketing Training In Pakistan 📚",
    "url": "https://drive.google.com/drive/folders/1V5_sZcK8x6qZpZq6537scOuISNeqlXa4",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1V5_sZcK8x6qZpZq6537scOuISNeqlXa4",
+   "assets": 39
   },
   {
    "id": 14,
    "name": "💎 Andreis Ohneisser – AI Visual's Mastery 🎀",
    "url": "https://drive.google.com/drive/folders/11Gdr0NrcUiTQY34zgC9ZLzPFY-NIIy1i",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-11Gdr0NrcUiTQY34zgC9ZLzPFY-NIIy1i",
+   "last_error": "incomplete_download (61/282 failed)"
   },
   {
    "id": 15,
@@ -109,15 +135,19 @@
    "id": 16,
    "name": "🍀 Ai Guy TikTok Monetization Course 🔖",
    "url": "https://drive.google.com/drive/folders/1eL_udKCkhVv3G7LTCY_nKYFA3GR0kiPH",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1eL_udKCkhVv3G7LTCY_nKYFA3GR0kiPH",
+   "last_error": "incomplete_processing (1 failed)"
   },
   {
    "id": 17,
    "name": "🔥 YouTube For Business - Stephanie Kase ☀️",
    "url": "https://drive.google.com/drive/folders/1aAnYS1CJlm4wPK04kmAccAsMBVV_TCHj",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1aAnYS1CJlm4wPK04kmAccAsMBVV_TCHj",
+   "last_error": "incomplete_download (30/269 failed)"
   },
   {
    "id": 18,
