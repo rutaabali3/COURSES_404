@@ -66,19 +66,19 @@ While the core pipeline executes within GitHub Actions runners, local static tes
 
 - **Frontend static site (`docs/`)**:
   Serve the `docs` folder locally using any local web server (e.g., `python -m http.server 8000` or `npx serve docs`).
-  Access `library.html?demo=1` to inspect the library UI with fallback sample data.
+  Access `library.html?demo=1` (and click into `course.html?demo=1`) to inspect the library and player UI with fallback sample data.
 
 - **Cloudflare Worker proxy (`cloudflare/media-proxy.js`)**:
-  Test Worker logic using Wranglers local environment if Wrangler CLI is available (`npx wrangler dev cloudflare/media-proxy.js`).
+  Test Worker logic using Wrangler's local environment if Wrangler CLI is available (`npx wrangler dev cloudflare/media-proxy.js`).
 
-- **Workflow verification**:
-  Inspect `.github/workflows/drive-to-webm.yml` using standard YAML linters or `actionlint`.
+- **Workflow and pipeline verification**:
+  Inspect `.github/workflows/drive-to-webm.yml` and `.github/workflows/cleanup-releases.yml` using YAML linters (`npx js-yaml`) or `actionlint`, and compile-check `.github/scripts/pipeline.py` with Python 3 (`python3 -m py_compile .github/scripts/pipeline.py`).
 
 ### Workflow & Pipeline Standards
 
-- **Zero Repository Storage**: The main branch must never accumulate binary video data. All output files must be directed to GitHub Releases or workflow artifacts.
-- **Worker Matrix Isolation**: Modifications to worker sharding or progress tracking files (`api-progress-w*.json`) must maintain atomicity across parallel workers to prevent course collision.
-- **Encryption Security**: AES-256 CTR encryption routines must remain compatible across OpenSSL CLI tools and browser WebCrypto API implementations.
+- **Zero Repository Storage**: The main branch must never accumulate binary video data. All output files must be directed to GitHub Releases or short-lived workflow artifacts (`plan-meta`, `result-*`).
+- **Single-Writer Queue State**: Progress tracking uses unified `api-progress.json` (replacing legacy `api-progress-w*.json` shards). Only `finalize` (in `drive-to-webm.yml`) and `cleanup-releases` (in `cleanup-releases.yml`) mutate and commit `api-progress.json`, preventing race conditions across concurrent `process-course` runners.
+- **Encryption Security**: AES-256-CTR encryption routines must remain compatible across OpenSSL CLI tools and browser WebCrypto API implementations (`600,000` PBKDF2 SHA-256 iterations).
 
 ---
 

@@ -1,9 +1,9 @@
 # DRIVE TO WEBM AUTOMATED ENCRYPTED VIDEO PIPELINE
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pipeline-Self--Feeding-blue?style=for-the-badge&logo=githubactions" alt="Pipeline Self Feeding" />
+  <img src="https://img.shields.io/badge/Pipeline-Parallel%20Fan--Out-blue?style=for-the-badge&logo=githubactions" alt="Pipeline Parallel Fan-Out" />
   <img src="https://img.shields.io/badge/Encryption-AES--256--CTR-red?style=for-the-badge&logo=openssl" alt="Encryption AES-256-CTR" />
-  <img src="https://img.shields.io/badge/Codec-VP9%20%2B%20Opus-green?style=for-the-badge&logo=ffmpeg" alt="Codec VP9 + Opus" />
+  <img src="https://img.shields.io/badge/Format-MP4%20%2B%20WebM-green?style=for-the-badge&logo=ffmpeg" alt="Format MP4 and WebM" />
   <img src="https://img.shields.io/badge/Decryption-Client--Side%20WebCrypto-orange?style=for-the-badge&logo=javascript" alt="Decryption WebCrypto" />
   <img src="https://img.shields.io/badge/Storage-Zero--Repo%20Footprint-purple?style=for-the-badge" alt="Storage Zero Repo Footprint" />
 </p>
@@ -12,41 +12,41 @@
 
 ## OVERVIEW
 
-This repository implements a fully automated, zero-repository-storage, end-to-end video ingestion, encoding, encryption, and delivery pipeline.
+This repository implements an automated, zero-repository-storage, end-to-end course video ingestion, processing, encryption, and delivery pipeline.
 
-The repository functions strictly as an **orchestration job queue**. Automated GitHub Actions workflows run every 2 hours (or on manual push/dispatch), executing a coordinator `plan` job that deduplicates catalog entries against `api-progress.json` and live GitHub Releases, fanning out up to **12 parallel course runners** (`BATCH_SIZE: 15` per run), verifying complete Google Drive downloads, stream-copying or fast-transcoding videos, encrypting with AES-256-CTR, and atomically publishing releases only after all files succeed.
+Git itself acts only as an **orchestration queue and static frontend host**. Scheduled every 2 hours (`17 */2 * * *`), GitHub Actions runs a 3-stage pipeline built on [pipeline.py](.github/scripts/pipeline.py):
 
-A zero-framework, static web application hosted on GitHub Pages or Vercel dynamically renders the library. Visitors decrypt and stream content locally in their browsers using the Web Crypto API without requiring accounts or logins.
+1. **`plan`** fetches the catalog API (`COURSE_API`), manual `links.txt`, `api-progress.json`, and live GitHub Releases, deduplicates across all sources, and slices up to `BATCH_SIZE` (`15`) unique courses into a matrix (`12` runs/day x `15` = up to `180` course attempts/day, comfortably processing `50+` courses/day).
+2. **`process-course`** fans out up to `12` parallel Ubuntu runners (1 course per runner, `120` minute timeout). Each runner downloads the full Google Drive folder or file, skips non-video companion documents during fallback salvage, verifies 100% of required videos succeeded, stream-copies or fast-encodes up to `VIDEO_WORKERS` (`3`) videos concurrently, encrypts with AES-256-CTR, uploads to a **draft** release (`drive-<drive_id>`), and publishes the release **only when every asset verifies clean**.
+3. **`finalize`** deploys the optional Cloudflare Worker proxy, refreshes `docs/` site configuration and SEO files, merges all worker result artifacts into unified `api-progress.json`, prunes completed manual links from `links.txt`, and pushes a single atomic commit to `main`.
+
+Visitors browse and stream courses directly from `docs/` via GitHub Pages or Vercel, where the W3C Web Crypto API decrypts `.mp4.enc` and `.webm.enc` assets client-side inside the browser.
 
 ---
 
-## INTERACTIVE NAVIGATION
+## NAVIGATION
 
 <details open>
 <summary><b>Click to expand Table of Contents</b></summary>
 
 1. [Key Features](#key-features)
 2. [Architecture Overview](#architecture-overview)
-3. [File System Map](#file-system-map)
-4. [Step-by-Step Deployment Runbook](#step-by-step-deployment-runbook)
-   - [Step 1: Create Repository](#step-1--create-the-repository)
-   - [Step 2: Push Source Files](#step-2--push-the-source-files)
-   - [Step 3: Configure Repository Secrets](#step-3--configure-required-secrets)
-   - [Step 4: Execute Workflow](#step-4--execute-the-workflow)
-   - [Step 5: Verification Checkpoints](#step-5--verification-checkpoints)
-   - [Step 6: Optional Media Proxy Setup](#step-6--optional-cloudflare-worker-media-proxy)
-5. [Parallel Worker & Auto-Feed Queue Architecture](#parallel-worker--auto-feed-queue-architecture)
-6. [3-Layer Ingestion & Download Engine](#3-layer-ingestion--download-engine)
-7. [Transcoding & Stream Probe Matrix](#transcoding--stream-probe-matrix)
-8. [AES-256 Cryptographic Architecture](#aes-256-cryptographic-architecture)
-9. [Multi-Platform Hosting & Deployment](#multi-platform-hosting--deployment)
-   - [GitHub Pages](#github-pages)
-   - [Vercel Hosting](#hosting-the-site-on-vercel)
-   - [Private Repository Operations](#private-repository-mode)
-10. [Configuration Reference & Performance Tuning](#configuration-reference--performance-tuning)
-11. [SEO & Search Console Playbook](#seo--search-console-playbook)
-12. [Interactive Troubleshooting Guide](#interactive-troubleshooting-guide)
-13. [Contributing & Licensing](#contributing--licensing)
+3. [How the Pipeline Works](#how-the-pipeline-works)
+   - [Stage 1: Planning & Cross-Catalog Deduplication (`plan`)](#stage-1-planning--cross-catalog-deduplication-plan)
+   - [Stage 2: 3-Layer Download & Completeness Gate (`process-course`)](#stage-2-3-layer-download--completeness-gate-process-course)
+   - [Stage 3: Probe, Fast Remux / Transcode & Size Cap](#stage-3-probe-fast-remux--transcode--size-cap)
+   - [Stage 4: AES-256 Encryption & Atomic Draft-to-Publish](#stage-4-aes-256-encryption--atomic-draft-to-publish)
+   - [Stage 5: Single-Commit State & Site Finalization (`finalize`)](#stage-5-single-commit-state--site-finalization-finalize)
+   - [Release Audit, Cleanup & Re-Queuing (`cleanup-releases.yml`)](#release-audit-cleanup--re-queuing-cleanup-releasesyml)
+   - [Static Frontend & WebCrypto Playback (`docs/`)](#static-frontend--webcrypto-playback-docs)
+4. [File System Map](#file-system-map)
+5. [Step-by-Step Deployment Runbook](#step-by-step-deployment-runbook)
+6. [Multi-Platform Hosting & Private Mode](#multi-platform-hosting--private-mode)
+7. [Configuration Reference](#configuration-reference)
+8. [SEO & Search Console Setup](#seo--search-console-setup)
+9. [Troubleshooting Guide](#troubleshooting-guide)
+10. [Course Sources & Community Channels](#course-sources--community-channels)
+11. [Contributing & Licensing](#contributing--licensing)
 
 </details>
 
@@ -54,396 +54,339 @@ A zero-framework, static web application hosted on GitHub Pages or Vercel dynami
 
 ## KEY FEATURES
 
-- **Zero Storage Repository Footprint**: Git history remains clean (~40 KB) regardless of how many gigabytes or terabytes of course footage are processed. All assets reside on GitHub Releases.
-- **High-Throughput Parallel Fan-Out**: Coordinator `plan` job deduplicates courses and fans out up to 12 concurrent runners (`BATCH_SIZE: 15` every 2 hours), processing 50+ courses per day under public action minutes.
-- **Atomic Release Publishing**: Courses upload to draft releases and are published only after 100% of folder files download cleanly, convert, encrypt, and verify on GitHub.
-- **Cross-Catalog Deduplication**: Deduplicates by course ID, Google Drive folder/file ID, and normalized title across `api-progress.json` and live GitHub Releases.
-- **Fast Remux & Transcode**: Stream-copies compatible H.264/AAC MP4 and WebM files in under a second per file, falling back to fast H.264 (or VP9 in `webm` mode) when transcoding is needed.
-- **Client-Side Cryptography**: Videos are encrypted via OpenSSL using AES-256-CTR with PBKDF2 key derivation (600,000 iterations). Raw release download links only deliver binary ciphertext (`.mp4.enc` or `.webm.enc`).
-- **In-Browser Decryption**: Zero-login web viewer decrypts media on-the-fly using the W3C Web Crypto API. Optional Cloudflare Worker proxy provides range request CORS streaming.
+- **Zero Storage Repository Footprint**: Git stores workflows, static `docs/` assets, `links.txt`, and unified `api-progress.json`. Binary media lives exclusively on GitHub Releases.
+- **High-Throughput Parallel Fan-Out**: `plan` dispatches up to `12` concurrent `process-course` runners (`BATCH_SIZE: 15` every 2 hours), handling 50+ courses per day without runner collisions.
+- **Atomic Zero-Partial-Release Gate**: Courses upload to draft `drive-<drive_id>` releases and publish only if 100% of required videos download, transcode, encrypt, and upload intact. Incomplete runs delete their draft and record `failed` for retry.
+- **Cross-Catalog Deduplication**: Deduplicates by numeric course `id`, Google Drive folder/file `drive_id`, and normalized course title across `api-progress.json` and live published GitHub Releases.
+- **Instant Stream-Copy + Fast Transcode**: In `OUTPUT_FORMAT: auto` (default), compatible H.264/AAC MP4 and VP8/VP9/AV1 WebM files stream-copy without re-encoding; incompatible codecs fast-transcode via `libx264` (`-preset veryfast -crf 24`), and assets over `1950 MiB` auto-shrink to fit GitHub's `2 GiB` release asset limit.
+- **Automated Release Cleanup & Re-Queuing**: Dedicated [cleanup-releases.yml](.github/workflows/cleanup-releases.yml) workflow audits Releases with a `dry_run` preview, purges drafts/incomplete/duplicate releases, and resets affected courses to `pending_requeue`.
+- **Zero-Login WebCrypto Playback**: Both `.mp4.enc` and `.webm.enc` assets decrypt in the browser using PBKDF2 SHA-256 (`600,000` iterations) + AES-256-CTR, with optional HTTP Byte-Range CORS streaming via Cloudflare Workers.
 
 ---
 
 ## ARCHITECTURE OVERVIEW
 
 ```
-                        AUTOMATED SOURCE INGESTION
-          +----------------------------------------------------+
-          |  Course Catalog API  |  links.txt Manual Ingestion  |
-          +-------------------------+--------------------------+
-                                    |
-                                    v
-                 +--------------------------------------+
-                 | GitHub Actions Worker Matrix (x4)    |
-                 +--------------------------------------+
-                                    |
-            +-----------------------+-----------------------+
-            |                       |                       |
-            v                       v                       v
-     [Layer 1: gdown]     [Layer 2: Direct Curl]   [Layer 3: Salvage]
-            |                       |                       |
-            +-----------------------+-----------------------+
-                                    |
-                                    v
-                 +--------------------------------------+
-                 | Stream Ingestion Probe (ffprobe)     |
-                 | Discard Non-Video / Invalid Codecs   |
-                 +--------------------------------------+
-                                    |
-                                    v
-                 +--------------------------------------+
-                 | Transcode Engine (ffmpeg VP9 + Opus) |
-                 +--------------------------------------+
-                                    |
-                                    v
-                 +--------------------------------------+
-                 | AES-256-CTR Encrypt (PBKDF2 SHA-256) |
-                 +--------------------------------------+
-                                    |
-            +-----------------------+-----------------------+
-            |                                               |
-            v                                               v
-  +-------------------+                           +-------------------+
-  | GitHub Release    |                           | Workflow Artifact |
-  | Tag: webm-<run>-w*|                           | 90-Day Retention  |
-  +---------+---------+                           +-------------------+
-            |
-            | (Encrypted Stream / WebCrypto Decryption)
-            v
-  +-------------------------------------------------------------------+
-  | Public Static Web Site (docs/) hosted on GitHub Pages / Vercel    |
-  | Decrypts & Streams WebM Videos directly in Visitor Browser        |
-  +-------------------------------------------------------------------+
+               CATALOG API (`COURSE_API`) + `links.txt` + `api-progress.json`
+                                             |
+                                             v
+                   +----------------------------------------------------+
+                   | Stage 1: `plan` (ubuntu-latest, 10m timeout)       |
+                   | Deduplicate ID, drive_id, title vs live Releases   |
+                   | Output matrix of up to `BATCH_SIZE` (15) courses   |
+                   +-------------------------+--------------------------+
+                                             |
+                                             v
+             +--------------------------------------------------------------+
+             | Stage 2: `process-course` matrix (up to 12 parallel, 120m)   |
+             +--------------------------------------------------------------+
+             | 1. Download (gdown -> per-file video salvage + form curl)    |
+             | 2. Gate: abort immediately if ANY required video fails       |
+             | 3. `ffprobe` filter + stream-copy MP4/WebM or fast libx264   |
+             | 4. Auto-shrink files > 1950 MiB; encrypt AES-256-CTR         |
+             | 5. Upload to DRAFT `drive-<drive_id>`, verify count, publish |
+             |    (delete draft & tag cleanly if any asset fails)           |
+             +---------------+------------------------------+---------------+
+                             |                              |
+                             v                              v
+         +-----------------------------------+  +----------------------------------+
+         | GitHub Release (`drive-<id>`)     |  | Stage 3: `finalize` (15m)        |
+         | Complete AES-256 `.mp4/.webm.enc` |  | Deploy CF Worker -> docs/proxy   |
+         | Up to 2 GiB per encrypted asset   |  | Update auth/site-config/SEO      |
+         +-------------------+---------------+  | Merge `result-*` -> 1 commit     |
+                             |                  +----------------------------------+
+                             | (GitHub Releases API + optional Cloudflare Range Proxy)
+                             v
+         +------------------------------------------------------------------+
+         | Static Frontend (`docs/` on GitHub Pages or Vercel)              |
+         | `index.html` -> `library.html` -> `course.html` +                |
+         | `player-engine.js` (WebCrypto AES-256-CTR decrypt + playback)    |
+         +------------------------------------------------------------------+
+
+   Maintenance: `.github/workflows/cleanup-releases.yml` (manual `workflow_dispatch`)
+     Audit -> purge drafts/incomplete/duplicates -> re-queue into `api-progress.json`
 ```
+
+See [DIAGRAM.md](DIAGRAM.md) for detailed flow and lifecycle diagrams.
 
 ---
 
-## Course Sources & Community Channels
+## HOW THE PIPELINE WORKS
 
-Courses in this library are drafted and curated from the following official sources and community channels:
+### Stage 1: Planning & Cross-Catalog Deduplication (`plan`)
 
-- **Primary Website / Catalog**: [https://ahm7xmakki.com/courses](https://ahm7xmakki.com/courses)
-- **WhatsApp Channel — AHM₇ Tech**: [https://whatsapp.com/channel/0029VaOqbIr2P59sgcIri51d](https://whatsapp.com/channel/0029VaOqbIr2P59sgcIri51d)
-- **WhatsApp Channel — Muhmmad Makki**: [https://whatsapp.com/channel/0029Vb901QrFy724Izy9Wn0m](https://whatsapp.com/channel/0029Vb901QrFy724Izy9Wn0m)
-- **WhatsApp Channel — AHM₇ Courses**: [https://whatsapp.com/channel/0029VaeW5vf05MUaVgitg30e](https://whatsapp.com/channel/0029VaeW5vf05MUaVgitg30e)
-- **WhatsApp Channel — UDEMY 📚 𝘼𝙃𝙈₇**: [https://whatsapp.com/channel/0029Var82nZCxoAskPVlhM2T](https://whatsapp.com/channel/0029Var82nZCxoAskPVlhM2T)
+The `plan` job invokes `pipeline.py plan` and builds a collision-free matrix before any runner starts:
+
+1. **Unified Progress State**: Loads `api-progress.json` (migrating any legacy `api-progress-w*.json` files automatically).
+2. **Duplicate Exclusion Sets**: Builds skip sets for:
+   - Courses already `done` or `duplicate` in `api-progress.json`.
+   - Courses that reached `attempts >= MAX_ATTEMPTS` (`2` by default) while `status == "failed"`.
+   - All live, non-draft GitHub Releases with at least one `.mp4.enc` or `.webm.enc` asset (matching `drive-<drive_id>` tag IDs and `normalize_title()` strings).
+3. **Priority Queueing**:
+   - Manual Google Drive URLs in `links.txt` are queued first (deduplicated against live `drive_id` values).
+   - Remote catalog courses from `COURSE_API` fill the remaining slots up to `BATCH_SIZE` (`15`).
+   - Catalog entries whose `drive_id`, normalized title, exhausted Drive ID, or batch entry collide with existing items are logged in `plan-meta.json` so `finalize` marks them `"duplicate"` in `api-progress.json`.
+4. **Short-Circuit**: If `batch` is empty, `has_workers` is `false` so zero runner containers are spun up (`finalize` still runs if duplicate cleanup or manual `links.txt` pruning is needed).
+
+### Stage 2: 3-Layer Download & Completeness Gate (`process-course`)
+
+Up to `12` courses execute concurrently (`fail-fast: false`, `timeout-minutes: 120`):
+
+1. **Layer 1 (`gdown`)**: Downloads single Drive files or full `--folder` directory trees (`1500s` timeout for folders).
+2. **Layer 2 (Per-File Folder Salvage with Non-Video Filtering)**: When a bulk `--folder` download aborts partway (for example due to a corrupt attachment, 50-file bulk warning, or rate-limited asset), the worker runs `gdown --json --folder` to enumerate all files in the Drive folder and filters out companion non-video extensions (`NON_VIDEO_SKIP_EXT`, including `.pdf`, `.txt`, `.doc`, `.docx`, `.xls`, `.xlsx`, `.ppt`, `.pptx`, `.csv`, `.md`, `.url`, `.html`, `.jpg`, `.png`, `.srt`, `.vtt`, `.json`, `.xml`, etc.). Only video/media paths are downloaded with `max_workers=2`.
+3. **Layer 3 (`curl` Cookie + Form Fallback)**: Each per-file attempt falls back from `gdown` to `curl_download_file`, targeting `drive.usercontent.google.com/download?id=...&export=download&confirm=t` with a persistent cookie jar (`-c`/`-b`) and HTML `<form>` parsing to extract Drive's hidden confirmation inputs (`uuid`, `confirm`, `at`) on large files.
+4. **Strict Completeness Gate**: If **any** required video file fails across retries (e.g., `Google Drive - Quota exceeded` 24-hour download limit or Drive `404`), or zero valid video streams are found, the runner aborts before creating a GitHub Release and writes `status: "failed"` (`incomplete_download` / `no_videos_found`) to its `result-*.json` artifact.
+
+### Stage 3: Probe, Fast Remux / Transcode & Size Cap
+
+Every downloaded file is inspected with `ffprobe -show_streams`:
+
+- **Non-Video Cleanup**: Files without a video stream, or still-image codecs (`mjpeg`, `png`, `webp`, etc.), are deleted immediately.
+- **Filename Normalization**: Path segments are normalized with `sanitize_segment()` (stripping `@Ahm7Tech` spam markers, illegal characters, and `#` so `gh release upload` never misreads `path#label` delimiters) and de-duplicated within the release so same-named lessons in different subfolders never collide.
+- **`OUTPUT_FORMAT: auto` (Default)**:
+  - **Stream-copy MP4**: H.264 (`yuv420p`, `yuvj420p`, `nv12`, or unspecified) + AAC/MP3/no-audio in MP4/MOV/M4V/3GP containers remuxes via `-c copy -movflags +faststart` in ~1 second per file.
+  - **Stream-copy WebM**: VP8/VP9/AV1 + Opus/Vorbis/no-audio in WebM containers remuxes via `-c copy`.
+  - **Fast Transcode Fallback**: Other codecs/containers transcode to browser-playable MP4 via `libx264 -preset veryfast -crf 24` + `aac` (`AUDIO_KBPS`, default `128k`).
+- **`OUTPUT_FORMAT: webm`**: Stream-copies compatible WebM or transcodes via `libvpx-vp9 -crf <VP9_CRF> -b:v 0 -deadline realtime -cpu-used 6 -row-mt 1` + `libopus`.
+- **2 GiB Release Limit Guard**: If any output video exceeds `1950 MiB` (`MAX_ASSET_BYTES`), `pipeline.py` calculates a safe target bitrate for `1800 MiB` (`TARGET_FIT_BYTES`) and re-encodes (capping width at `1280px`) so the encrypted `.enc` asset stays safely under GitHub's `2 GiB` limit.
+
+### Stage 4: AES-256 Encryption & Atomic Draft-to-Publish
+
+Videos run through `VIDEO_WORKERS` (`3` concurrent threads per runner):
+
+1. **Encryption**: Each video is encrypted via OpenSSL (`openssl enc -aes-256-ctr -pbkdf2 -iter 600000 -salt`) using `SITE_ID:SITE_PASSWORD` (refusing to run if secrets are unset). Plaintext files are deleted immediately after encryption and verified `Salted__` header check.
+2. **Draft Release Creation**: Any leftover draft for `drive-<drive_id>` is removed (if an already-published non-draft release exists for that tag, the duplicate course skips cleanly). A fresh `--draft` release is created first.
+3. **Upload & Remote Asset Verification**: Each `.mp4.enc` or `.webm.enc` asset is uploaded with retry (`upload_asset_with_retry`) using explicit `path#label` upload specs. Before publishing, the worker queries `gh release view <tag> --json assets` and verifies `len(ready_assets) == len(tasks)` (every asset in state `uploaded` with `size > 32`).
+4. **Atomic Publish or Rollback**: Only when verification passes is `--draft=false` applied with a generated file manifest table. On any processing or upload error, `gh release delete <tag> --yes --cleanup-tag` deletes the incomplete draft cleanly.
+
+### Stage 5: Single-Commit State & Site Finalization (`finalize`)
+
+Running once after all matrix workers finish (`if: always()`):
+
+1. **GitHub Pages & Cloudflare Worker Proxy**: Ensures GitHub Pages (`/docs` on `main`) is enabled on public repos; if `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` are set, deploys `cloudflare/media-proxy.js` and updates `docs/proxy.js`.
+2. **Site & SEO Files**: Writes `docs/auth.js` (`window.SITE_AUTH`), `docs/site-config.js` (`window.SITE_REPO`), `docs/sitemap.xml`, `docs/robots.txt`, and replaces `__SITE_URL__` placeholders across `docs/*.html`.
+3. **Unified State Merge**: Downloads `plan-meta` and all `result-*` artifacts, increments `attempts` and updates `api-progress.json` (`done`, `failed`, or `duplicate`; also catching any worker that crashed or timed out), removes legacy `api-progress-w*.json` shards if present, prunes completed manual URLs from `links.txt` on `push`/`schedule` runs (`--update-links`), writes a GitHub Step Summary table, and pushes one atomic commit to `main` (retrying with `git pull --rebase`).
+
+### Release Audit, Cleanup & Re-Queuing (`cleanup-releases.yml`)
+
+The manual **Cleanup Duplicate & Incomplete Releases** workflow (`pipeline.py cleanup-releases`) keeps GitHub Releases and `api-progress.json` synchronized:
+
+- **Inputs** (`Actions -> Cleanup Duplicate & Incomplete Releases -> Run workflow`):
+  - `dry_run` (default `true`): Prints full Markdown audit table to the workflow summary without deleting releases or modifying `api-progress.json`.
+  - `purge_incomplete` (default `true`): Flags draft releases (`incomplete_draft`), 0-video releases (`empty_or_0_assets`), and legacy `webm-*` releases whose body shows stale uploading text / partial download errors or whose conversion step failed.
+  - `requeue_missing` (default `true`): Resets any `done` course in `api-progress.json` that no longer matches a kept complete release (`pending_requeue`, `attempts: 0`).
+  - `requeue_failed` (default `false`): Resets `failed` entries (`attempts >= MAX_ATTEMPTS`) back to `pending_requeue` (or marks them `done` if a complete release already exists). Useful after ~24 hours when Google Drive resets temporary `Quota exceeded` blocks.
+- **Duplicate Selection Rule**: When multiple clean releases share the same normalized title, the keeper is chosen by:
+  1. Highest number of `.mp4.enc`/`.webm.enc` video assets
+  2. Largest total video byte size
+  3. Canonical `drive-*` tag preference over legacy `webm-*` tags
+  4. Newest creation timestamp
+
+All other copies are flagged `duplicate_of:<keeper_tag>` and deleted with `--cleanup-tag` when `dry_run: false`.
+
+### Static Frontend & WebCrypto Playback (`docs/`)
+
+- [library.html](docs/library.html): Fetches up to `100` pages (`MAX_PAGES = 100`, 100 releases/page) via the GitHub Releases API, filters out drafts and empty releases, normalizes/deduplicates titles via `CourseEngine`, renders cards with search/filters/progress tracking in `localStorage`, and opens courses in `course.html`.
+- [course.html](docs/course.html) & [player-engine.js](docs/player-engine.js): Parses curriculum sections from release asset names (`Folder__Lesson.mp4.enc` / `.webm.enc`), fetches ciphertext directly or via `docs/proxy.js` (supporting streaming/download progress), derives the AES-256-CTR key/counter in-browser with WebCrypto PBKDF2 (`600,000` iterations), detects `video/mp4` (`ftyp`) or `video/webm` (`1A 45 DF A3`) headers via `detectVideoFormat()`, and plays the Blob URL in HTML5 `<video>`. Supports `?demo=1` preview mode locally without secrets.
 
 ---
 
 ## FILE SYSTEM MAP
 
-<details open>
-<summary><b>Click to expand File System Directory Table</b></summary>
-
 | Path / File | Type | Purpose & Operational Function |
 | :--- | :--- | :--- |
-| `.github/workflows/drive-to-webm.yml` | Workflow | Primary 3-stage parallel pipeline (`plan` -> `process-course` matrix -> `finalize`). |
-| `.github/workflows/cleanup-releases.yml` | Workflow | Manual dry-run-first workflow to audit/remove incomplete or duplicate releases and re-queue missing courses. |
-| `.github/scripts/pipeline.py` | Script | Python orchestrator handling catalog planning, dedup, parallel download/transcode/encrypt, atomic draft-to-publish releases, and progress updates. |
-| `links.txt` | Queue Input | Queue file for manual Drive URLs. Emptied automatically upon successful run completion. |
-| `api-progress.json` | State Tracking | Unified bot-managed progress state file tracking completed, duplicate, and failed API course items. |
-| `docs/index.html` | Frontend | Landing page optimized for search engine indexing, semantic markup, structured data, and OpenGraph headers. |
-| `docs/library.html` | Frontend | Core web library app. Fetches releases, handles in-browser WebCrypto AES-256 decryption, and renders video player. |
-| `docs/auth.js` | Generated | Auto-generated unlock token script created during workflow runs. |
-| `docs/proxy.js` | Generated | Auto-generated Cloudflare Worker proxy endpoint reference file. |
-| `docs/site-config.js` | Generated | Auto-generated repository reference file enabling cross-platform static deployment (Vercel/Netlify). |
-| `docs/sitemap.xml` | SEO | Auto-updated site map file generated with public host domain. |
-| `docs/robots.txt` | SEO | Auto-updated search engine crawling instructions. |
-| `docs/assets/og-image.png` | Asset | Social preview image displayed when sharing site URLs. |
-| `cloudflare/media-proxy.js` | Serverless Worker | Cloudflare Worker source script handling CORS headers, byte-range requests, and authenticated release reading. |
-| `DIAGRAM.md` | Documentation | Plaintext ASCII structural pipeline diagram. |
-| `CONTRIBUTING.md` | Guidelines | Contribution procedures, code standards, and PR workflows. |
+| `.github/workflows/drive-to-webm.yml` | Workflow | 3-stage parallel pipeline (`plan` -> `process-course` matrix -> `finalize`), triggered on `links.txt` push, manual dispatch, and `17 */2 * * *` cron. |
+| `.github/workflows/cleanup-releases.yml` | Workflow | Manual audit, incomplete/duplicate release purge, and `api-progress.json` re-queue workflow. |
+| `.github/scripts/pipeline.py` | Script | Python orchestrator implementing `plan`, `process`, `finalize`, and `cleanup-releases`. |
+| `api-progress.json` | State Tracking | Unified catalog progress JSON tracking `done`, `pending_requeue`, `failed` (`attempts`, `last_error`), and `duplicate` entries. |
+| `links.txt` | Queue Input | Manual Google Drive URLs (one per line). Completed entries are removed automatically after `push`/`schedule` runs. |
+| `docs/index.html` | Frontend | SEO landing page with JSON-LD structured data and OpenGraph metadata. |
+| `docs/library.html` | Frontend | Course catalog browser loading published GitHub Releases (`MAX_PAGES = 100`), progress stats, and search. |
+| `docs/course.html` | Frontend | Course player UI displaying folder sections, completion toggles, decryption status, and HTML5 video playback. |
+| `docs/player-engine.js` | Frontend Lib | Shared WebCrypto AES-256-CTR decryption, `MP4`/`WebM` byte-signature detection, title normalization, and curriculum builder. |
+| `docs/theme.css` | Stylesheet | Shared layout and dark UI styling for `docs/`. |
+| `docs/auth.js` | Generated | Auto-generated site key configuration (`window.SITE_AUTH`) written by `finalize`. |
+| `docs/proxy.js` | Generated | Auto-generated Cloudflare Worker endpoint (`window.MEDIA_PROXY`) written by `finalize`. |
+| `docs/site-config.js` | Generated | Auto-generated `{ owner, repo }` config enabling deployment on external static hosts like Vercel. |
+| `docs/sitemap.xml` | SEO | Auto-generated XML sitemap populated by `finalize`. |
+| `docs/robots.txt` | SEO | Auto-generated crawler directives pointing to `sitemap.xml`. |
+| `docs/assets/og-image.png` | Asset | Social share preview image. |
+| `cloudflare/media-proxy.js` | Worker Script | Cloudflare Worker adding CORS headers, byte-range proxying, and optional private-repo `GH_TOKEN` auth. |
+| `DIAGRAM.md` | Documentation | Structural ASCII diagrams of the batch pipeline and cleanup workflow. |
+| `CONTRIBUTING.md` | Guidelines | Contributor rules, local static checks, and style guidelines. |
 | `LICENSE` | Legal | MIT Open Source License. |
-
-</details>
 
 ---
 
 ## STEP-BY-STEP DEPLOYMENT RUNBOOK
 
-Follow these steps sequentially to configure, launch, and verify your automated pipeline instance.
-
 <details>
 <summary><b>Step 1: Create the Repository</b></summary>
 
 1. Navigate to `github.com/new`.
-2. Name your repository (e.g., `courses404`).
-3. Set Visibility to **Public** (Public repos grant free unlimited GitHub Actions minutes and free GitHub Pages hosting).
-4. Leave "Add a README file" unchecked (we push custom documentation).
-5. Click **Create repository**.
+2. Name your repository (e.g., `COURSES_404`).
+3. Set Visibility to **Public** (public repositories provide free GitHub Actions minutes on standard Ubuntu runners and free GitHub Pages hosting).
+4. Leave "Add a README file" unchecked and click **Create repository**.
 
 </details>
 
 <details>
 <summary><b>Step 2: Push the Source Files</b></summary>
 
-Clone your empty repository and copy all repository contents into it:
-
 ```bash
 git clone https://github.com/YOUR_USERNAME/YOUR_REPONAME.git
 cd YOUR_REPONAME
 cp -r /path/to/source/. .
 git add -A
-git commit -m "Initialize drive-to-webm video pipeline"
+git commit -m "Initialize parallel Drive to WebM pipeline"
 git branch -M main
 git push -u origin main
 ```
-
-Verify that `README.md`, `links.txt`, `.github/`, `docs/`, and `cloudflare/` are present on GitHub.
 
 </details>
 
 <details>
 <summary><b>Step 3: Configure Required Secrets</b></summary>
 
-Define the internal cryptographic keys required for AES-256 encryption.
-
 1. Go to **Settings -> Secrets and variables -> Actions -> New repository secret**.
-2. Add `SITE_ID`: Set value to a descriptive site identifier (e.g., `courses404`).
-3. Add `SITE_PASSWORD`: Set value to a strong random passphrase (minimum 12 characters).
+2. Add `SITE_ID` (e.g., `courses404`).
+3. Add `SITE_PASSWORD` (strong passphrase, 12+ characters).
 
-*Note: Changing these values later will require re-encrypting previously published assets.*
+*Changing `SITE_ID` or `SITE_PASSWORD` later alters the PBKDF2 key for all future encryptions; previously published releases encrypted under old secrets will fail client decryption unless deleted and re-processed.*
 
 </details>
 
 <details>
-<summary><b>Step 4: Execute the Workflow</b></summary>
+<summary><b>Step 4: Execute the Pipeline</b></summary>
 
-The initial push automatically triggers the workflow. To manually trigger a run:
-1. Navigate to the **Actions** tab on GitHub.
-2. Select **Drive to WebM** from the left workflow panel.
-3. Click **Run workflow -> Run workflow**.
+`Drive to WebM` triggers automatically when `links.txt` changes on `main` or every 2 hours via cron (`17 */2 * * *`). To trigger manually:
 
-Four parallel worker runners will allocate shards, ingest content, transcode to VP9/Opus, encrypt assets, publish releases, and publish the frontend to GitHub Pages.
+1. Open the **Actions** tab on GitHub.
+2. Select **Drive to WebM**.
+3. Click **Run workflow**, optionally overriding `batch_size` (default `15`) or `output_format` (`auto` or `webm`), then click **Run workflow**.
+
+Up to `12` `process-course` runners will process the selected batch in parallel, followed by `finalize`.
 
 </details>
 
 <details>
 <summary><b>Step 5: Verification Checkpoints</b></summary>
 
-Confirm system health by verifying each checkpoint item below:
-
 | Verification Target | Expected Result |
 | :--- | :--- |
-| Actions Workflow Run | All 4 worker jobs display green checkmarks [SUCCESS] |
-| Site Home (`/YOUR_REPONAME/`) | Landing page loads successfully |
-| Site Library (`/YOUR_REPONAME/library.html`) | Library interface loads course list without authentication prompts |
-| Site Sitemap (`/YOUR_REPONAME/sitemap.xml`) | Sitemap contains full public domain URL |
-| Releases Page | Release tag `webm-<run>-w*` exists containing `.webm.enc` assets |
-| Repository Queue | `links.txt` is emptied and committed by bot runner |
+| Actions Workflow Run | `plan`, all scheduled `process-course` jobs, and `finalize` show green checkmarks |
+| Releases Page | Complete courses publish under `drive-<drive_id>` tags containing `.mp4.enc` / `.webm.enc` assets with `0` leftover drafts |
+| Repository State | `api-progress.json` updates in a single `finalize` commit (`links.txt` prunes completed URLs on push/schedule runs) |
+| Site Library (`docs/library.html`) | Loads published releases without login prompts and links each card to `course.html?id=...` |
+| Sitemap (`docs/sitemap.xml`) | Contains your public repository Pages URL |
 
 </details>
 
 <details>
 <summary><b>Step 6: Optional Cloudflare Worker Media Proxy</b></summary>
 
-Enabling the Cloudflare media proxy allows instant in-browser HTTP byte-range video streaming rather than full file pre-download.
-
-1. Create a free Cloudflare account at `dash.cloudflare.com`.
-2. Retrieve your **Account ID** from the Cloudflare dashboard sidebar.
-3. Create an API token under **My Profile -> API Tokens -> Create Token -> Edit Cloudflare Workers**.
-4. In GitHub Secrets, set `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN`.
-5. Trigger the GitHub Actions workflow once. The worker will deploy automatically and write its endpoint to `docs/proxy.js`.
+1. Create a Cloudflare account at `dash.cloudflare.com`.
+2. Copy your **Account ID** from the Cloudflare Workers dashboard.
+3. Create an API Token using the **Edit Cloudflare Workers** template.
+4. Store `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` in GitHub Repository Secrets.
+5. On the next `Drive to WebM` run, `finalize` deploys `cloudflare/media-proxy.js` with Wrangler, writes its URL to `docs/proxy.js`, and sets `GH_TOKEN` if `GH_READ_TOKEN` is configured.
 
 </details>
 
 ---
 
-## PARALLEL WORKER & AUTO-FEED QUEUE ARCHITECTURE
-
-The pipeline operates in three coordinated stages:
-
-1. **`plan` job**: Reads `api-progress.json`, `links.txt`, `COURSE_API`, and live GitHub Releases, deduplicates by course ID, Drive ID, and normalized title, and emits a dynamic batch (`BATCH_SIZE: 15`).
-2. **`process-course` matrix**: Runs up to `12` parallel runners (1 course per runner). Each runner downloads the full Drive folder/file, validates zero missing files, processes videos concurrently (`VIDEO_WORKERS: 3`), encrypts locally, uploads to a draft release (`drive-<drive_id>`), and publishes only when 100% verified.
-3. **`finalize` job**: Runs once after all workers complete, updating `api-progress.json`, `links.txt`, and `docs/` config in a single atomic commit.
-
----
-
-## 3-LAYER INGESTION & DOWNLOAD ENGINE
-
-Google Drive enforces strict rate-limits and anti-bot validation on automated downloads. The ingestion engine executes a cascading 3-tier fallback sequence:
-
-<details open>
-<summary><b>Click to view Download Mechanism Fallback Layers</b></summary>
-
-1. **Layer 1: `gdown` Library**: Attempts high-speed Python-based stream download for standard public Drive IDs and folder structures.
-2. **Layer 2: Direct Endpoint Extraction**: If Layer 1 receives rate-limit HTTP status codes, the engine extracts raw tokens via curl targeting `drive.usercontent.google.com/download?id=...&confirm=t` using realistic browser user-agents.
-3. **Layer 3: Folder Salvage Ingestion**: If a folder download aborts due to a corrupt asset, Layer 3 enumerates individual folder file IDs, downloading valid items independently and skipping inaccessible assets.
-
-</details>
-
----
-
-## TRANSCODING & STREAM PROBE MATRIX
-
-Before encoding, every downloaded file undergoes structural stream analysis using `ffprobe`.
-
-```
-                    INPUT ASSET INGESTION (downloads/)
-                                    |
-                                    v
-                       Structural Stream Validation
-                       `ffprobe -show_streams -json`
-                                    |
-            +-----------------------+-----------------------+
-            |                                               |
-     Video Stream Found?                             No Video Stream
-     (Codecs: h264, hevc, vp8, etc)                  (PDF, ZIP, JPG, MP3)
-            |                                               |
-            v                                               v
-    Transcode Engine                                DISCARD IMMEDIATELY
-    ffmpeg VP9 / Opus Transcode                     Log asset removal
-            |
-            v
-    AES-256 Encryption
-```
-
-### Transcode Profile Specification:
-- **Auto Mode (`OUTPUT_FORMAT: auto`, default)**: Stream-copies browser-compatible H.264/AAC MP4 and VP8/VP9/AV1 WebM files with `-movflags +faststart`; transcodes other formats via `libx264` (`-preset veryfast -crf 24`) + `aac` (`128 kbps`).
-- **WebM-Only Mode (`OUTPUT_FORMAT: webm`)**: Stream-copies compatible WebM or transcodes via `libvpx-vp9` (`-deadline realtime -cpu-used 6`, CRF `33` default) + `libopus` (`128 kbps`).
-- **Release Cap Guard**: Automatically constrains bitrate/resolution for any single video exceeding ~1.9 GiB to stay under GitHub Releases' 2 GiB asset limit.
-
----
-
-## AES-256 CRYPTOGRAPHIC ARCHITECTURE
-
-Security is maintained via zero-knowledge client-side encryption. Raw unencrypted media files are purged from runner environments immediately following encryption.
-
-<details open>
-<summary><b>Cryptographic Specification Summary</b></summary>
-
-- **Cipher Specification**: AES-256-CTR (Counter Mode)
-- **Key Derivation Function**: PBKDF2 with SHA-256
-- **PBKDF2 Iteration Count**: 600,000 rounds
-- **Key Seed**: Derived from repository secrets (`SITE_ID` + `SITE_PASSWORD`)
-- **File Asset Extension**: `.mp4.enc` or `.webm.enc`
-- **Client Decryption**: W3C Web Crypto API (`crypto.subtle.importKey`, `crypto.subtle.decrypt`) inside `docs/course.html` and `docs/player-engine.js`.
-
-</details>
-
----
-
-## MULTI-PLATFORM HOSTING & DEPLOYMENT
+## MULTI-PLATFORM HOSTING & PRIVATE MODE
 
 ### GitHub Pages
 
-For public repositories, GitHub Pages deployment is automated by Worker 1 during workflow completion.
-- Source path: `/docs`
-- Target branch: `main`
-- Domain: `https://YOUR_USERNAME.github.io/YOUR_REPONAME/`
+On public repositories, `finalize` automatically enables GitHub Pages serving `/docs` on `main` (`https://YOUR_USERNAME.github.io/YOUR_REPONAME/`).
 
 ### Hosting the Site on Vercel
 
-The site consists entirely of static client-side files. To host on Vercel:
-1. Connect your repository to Vercel (`vercel.com/new`).
-2. Set **Root Directory** to `./`.
-3. Set **Output Directory** to `docs`.
-4. Deploy. Vercel automatically redeploys whenever workflow runs update `auth.js` or `site-config.js`.
+The static frontend runs identically on Vercel:
+1. Import the repository at `vercel.com/new`.
+2. Set **Root Directory** to `./` and **Output Directory** to `docs`.
+3. Deploy; pushes from `finalize` trigger automatic redeploys.
 
 ### Private Repository Mode
 
-To operate the pipeline on a private repository:
-
 | Operational Metric | Public Repository | Private Repository |
 | :--- | :--- | :--- |
-| GitHub Actions Minutes | Free / Unlimited | ~2,000 Free Minutes / Month |
-| Schedule Cadence | Every 2 hours (`BATCH_SIZE: 15`, 50+ courses/day) | Weekly (`0 6 * * 1`) |
-| Site Hosting | GitHub Pages (Automatic) | Vercel (Hobby Tier Free) |
-| Proxy Authentication | Anonymous GitHub API | `GH_READ_TOKEN` Fine-Grained Secret |
-
-To configure private mode:
-1. Generate a fine-grained GitHub access token with `Contents: Read-Only` permission.
-2. Store token in secrets as `GH_READ_TOKEN`.
-3. Deploy site to Vercel.
+| GitHub Actions Minutes | Unlimited (standard runners) | Included monthly quota (plan usage accordingly) |
+| Recommended Schedule | `17 */2 * * *` (`BATCH_SIZE: 15`) | Lower frequency / manual dispatch |
+| Site Hosting | GitHub Pages (automatic) | Vercel (static `docs/`) |
+| Release Asset Access | Public GitHub API | `GH_READ_TOKEN` secret (`Contents: Read-Only`) proxied by Cloudflare Worker |
 
 ---
 
-## CONFIGURATION REFERENCE & PERFORMANCE TUNING
+## CONFIGURATION REFERENCE
 
-Environment variables defined at the top of `.github/workflows/drive-to-webm.yml` control encoding and worker execution parameters:
+Workflow variables are configured under `env:` in [drive-to-webm.yml](.github/workflows/drive-to-webm.yml):
 
-<details open>
-<summary><b>Click to expand Configuration Parameters Table</b></summary>
-
-| Parameter Name | Default Value | Description & Adjustment Impact |
+| Parameter / Setting | Default | Description & Impact |
 | :--- | :--- | :--- |
-| `COURSE_API` | `https://freeapi.pro/api/courses` | Remote catalog API endpoint. Set to `""` to disable auto-feed. |
-| `BATCH_SIZE` | `15` | Unique courses fanned out per scheduled run. |
-| `MAX_ATTEMPTS` | `2` | Maximum attempts for failed courses before skipping. |
-| `OUTPUT_FORMAT` | `auto` | `auto` stream-copies compatible MP4/WebM and fast-transcodes H.264; `webm` forces VP9/Opus WebM output. |
-| `VP9_CRF` | `33` | Quality target (0-63) when `OUTPUT_FORMAT` is `webm`. |
-| `AUDIO_KBPS` | `128` | Audio bitrate in kilobits per second. |
-| `VIDEO_WORKERS` | `3` | Concurrent video conversion/encryption/upload workers per runner. |
+| `COURSE_API` | `https://freeapi.pro/api/courses` | Catalog API endpoint (`""` disables API ingestion and processes `links.txt` only). |
+| `BATCH_SIZE` | `15` | Maximum unique courses dispatched per run (overridable on manual dispatch). |
+| `MAX_ATTEMPTS` | `2` | Maximum attempts for `failed` courses before skipping until re-queued. |
+| `OUTPUT_FORMAT` | `auto` | `auto` stream-copies compatible MP4/WebM and fast-transcodes `libx264`; `webm` encodes VP9/Opus `.webm`. |
+| `VP9_CRF` | `33` | Quality target (`0-63`) used when `OUTPUT_FORMAT` is `webm`. |
+| `AUDIO_KBPS` | `128` | Audio bitrate (`k`) for transcoded audio streams. |
+| `KDF_ITER` | `600000` | PBKDF2 SHA-256 iteration count (must match `KDF_ITER` in `docs/player-engine.js`). |
+| `VIDEO_WORKERS` | `3` | Concurrent encode/encrypt/upload threads per `process-course` runner. |
+| `max-parallel` / `timeout-minutes` | `12` / `120` | Matrix concurrency cap and per-course job timeout in `process-course`. |
+
+---
+
+## SEO & SEARCH CONSOLE SETUP
+
+1. JSON-LD schemas (`WebSite`, `Course`, `FAQPage`) and OpenGraph headers (`docs/assets/og-image.png`) live in `docs/index.html`, with `__SITE_URL__` populated automatically by `finalize`.
+2. Add your site in Google Search Console (`search.google.com/search-console`), copy your HTML verification token into `docs/index.html`, and submit `sitemap.xml`.
+
+---
+
+## TROUBLESHOOTING GUIDE
+
+<details>
+<summary><b>Worker fails immediately complaining `SITE_ID` or `SITE_PASSWORD` is missing</b></summary>
+
+`process-course` refuses to upload unencrypted media. Add both `SITE_ID` and `SITE_PASSWORD` under **Settings -> Secrets and variables -> Actions** and re-run the workflow.
+
+</details>
+
+<details>
+<summary><b>Browser displays decryption errors during playback</b></summary>
+
+Encrypted `.enc` files are bound to the `SITE_ID:SITE_PASSWORD` pair active when they were uploaded. If secrets changed after a release was published, delete the outdated release(s), run **Cleanup Duplicate & Incomplete Releases** (`dry_run: false`, `purge_incomplete: true`, `requeue_missing: true`), and let the next batch re-encrypt them under the active secrets.
+
+</details>
+
+<details>
+<summary><b>Courses fail with `incomplete_download` after Google Drive `Quota exceeded`</b></summary>
+
+Public Google Drive folders shared heavily can hit Drive's temporary 24-hour download cap (`Too many users have viewed or downloaded this file recently`). Affected runs abort without creating broken releases and record `failed` (`attempts` incremented). After ~24 hours, run **Actions -> Cleanup Duplicate & Incomplete Releases** with `dry_run: false`, `purge_incomplete: false`, `requeue_missing: false`, and `requeue_failed: true` so the next scheduled run retries them.
+
+</details>
+
+<details>
+<summary><b>Removing legacy partial or duplicate releases cleanly</b></summary>
+
+Run **Actions -> Cleanup Duplicate & Incomplete Releases** first with `dry_run: true` to review flagged releases in the Actions summary, then re-run with `dry_run: false`, `purge_incomplete: true`, and `requeue_missing: true`.
 
 </details>
 
 ---
 
-## SEO & SEARCH CONSOLE PLAYBOOK
+## COURSE SOURCES & COMMUNITY CHANNELS
 
-The `docs/` site includes built-in search engine optimization:
-
-1. **Structured Metadata**: Includes JSON-LD schema markup (`Course`, `FAQPage`, `WebSite`) inside `docs/index.html`.
-2. **OpenGraph Integration**: Configured with pre-rendered social card previews (`docs/assets/og-image.png`).
-3. **Automated Sitemap & Robots**: Generated dynamically during workflow execution reflecting your actual hosting domain.
-
-### Google Search Console Verification:
-1. Log into Google Search Console (`search.google.com/search-console`).
-2. Add your property URL (`https://YOUR_USERNAME.github.io/YOUR_REPONAME/`).
-3. Copy the HTML tag verification `content` attribute value.
-4. Replace the placeholder comment in `docs/index.html`:
-   ```html
-   <meta name="google-site-verification" content="YOUR_VERIFICATION_TOKEN" />
-   ```
-5. Submit `sitemap.xml` in Search Console under Sitemaps.
-
----
-
-## INTERACTIVE TROUBLESHOOTING GUIDE
-
-<details>
-<summary><b>Workflow execution fails with "refusing to publish UNENCRYPTED"</b></summary>
-
-**Cause**: Missing cryptographic repository secrets.
-**Resolution**: Set `SITE_ID` and `SITE_PASSWORD` in repository secrets under **Settings -> Secrets and variables -> Actions** and re-run workflow.
-
-</details>
-
-<details>
-<summary><b>Library page displays "Coming Soon" or empty release list</b></summary>
-
-**Cause**: Workflow has not completed initial release publication or secrets were missing during the first run.
-**Resolution**: Ensure repository secrets are set, then manually dispatch the workflow from the Actions tab.
-
-</details>
-
-<details>
-<summary><b>Browser displays "Decryption Failed" during playback</b></summary>
-
-**Cause**: Mismatch between key active in browser session and key used during file encryption, or mid-session secret rotation.
-**Resolution**: Reload the web page. If secrets were updated after media was published, dispatch a manual workflow run with `force_reconvert` selected to re-encrypt assets under the new key.
-
-</details>
-
-<details>
-<summary><b>Private repository library displays HTTP 404 on release assets</b></summary>
-
-**Cause**: Anonymous access token cannot read private repository release endpoints.
-**Resolution**: Create a fine-grained token with `Contents: Read-Only` permission, add it as repository secret `GH_READ_TOKEN`, and re-run workflow.
-
-</details>
-
-<details>
-<summary><b>Google Drive ingestion fails with quota or rate limit errors</b></summary>
-
-**Cause**: Google Drive rate-limiting temporary IP blocks on runner nodes.
-**Resolution**: The pipeline automatically fails over to direct curl endpoints and file salvaging. Remaining failed items will persist in queue state and retry on the next 6-hour cron cycle.
-
-</details>
+- **Primary Catalog**: [https://ahm7xmakki.com/courses](https://ahm7xmakki.com/courses)
+- **WhatsApp Channel - AHM7 Tech**: [https://whatsapp.com/channel/0029VaOqbIr2P59sgcIri51d](https://whatsapp.com/channel/0029VaOqbIr2P59sgcIri51d)
+- **WhatsApp Channel - Muhmmad Makki**: [https://whatsapp.com/channel/0029Vb901QrFy724Izy9Wn0m](https://whatsapp.com/channel/0029Vb901QrFy724Izy9Wn0m)
+- **WhatsApp Channel - AHM7 Courses**: [https://whatsapp.com/channel/0029VaeW5vf05MUaVgitg30e](https://whatsapp.com/channel/0029VaeW5vf05MUaVgitg30e)
+- **WhatsApp Channel - UDEMY AHM7**: [https://whatsapp.com/channel/0029Var82nZCxoAskPVlhM2T](https://whatsapp.com/channel/0029Var82nZCxoAskPVlhM2T)
 
 ---
 
 ## CONTRIBUTING & LICENSING
 
-- **Contributions**: Please read [CONTRIBUTING.md](CONTRIBUTING.md) for pull request guidelines, coding standards, and testing procedures.
-- **License**: This project is open source and available under the terms of the [MIT License](LICENSE).
+- **Contributions**: Read [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines, local testing instructions, and documentation rules.
+- **License**: Released under the [MIT License](LICENSE).
