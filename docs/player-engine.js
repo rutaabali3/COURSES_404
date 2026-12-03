@@ -162,6 +162,20 @@
     return u8[0] === 0x1a && u8[1] === 0x45 && u8[2] === 0xdf && u8[3] === 0xa3;
   }
 
+  function isMP4(buf) {
+    if (!buf || buf.byteLength < 12) return false;
+    const u8 = new Uint8Array(buf, 0, 12);
+    return u8[4] === 0x66 && u8[5] === 0x74 && u8[6] === 0x79 && u8[7] === 0x70;
+  }
+
+  function detectVideoFormat(buf, filename) {
+    if (isWebM(buf)) return { valid: true, mime: "video/webm" };
+    if (isMP4(buf)) return { valid: true, mime: "video/mp4" };
+    const lower = String(filename || "").toLowerCase();
+    if (/\.mp4(\.enc)?$/.test(lower)) return { valid: false, mime: "video/mp4" };
+    return { valid: false, mime: "video/webm" };
+  }
+
   const blobCache = new Map(); // key -> { url, size }
 
   function cachePut(key, blob) {
@@ -239,17 +253,31 @@
   }
 
   function isEncryptedName(name) {
-    return /\.webm\.enc$/i.test(name || "");
+    return /\.(webm|mp4)\.enc$/i.test(name || "");
   }
 
   function prettyTitle(name) {
     const parts = splitAssetName(name);
     return parts.title
-      .replace(/\.webm\.enc$/i, "")
+      .replace(/\.(webm|mp4)\.enc$/i, "")
       .replace(/\.[a-z0-9]{2,4}$/i, "")
-      .replace(/^[0-9]+[.\-_\s]+/i, function (m) {
-        return m.replace(/[-_]+/g, " ");
+      .replace(/_+/g, " ")
+      .replace(/^[0-9]+[.\-\s]+/i, function (m) {
+        return m.replace(/-+/g, " ");
       })
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function normalizeCourseTitle(title) {
+    return String(title || "")
+      .normalize("NFKC")
+      .toLowerCase()
+      .replace(/ahm7tech\.vercel\.app|ahm7tech/gi, " ")
+      .replace(/\bgoogle\s+drive(?:\s+google)?\b/gi, " ")
+      .replace(/\bgoogle\s*\.?\s*$/gi, " ")
+      .replace(/[^\p{L}\p{N}]+/gu, " ")
+      .replace(/\s+/g, " ")
       .trim();
   }
 
@@ -374,6 +402,7 @@
   function buildCourseModel(releases) {
     const rawSections = [];
     for (const r of releases) {
+      if (r.draft) continue;
       const assets = (r.assets || []).filter(function (a) { return a.state !== "draft"; });
       if (!assets.length) continue;
       const videos = [], others = [], images = [];
@@ -412,7 +441,7 @@
     const byTitle = new Map();
     const sections = [];
     for (const s of rawSections) {
-      const normKey = (s.title || "").trim().toLowerCase();
+      const normKey = normalizeCourseTitle(s.title) || (s.title || "").trim().toLowerCase();
       if (!byTitle.has(normKey)) {
         byTitle.set(normKey, s);
         sections.push(s);
@@ -478,6 +507,8 @@
     getOverallLearningStats,
     decryptEnc,
     isWebM,
+    isMP4,
+    detectVideoFormat,
     cachePut,
     blobCache,
     fetchWithProgress,
@@ -488,6 +519,7 @@
     isEncryptedName,
     prettyTitle,
     cleanCourseTitle,
+    normalizeCourseTitle,
     extractCourseMeta,
     generateBannerStyle,
     structureCurriculum,

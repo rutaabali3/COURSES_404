@@ -7,37 +7,42 @@
                  │               YOU               │
                  │ links.txt = manual extras only  │
                  │ the catalog API feeds the queue │
-                 │ by itself every 6 hours         │
+                 │ by itself every 2 hours         │
                  └────────────────┬────────────────┘
                                   │   (runs on: links.txt push,
-                                  │    manual trigger, 6-hourly cron)
+                                  │    manual trigger, 2-hourly cron)
+                                  ▼
+                 ┌─────────────────────────────────┐
+                 │  STAGE 1: plan (dedup & slice)  │
+                 │  checks api-progress.json +     │
+                 │  live Releases -> BATCH_SIZE=15 │
+                 └────────────────┬────────────────┘
+                                  │
                                   ▼
 ┌─────────────────────────────────────────────────────────────────┐
-│                    GITHUB ACTIONS RUNNERS ×4                    │
+│        STAGE 2: GITHUB ACTIONS RUNNERS (up to 12 parallel)      │
 │                                                                 │
-│     downloads/                   webm/                          │
-│   ┌───────────────┐    ffmpeg   ┌───────────────┐               │
-│   │  Drive files  │ ──────────▶ │  WebM videos  │  VP9 + Opus   │
-│   │  (originals)  │   convert   └───────┬───────┘               │
-│   └───────▲───────┘                     │                       │
-│           │                       openssl AES-256               │
-│           │                             ▼                       │
-│   3-layer download:             .webm.enc → release,            │
-│   (1) gdown                     the plaintext video             │
-│   (2) direct endpoint           is deleted at once              │
-│   (3) file-by-file salvage                                      │
+│   downloads/                   encoded/                         │
+│   ┌───────────────┐   ffprobe  ┌───────────────┐                │
+│   │  Drive files  │ ─────────▶ │  MP4 / WebM   │  copy / x264   │
+│   │  (verified)   │   +ffmpeg  └───────┬───────┘                │
+│   └───────▲───────┘                    │                        │
+│           │                      openssl AES-256                │
+│           │                            ▼                        │
+│   3-layer download:            .mp4.enc / .webm.enc             │
+│   (1) gdown                    → draft release `drive-<id>`     │
+│   (2) direct endpoint          → published ONLY when 100%       │
+│   (3) per-file salvage           of files succeed               │
 └────────────┬────────────────────────────────────┬───────────────┘
              │                                    │
              ▼                                    ▼
 ┌───────────────────────────┐      ┌─────────────────────────────┐
-│      GITHUB RELEASE       │      │      WORKFLOW ARTIFACT      │
-│       webm-<run#>         │      │  encrypted-videos.zip       │
-│  · permanent              │      │  · 90-day backup            │
-│  · AES-256 .webm.enc      │      │  · auto-expires             │
-│  · links useless without  │      └─────────────────────────────┘
-│    the ID + password      │
-│  · up to 2 GB per file    │
-└─────────────┬─────────────┘
+│      GITHUB RELEASE       │      │      STAGE 3: finalize      │
+│      drive-<drive_id>     │      │  · merges worker results    │
+│  · permanent & atomic     │      │  · updates api-progress.json│
+│  · AES-256 .mp4/.webm.enc │      │    & links.txt + docs/      │
+│  · up to 2 GB per file    │      │  · 1 atomic commit to main  │
+└─────────────┬─────────────┘      └─────────────────────────────┘
               │   read live via the GitHub API
               │   on every page visit (encrypted
               │   bytes fetched through an optional
@@ -64,7 +69,7 @@
 └─────────────────────────────────────────────────────────────────┘
 
                  ┌─────────────────────────────────┐
-                 │  api-progress-w1…4 advance      │      │
+                 │  api-progress.json updates      │
                  │  links.txt empties itself —     │
                  │  ready for the next batch       │
                  └─────────────────────────────────┘
@@ -76,17 +81,13 @@
 
 ```
 ┌──────────────────────────────────────────────────────────────────┐
-│  1. Read queue        links.txt → list of links to process       │
-│  2. Download          gdown → direct endpoint → per-file retry   │
-│  3. Convert           ffmpeg → WebM (VP9 + Opus), video by video │
-│  4. Encrypt           openssl AES-256 → .webm.enc (key = the     │
-│                        ID + password secrets; plaintext deleted) │
-│  5. Publish           each encrypted video → release immediately │
-│  6. Site upkeep       auth.js, proxy.js, sitemap + robots.txt    │
-│                        regenerated; Worker (re)deployed          │
-│  7. Artifacts         all .webm.enc files attached as a backup   │
-│  8. Clear queue       links.txt emptied (failed links stay)      │
-│  9. Report            failures listed + job marked red           │
+│  1. Plan batch        plan job deduplicates catalog + releases   │
+│  2. Download          gdown → per-file salvage (0 errors req'd)  │
+│  3. Convert / Copy    ffprobe → copy H.264/WebM or fast x264     │
+│  4. Encrypt           openssl AES-256 → .mp4.enc / .webm.enc     │
+│  5. Atomic publish    upload to draft → verify → publish live    │
+│  6. Finalize          single commit updating api-progress.json,  │
+│                        links.txt, auth.js, proxy.js, sitemap/SEO │
 └──────────────────────────────────────────────────────────────────┘
 ```
 

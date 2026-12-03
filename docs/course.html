@@ -116,7 +116,7 @@
         <div class="info-grid">
           <div class="info-card">
             <div class="lbl">Format &amp; Security</div>
-            <div class="val" id="metaEncryption">AES-256 Encrypted WebM</div>
+            <div class="val" id="metaEncryption">AES-256 Encrypted Video</div>
           </div>
           <div class="info-card">
             <div class="lbl">Lecture File Size</div>
@@ -200,7 +200,7 @@ const AUTH = DEMO_MODE ? DEMO_AUTH : (window.SITE_AUTH || { configured: false })
 const creds = (AUTH.configured && typeof AUTH.key === "string" && AUTH.key) || null;
 
 const API = "https://api.github.com";
-const MAX_PAGES = 10;
+const MAX_PAGES = 100;
 
 /* DOM elements */
 const videoPlayer = document.getElementById("videoPlayer");
@@ -429,8 +429,9 @@ async function loadAndDecryptLesson(index, autoPlayImmediately) {
         if (!creds) throw new Error("Encryption key missing");
         setLessonProgress(index, "Decrypting Lesson…", "Applying AES-256 decryption in browser…", 99, true);
         const plain = await CourseEngine.decryptEnc(buf, creds);
-        if (!CourseEngine.isWebM(plain)) throw new Error("Corrupted or invalid WebM file");
-        const blob = new Blob([plain], { type: "video/webm" });
+        const fmt = CourseEngine.detectVideoFormat(plain, asset.name);
+        if (!fmt.valid) throw new Error("Corrupted or invalid decrypted video file");
+        const blob = new Blob([plain], { type: fmt.mime });
         const blobUrl = CourseEngine.cachePut(cacheKey, blob);
         onLessonDecrypted(index, blobUrl, autoPlayImmediately);
       } catch (err) {
@@ -465,7 +466,9 @@ async function playLessonAtIndex(index, autoPlayImmediately) {
   currentLessonTitle.textContent = lesson.title;
   document.title = lesson.title + " — Courses 404";
   metaFileSize.textContent = lesson.sizeText;
-  metaEncryption.textContent = asset.enc ? "AES-256 Encrypted WebM" : "Standard WebM";
+  metaEncryption.textContent = asset.enc
+    ? (/\.mp4\.enc$/i.test(asset.name) ? "AES-256 Encrypted MP4" : "AES-256 Encrypted WebM")
+    : "Standard Video";
 
   // Update nav buttons
   btnPrevLesson.disabled = (index === 0);
@@ -542,8 +545,9 @@ filePicker.addEventListener("change", async function () {
   try {
     const buf = await f.arrayBuffer();
     const plain = await CourseEngine.decryptEnc(buf, creds);
-    if (!CourseEngine.isWebM(plain)) throw new Error("Selected file is not valid decrypted WebM");
-    const blob = new Blob([plain], { type: "video/webm" });
+    const fmt = CourseEngine.detectVideoFormat(plain, asset.name);
+    if (!fmt.valid) throw new Error("Selected file is not a valid decrypted video");
+    const blob = new Blob([plain], { type: fmt.mime });
     const cacheKey = asset.name + "|" + asset.browser_download_url;
     const blobUrl = CourseEngine.cachePut(cacheKey, blob);
     onLessonDecrypted(targetIndex, blobUrl, true);

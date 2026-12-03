@@ -14,7 +14,7 @@
 
 This repository implements a fully automated, zero-repository-storage, end-to-end video ingestion, encoding, encryption, and delivery pipeline.
 
-The repository functions strictly as an **orchestration job queue**. Automated GitHub Actions workflows run on a 6-hour cron schedule (or on manual push), dynamically fetching catalog metadata from a remote API across **4 parallel worker matrix runners**, downloading course content from Google Drive, scrubbing non-video assets, encoding video streams to optimized VP9/Opus WebM formats, encrypting the output with AES-256-CTR, and publishing the encrypted ciphertexts directly to GitHub Releases.
+The repository functions strictly as an **orchestration job queue**. Automated GitHub Actions workflows run every 2 hours (or on manual push/dispatch), executing a coordinator `plan` job that deduplicates catalog entries against `api-progress.json` and live GitHub Releases, fanning out up to **12 parallel course runners** (`BATCH_SIZE: 15` per run), verifying complete Google Drive downloads, stream-copying or fast-transcoding videos, encrypting with AES-256-CTR, and atomically publishing releases only after all files succeed.
 
 A zero-framework, static web application hosted on GitHub Pages or Vercel dynamically renders the library. Visitors decrypt and stream content locally in their browsers using the Web Crypto API without requiring accounts or logins.
 
@@ -55,10 +55,11 @@ A zero-framework, static web application hosted on GitHub Pages or Vercel dynami
 ## KEY FEATURES
 
 - **Zero Storage Repository Footprint**: Git history remains clean (~40 KB) regardless of how many gigabytes or terabytes of course footage are processed. All assets reside on GitHub Releases.
-- **Parallel Matrix Execution**: Workflow utilizes 4 concurrent worker runners to shard course catalogs, processing up to ~16 full courses daily under public action minutes.
-- **3-Tier Download Resiliency**: Ingestion pipeline automatically failovers across `gdown`, direct Google Drive usercontent endpoints, and file-by-file folder salvaging.
-- **Deep Stream Analysis**: Integrated `ffprobe` video stream validation automatically discards PDFs, zip files, standalone audio tracks, images, and non-video assets before transcoding.
-- **Client-Side Cryptography**: Videos are encrypted via OpenSSL using AES-256-CTR with PBKDF2 key derivation (600,000 iterations). Raw release download links only deliver binary ciphertext (`.webm.enc`).
+- **High-Throughput Parallel Fan-Out**: Coordinator `plan` job deduplicates courses and fans out up to 12 concurrent runners (`BATCH_SIZE: 15` every 2 hours), processing 50+ courses per day under public action minutes.
+- **Atomic Release Publishing**: Courses upload to draft releases and are published only after 100% of folder files download cleanly, convert, encrypt, and verify on GitHub.
+- **Cross-Catalog Deduplication**: Deduplicates by course ID, Google Drive folder/file ID, and normalized title across `api-progress.json` and live GitHub Releases.
+- **Fast Remux & Transcode**: Stream-copies compatible H.264/AAC MP4 and WebM files in under a second per file, falling back to fast H.264 (or VP9 in `webm` mode) when transcoding is needed.
+- **Client-Side Cryptography**: Videos are encrypted via OpenSSL using AES-256-CTR with PBKDF2 key derivation (600,000 iterations). Raw release download links only deliver binary ciphertext (`.mp4.enc` or `.webm.enc`).
 - **In-Browser Decryption**: Zero-login web viewer decrypts media on-the-fly using the W3C Web Crypto API. Optional Cloudflare Worker proxy provides range request CORS streaming.
 
 ---
@@ -136,9 +137,11 @@ Courses in this library are drafted and curated from the following official sour
 
 | Path / File | Type | Purpose & Operational Function |
 | :--- | :--- | :--- |
-| `.github/workflows/drive-to-webm.yml` | Workflow | Primary GitHub Actions workflow containing worker matrix, download logic, ffmpeg transcode, OpenSSL encryption, release publisher, and site builder. |
-| `links.txt` | Queue Input | Queue file for manual Drive URLs. Emptied automatically upon successful conversion batch completion. |
-| `api-progress-w1.json` ... `w3.json` | State Tracking | Bot-managed worker progress state files tracking completed/failed API course items. |
+| `.github/workflows/drive-to-webm.yml` | Workflow | Primary 3-stage parallel pipeline (`plan` -> `process-course` matrix -> `finalize`). |
+| `.github/workflows/cleanup-releases.yml` | Workflow | Manual dry-run-first workflow to audit/remove incomplete or duplicate releases and re-queue missing courses. |
+| `.github/scripts/pipeline.py` | Script | Python orchestrator handling catalog planning, dedup, parallel download/transcode/encrypt, atomic draft-to-publish releases, and progress updates. |
+| `links.txt` | Queue Input | Queue file for manual Drive URLs. Emptied automatically upon successful run completion. |
+| `api-progress.json` | State Tracking | Unified bot-managed progress state file tracking completed, duplicate, and failed API course items. |
 | `docs/index.html` | Frontend | Landing page optimized for search engine indexing, semantic markup, structured data, and OpenGraph headers. |
 | `docs/library.html` | Frontend | Core web library app. Fetches releases, handles in-browser WebCrypto AES-256 decryption, and renders video player. |
 | `docs/auth.js` | Generated | Auto-generated unlock token script created during workflow runs. |
@@ -248,30 +251,11 @@ Enabling the Cloudflare media proxy allows instant in-browser HTTP byte-range vi
 
 ## PARALLEL WORKER & AUTO-FEED QUEUE ARCHITECTURE
 
-The processing engine operates as a distributed matrix of 4 concurrent GitHub Actions runners (`WORKERS: 4`).
+The pipeline operates in three coordinated stages:
 
-```
-                                CATALOG INGESTION & SHARDING
-                                 Total Catalog: N Courses
-                                            |
-            +-------------------+-----------+-----------+-------------------+
-            |                   |                       |                   |
-            v                   v                       v                   v
-     Worker Matrix 1     Worker Matrix 2         Worker Matrix 3     Worker Matrix 4
-     (Shard ID % 4 = 0)  (Shard ID % 4 = 1)      (Shard ID % 4 = 2)  (Shard ID % 4 = 3)
-            |                   |                       |                   |
-            v                   v                       v                   v
-     api-progress-w1.json api-progress-w2.json   api-progress-w3.json api-progress-w4.json
-            |                   |                       |                   |
-            v                   v                       v                   v
-     Release: webm-N-w1  Release: webm-N-w2      Release: webm-N-w3  Release: webm-N-w4
-```
-
-### Queue Execution Rules:
-- **Shard Allocation**: Courses are sharded deterministically by ID (`course_id % TOTAL_WORKERS`). Worker collision is mathematically impossible.
-- **State Isolation**: Each worker maintains an independent state JSON file (`api-progress-w1.json` through `w4.json`).
-- **Failover Thresholds**: Dead or inaccessible Google Drive links are retried once on subsequent runs. If failure persists, the entry is flagged as skipped to prevent pipeline blocking.
-- **Primary Manager Worker (Worker 1)**: Worker 1 handles manual extras from `links.txt`, compiles site authorization config (`auth.js`), updates `sitemap.xml`, and deploys the Cloudflare proxy.
+1. **`plan` job**: Reads `api-progress.json`, `links.txt`, `COURSE_API`, and live GitHub Releases, deduplicates by course ID, Drive ID, and normalized title, and emits a dynamic batch (`BATCH_SIZE: 15`).
+2. **`process-course` matrix**: Runs up to `12` parallel runners (1 course per runner). Each runner downloads the full Drive folder/file, validates zero missing files, processes videos concurrently (`VIDEO_WORKERS: 3`), encrypts locally, uploads to a draft release (`drive-<drive_id>`), and publishes only when 100% verified.
+3. **`finalize` job**: Runs once after all workers complete, updating `api-progress.json`, `links.txt`, and `docs/` config in a single atomic commit.
 
 ---
 
@@ -315,11 +299,9 @@ Before encoding, every downloaded file undergoes structural stream analysis usin
 ```
 
 ### Transcode Profile Specification:
-- **Video Codec**: Google VP9 (`libvpx-vp9`)
-- **Video Bitrate Control**: Constant Rate Factor (CRF 31 default)
-- **Audio Codec**: Opus (`libopus` at 128 kbps stereo)
-- **Container**: WebM (`.webm`)
-- **Speed Preset**: `CPU_USED: 2` (Balanced speed and compression efficiency)
+- **Auto Mode (`OUTPUT_FORMAT: auto`, default)**: Stream-copies browser-compatible H.264/AAC MP4 and VP8/VP9/AV1 WebM files with `-movflags +faststart`; transcodes other formats via `libx264` (`-preset veryfast -crf 24`) + `aac` (`128 kbps`).
+- **WebM-Only Mode (`OUTPUT_FORMAT: webm`)**: Stream-copies compatible WebM or transcodes via `libvpx-vp9` (`-deadline realtime -cpu-used 6`, CRF `33` default) + `libopus` (`128 kbps`).
+- **Release Cap Guard**: Automatically constrains bitrate/resolution for any single video exceeding ~1.9 GiB to stay under GitHub Releases' 2 GiB asset limit.
 
 ---
 
@@ -334,8 +316,8 @@ Security is maintained via zero-knowledge client-side encryption. Raw unencrypte
 - **Key Derivation Function**: PBKDF2 with SHA-256
 - **PBKDF2 Iteration Count**: 600,000 rounds
 - **Key Seed**: Derived from repository secrets (`SITE_ID` + `SITE_PASSWORD`)
-- **File Asset Extension**: `.webm.enc`
-- **Client Decryption**: W3C Web Crypto API (`crypto.subtle.importKey`, `crypto.subtle.decrypt`) inside `docs/library.html`.
+- **File Asset Extension**: `.mp4.enc` or `.webm.enc`
+- **Client Decryption**: W3C Web Crypto API (`crypto.subtle.importKey`, `crypto.subtle.decrypt`) inside `docs/course.html` and `docs/player-engine.js`.
 
 </details>
 
@@ -365,7 +347,7 @@ To operate the pipeline on a private repository:
 | Operational Metric | Public Repository | Private Repository |
 | :--- | :--- | :--- |
 | GitHub Actions Minutes | Free / Unlimited | ~2,000 Free Minutes / Month |
-| Schedule Cadence | Every 6 hours (~16 courses/day) | Weekly (`0 6 * * 1`) (~16 courses/month) |
+| Schedule Cadence | Every 2 hours (`BATCH_SIZE: 15`, 50+ courses/day) | Weekly (`0 6 * * 1`) |
 | Site Hosting | GitHub Pages (Automatic) | Vercel (Hobby Tier Free) |
 | Proxy Authentication | Anonymous GitHub API | `GH_READ_TOKEN` Fine-Grained Secret |
 
@@ -385,14 +367,13 @@ Environment variables defined at the top of `.github/workflows/drive-to-webm.yml
 
 | Parameter Name | Default Value | Description & Adjustment Impact |
 | :--- | :--- | :--- |
-| `VP9_CRF` | `31` | Quality target (0-63). Lower values increase quality and file size; higher values reduce size. |
-| `CPU_USED` | `2` | Transcode deadline speed (0-5). Higher values increase encoding speed at minor quality cost. |
-| `AUDIO_KBPS` | `128` | Audio bitrate in kilobits per second. |
 | `COURSE_API` | `https://freeapi.pro/api/courses` | Remote catalog API endpoint. Set to `""` to disable auto-feed. |
-| `API_COURSES_PER_RUN` | `1` | Number of courses processed per worker per run execution. |
-| `WORKERS` | `4` | Number of parallel worker matrix runners. Must match YAML matrix setup. |
-| `PUBLISH_RELEASE` | `true` | When enabled, uploads `.webm.enc` files to GitHub Releases. |
-| `UPLOAD_ORIGINALS` | `false` | When enabled, attaches raw downloaded source files as 90-day workflow artifacts. |
+| `BATCH_SIZE` | `15` | Unique courses fanned out per scheduled run. |
+| `MAX_ATTEMPTS` | `2` | Maximum attempts for failed courses before skipping. |
+| `OUTPUT_FORMAT` | `auto` | `auto` stream-copies compatible MP4/WebM and fast-transcodes H.264; `webm` forces VP9/Opus WebM output. |
+| `VP9_CRF` | `33` | Quality target (0-63) when `OUTPUT_FORMAT` is `webm`. |
+| `AUDIO_KBPS` | `128` | Audio bitrate in kilobits per second. |
+| `VIDEO_WORKERS` | `3` | Concurrent video conversion/encryption/upload workers per runner. |
 
 </details>
 

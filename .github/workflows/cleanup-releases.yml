@@ -1,0 +1,76 @@
+name: Cleanup Duplicate & Incomplete Releases
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Preview deletions without modifying releases or api-progress.json"
+        type: boolean
+        default: true
+      purge_incomplete:
+        description: "Also remove partial-download, stale uploading, and timed-out releases"
+        type: boolean
+        default: true
+      requeue_missing:
+        description: "Reset courses marked 'done' that have no complete release"
+        type: boolean
+        default: true
+      requeue_failed:
+        description: "Also reset previously 'failed' courses (attempts >= 2) to retry"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Scan and clean incomplete or duplicate releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          args=(
+            --repo "${{ github.repository }}"
+            --progress-file api-progress.json
+            --legacy-glob "api-progress-w*.json"
+          )
+          if [[ "${{ github.event.inputs.dry_run }}" == "true" ]]; then
+            args+=(--dry-run)
+          fi
+          if [[ "${{ github.event.inputs.purge_incomplete }}" == "true" ]]; then
+            args+=(--purge-incomplete)
+          fi
+          if [[ "${{ github.event.inputs.requeue_missing }}" == "true" ]]; then
+            args+=(--requeue-missing)
+          fi
+          if [[ "${{ github.event.inputs.requeue_failed }}" == "true" ]]; then
+            args+=(--requeue-failed)
+          fi
+          python3 .github/scripts/pipeline.py cleanup-releases "${args[@]}"
+
+      - name: Commit updated api-progress.json (when not dry_run)
+        if: github.event.inputs.dry_run != 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A api-progress.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "api-progress.json unchanged."
+          else
+            git commit -m "cleanup-releases: update progress after release cleanup [skip ci]"
+            git push origin "HEAD:${{ github.ref_name }}"
+          fi
