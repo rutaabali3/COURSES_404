@@ -31,6 +31,12 @@ STILL_IMAGE_CODECS = {
     "jpeg2000", "j2k", "jpx", "jpegls", "jpegxl", "dds",
 }
 VIDEO_ASSET_RE = re.compile(r"\.(webm|mp4|mkv|mov|m4v|ogv)(\.enc)?$", re.IGNORECASE)
+NON_VIDEO_SKIP_EXT = {
+    ".pdf", ".txt", ".doc", ".docx", ".xls", ".xlsx", ".ppt", ".pptx",
+    ".csv", ".md", ".rtf", ".url", ".lnk", ".webloc", ".html", ".htm",
+    ".jpg", ".jpeg", ".png", ".gif", ".webp", ".bmp", ".svg", ".ico",
+    ".psd", ".ai", ".eps", ".srt", ".vtt", ".ass", ".sub", ".json", ".xml",
+}
 MAX_ASSET_BYTES = 1950 * 1024 * 1024  # keep margin below GitHub's 2 GiB cap
 TARGET_FIT_BYTES = 1800 * 1024 * 1024
 
@@ -108,12 +114,13 @@ def clean_display_title(title: str) -> str:
 
 
 def sanitize_segment(text: str) -> str:
-    """Clean spam suffixes and illegal filesystem/artifact characters from a path part."""
+    """Clean spam suffixes and illegal filesystem/artifact/gh characters from a path part."""
     s = unicodedata.normalize("NFKC", text or "")
     s = re.sub(r"\|\s*(?:google>|ahm7tech(?:\.vercel\.app)?|@ahm7tech|or)[^|]*\|*", " ", s, flags=re.IGNORECASE)
     s = re.sub(r"ahm7tech\.vercel\.app|@?ahm7tech", " ", s, flags=re.IGNORECASE)
     s = s.replace("__", " ")
-    s = re.sub(r'[<>:"/\\|?*\x00-\x1f]+', " ", s)
+    # Also strip '#' because `gh release upload` treats `path#label` as a delimiter
+    s = re.sub(r'[#<>:"/\\|?*\x00-\x1f]+', " ", s)
     s = re.sub(r"\s+", "_", s)
     s = re.sub(r"_+", "_", s).strip("._- ")
     return s or "Item"
@@ -390,24 +397,58 @@ def cmd_plan(args: argparse.Namespace) -> None:
 def curl_download_file(file_id: str, dest: Path) -> bool:
     tmp = dest.with_suffix(dest.suffix + ".part")
     hdr = dest.with_suffix(dest.suffix + ".hdr")
+    jar = dest.with_suffix(dest.suffix + ".cookies")
     url = f"https://drive.usercontent.google.com/download?id={file_id}&export=download&confirm=t"
     try:
         proc = run_cmd(
             [
                 "curl", "-sL", "--fail", "--retry", "3", "--retry-delay", "5",
-                "--max-time", "900", "-A", USER_AGENT, url, "-o", str(tmp), "-D", str(hdr),
+                "--max-time", "900", "-A", USER_AGENT, "-c", str(jar), "-b", str(jar),
+                url, "-o", str(tmp), "-D", str(hdr),
             ],
             timeout=960,
         )
         if proc.returncode != 0 or not tmp.exists() or tmp.stat().st_size == 0:
             return False
-        head = tmp.read_bytes()[:512].lstrip().lower()
-        if head.startswith(b"<!doctype") or head.startswith(b"<html"):
+        head = tmp.read_bytes()[:4096]
+        low = head.lstrip().lower()
+        if low.startswith(b"<!doctype") or low.startswith(b"<html"):
+            html = tmp.read_text(encoding="utf-8", errors="replace")
+            # Follow Drive's hidden confirmation form (uuid / confirm / at) if present
+            form_match = re.search(r'<form[^>]+action="([^"]+)"[^>]*>(.*?)</form>', html, re.S | re.I)
+            if form_match:
+                import html as html_mod
+                import urllib.parse
+                action = html_mod.unescape(form_match.group(1))
+                inputs = re.findall(r'<input[^>]+type=["\']?hidden["\']?[^>]*>', form_match.group(2), re.I)
+                params: dict[str, str] = {}
+                for inp in inputs:
+                    nm = re.search(r'name=["\']([^"\']+)["\']', inp, re.I)
+                    vm = re.search(r'value=["\']([^"\']*)["\']', inp, re.I)
+                    if nm:
+                        params[nm.group(1)] = html_mod.unescape(vm.group(1) if vm else "")
+                if params:
+                    sep = "&" if "?" in action else "?"
+                    confirm_url = action + sep + urllib.parse.urlencode(params)
+                    tmp.unlink(missing_ok=True)
+                    proc2 = run_cmd(
+                        [
+                            "curl", "-sL", "--fail", "--retry", "2", "--retry-delay", "5",
+                            "--max-time", "900", "-A", USER_AGENT, "-b", str(jar),
+                            confirm_url, "-o", str(tmp),
+                        ],
+                        timeout=960,
+                    )
+                    if proc2.returncode == 0 and tmp.exists() and tmp.stat().st_size > 0:
+                        head2 = tmp.read_bytes()[:512].lstrip().lower()
+                        if not head2.startswith(b"<!doctype") and not head2.startswith(b"<html"):
+                            tmp.replace(dest)
+                            return True
             return False
         tmp.replace(dest)
         return True
     finally:
-        for p in (tmp, hdr):
+        for p in (tmp, hdr, jar):
             if p.exists():
                 p.unlink(missing_ok=True)
 
@@ -424,8 +465,13 @@ def download_single_entry(url: str, dest: Path) -> bool:
         if did and curl_download_file(did, dest):
             return True
         if attempt < 2:
-            time.sleep(5 * (attempt + 1))
+            time.sleep(4 * (attempt + 1))
     return False
+
+
+def is_skippable_non_video_path(rel_path: str) -> bool:
+    ext = Path(rel_path).suffix.lower()
+    return ext in NON_VIDEO_SKIP_EXT
 
 
 def download_course(url: str, staging_dir: Path) -> tuple[bool, str, str]:
@@ -479,6 +525,13 @@ def download_course(url: str, staging_dir: Path) -> tuple[bool, str, str]:
     if not file_entries:
         return False, "", "no_files_in_folder_listing"
 
+    required_entries = [e for e in file_entries if not is_skippable_non_video_path(e["path"])]
+    skipped_docs = len(file_entries) - len(required_entries)
+    if skipped_docs > 0:
+        log(f"Per-file fallback: targeting {len(required_entries)} video/media file(s), skipping {skipped_docs} doc/image file(s).")
+    if not required_entries:
+        return False, "", "no_videos_found_in_listing"
+
     top_dirs = [p for p in staging_dir.iterdir() if p.is_dir()]
     if len(top_dirs) == 1:
         root_dir = top_dirs[0]
@@ -489,10 +542,10 @@ def download_course(url: str, staging_dir: Path) -> tuple[bool, str, str]:
         root_name = ""
 
     failed_paths: list[str] = []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
         futures = {
             pool.submit(download_single_entry, e["url"], root_dir / e["path"]): e["path"]
-            for e in file_entries
+            for e in required_entries
         }
         for fut in concurrent.futures.as_completed(futures):
             rel = futures[fut]
@@ -504,10 +557,10 @@ def download_course(url: str, staging_dir: Path) -> tuple[bool, str, str]:
                 failed_paths.append(rel)
 
     if failed_paths:
-        log(f"::warning::Incomplete folder download: {len(failed_paths)}/{len(file_entries)} file(s) failed.")
+        log(f"::warning::Incomplete folder download: {len(failed_paths)}/{len(required_entries)} required file(s) failed.")
         for p in failed_paths[:10]:
             log(f"  missing: {p}")
-        return False, root_name, f"incomplete_download ({len(failed_paths)}/{len(file_entries)} failed)"
+        return False, root_name, f"incomplete_download ({len(failed_paths)}/{len(required_entries)} failed)"
 
     return True, root_name, ""
 
@@ -702,9 +755,10 @@ def convert_and_encrypt_one(
 
 
 def upload_asset_with_retry(tag: str, asset_path: Path) -> bool:
+    spec = f"{asset_path}#{asset_path.name}" if "#" not in str(asset_path) else str(asset_path)
     for attempt in range(3):
         proc = run_cmd(
-            ["gh", "release", "upload", tag, str(asset_path), "--clobber"],
+            ["gh", "release", "upload", tag, spec, "--clobber"],
             timeout=900,
         )
         if proc.returncode == 0:
