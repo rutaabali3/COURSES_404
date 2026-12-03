@@ -963,7 +963,8 @@
    "id": 552,
    "name": "Certified Kubernetes Security Specialist Masterclass",
    "url": "https://drive.google.com/drive/folders/11162nf6iusHJMFp7dBrDTa_FL8RrRT_T",
-   "attempts": 1
+   "attempts": 1,
+   "status": "done"
   }
  ]
 }
