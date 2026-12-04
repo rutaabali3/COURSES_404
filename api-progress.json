@@ -101,7 +101,7 @@
    "id": 12,
    "name": "✨ How To Earn $10k/month from Facebook Monetization 😎",
    "url": "https://drive.google.com/drive/folders/137Uj476VhG8RztkBMmmimyGtiJBtROCM",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-137Uj476VhG8RztkBMmmimyGtiJBtROCM",
    "last_error": "no_videos_found"
@@ -119,10 +119,10 @@
    "id": 14,
    "name": "💎 Andreis Ohneisser – AI Visual's Mastery 🎀",
    "url": "https://drive.google.com/drive/folders/11Gdr0NrcUiTQY34zgC9ZLzPFY-NIIy1i",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-11Gdr0NrcUiTQY34zgC9ZLzPFY-NIIy1i",
-   "last_error": "incomplete_download (61/282 failed)"
+   "assets": 2
   },
   {
    "id": 15,
@@ -135,7 +135,7 @@
    "id": 16,
    "name": "🍀 Ai Guy TikTok Monetization Course 🔖",
    "url": "https://drive.google.com/drive/folders/1eL_udKCkhVv3G7LTCY_nKYFA3GR0kiPH",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1eL_udKCkhVv3G7LTCY_nKYFA3GR0kiPH",
    "last_error": "incomplete_processing (1 failed)"
@@ -144,17 +144,19 @@
    "id": 17,
    "name": "🔥 YouTube For Business - Stephanie Kase ☀️",
    "url": "https://drive.google.com/drive/folders/1aAnYS1CJlm4wPK04kmAccAsMBVV_TCHj",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1aAnYS1CJlm4wPK04kmAccAsMBVV_TCHj",
-   "last_error": "incomplete_download (30/269 failed)"
+   "assets": 64
   },
   {
    "id": 18,
    "name": "🎈 Ai & Digital Marketing Live Training By DMT Xtreme 🌜",
    "url": "https://drive.google.com/drive/folders/15ftHO7NgHnDHGh5OeAtldZf0ktL49DGk",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-15ftHO7NgHnDHGh5OeAtldZf0ktL49DGk",
+   "assets": 39
   },
   {
    "id": 19,
@@ -167,8 +169,10 @@
    "id": 20,
    "name": "⚡ Logo Designing Course By Arslan Ali 🤖",
    "url": "https://drive.google.com/drive/folders/1_qdPLHQSF-edDCVq46O2ePsVqMR5WAFH",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1_qdPLHQSF-edDCVq46O2ePsVqMR5WAFH",
+   "assets": 26
   },
   {
    "id": 21,
@@ -188,22 +192,28 @@
    "id": 23,
    "name": "🌟 Laurel Portie - Expert Ad Coaching For 7 Dollar Ads 📚",
    "url": "https://drive.google.com/drive/folders/1MVlPo2W4odgAXeWLT1TKnjldyFY_XBrM",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1MVlPo2W4odgAXeWLT1TKnjldyFY_XBrM",
+   "assets": 113
   },
   {
    "id": 24,
    "name": "💎 Hamza Facebook ads 🎀",
    "url": "https://drive.google.com/drive/folders/1rRi-RW4gdzjj_zAdyYFB9J5aN0aSU41l",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1rRi-RW4gdzjj_zAdyYFB9J5aN0aSU41l",
+   "assets": 146
   },
   {
    "id": 25,
    "name": "🌈 Coach K Teaches Values-Driven Leadership 🦋",
    "url": "https://drive.google.com/drive/folders/1SXfXFPq1mfpxYQHVZtEQm9UZKXmm3uah",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1SXfXFPq1mfpxYQHVZtEQm9UZKXmm3uah",
+   "assets": 19
   },
   {
    "id": 26,
@@ -216,36 +226,46 @@
    "id": 27,
    "name": "🔥 Mastering Excel Become a Power User ☀️",
    "url": "https://drive.google.com/drive/folders/18jQ20PNoKYPHgjFy5HALApmUdlN12evO",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-18jQ20PNoKYPHgjFy5HALApmUdlN12evO",
+   "assets": 26
   },
   {
    "id": 28,
    "name": "🎈 AI Marketing Masterclass Ultimate Roadmap For Marketers 🌜",
    "url": "https://drive.google.com/drive/folders/1ZnXI4pRdJy-gY7uPgKEXLqUeIAsMdhBy",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1ZnXI4pRdJy-gY7uPgKEXLqUeIAsMdhBy",
+   "assets": 15
   },
   {
    "id": 29,
    "name": "🌹 Facebook Ads Batch #3 By Fawaz Ahmed 🎶",
    "url": "https://drive.google.com/drive/folders/1foZNCRC682GDBMezRfH5iYfsJMm9IXLx",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1foZNCRC682GDBMezRfH5iYfsJMm9IXLx",
+   "assets": 9
   },
   {
    "id": 30,
    "name": "⚡ Youtube Pro Academy 🤖",
    "url": "https://drive.google.com/drive/folders/1QJbBpc_tsck3AfCB68NacrfQT_dSbzrK",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1QJbBpc_tsck3AfCB68NacrfQT_dSbzrK",
+   "assets": 40
   },
   {
    "id": 31,
    "name": "🎉 Academy of Animated Art - Compositing for the Lighting Artist ❤",
    "url": "https://drive.google.com/drive/folders/1mkyen7fTC_oEwQLrl_aTKbrlWaaXCmdw",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1mkyen7fTC_oEwQLrl_aTKbrlWaaXCmdw",
+   "assets": 107
   },
   {
    "id": 32,
@@ -265,8 +285,10 @@
    "id": 34,
    "name": "💎 Brian Kurtz - Breakthrough Advertising Bootcamp 2025 plus Bonus 🎀",
    "url": "https://drive.google.com/drive/folders/1tKVVlm5SfMgF-YCJgIaakRJab2h_IzCX",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1tKVVlm5SfMgF-YCJgIaakRJab2h_IzCX",
+   "assets": 18
   },
   {
    "id": 35,
