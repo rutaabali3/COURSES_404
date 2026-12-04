@@ -308,22 +308,28 @@
    "id": 37,
    "name": "🔥 Fiverr Course By Mr Zeff ☀️",
    "url": "https://drive.google.com/drive/folders/1nNBZ3KDoNhaR4vAJnksYHq1_ZGyoOwmB",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1nNBZ3KDoNhaR4vAJnksYHq1_ZGyoOwmB",
+   "assets": 18
   },
   {
    "id": 38,
    "name": "🎈 Waheed Zen 🌜",
    "url": "https://drive.google.com/drive/folders/1H1AHy__lupMvHETGFqul917yS0QxY0cX",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1H1AHy__lupMvHETGFqul917yS0QxY0cX",
+   "assets": 56
   },
   {
    "id": 39,
    "name": "🌹 AKC ( Armash Kamal ) Copywriting Workshop 🎶",
    "url": "https://drive.google.com/drive/folders/1W8c4mDrqkv6Z-uIP-vOD-d008A-OhCGY",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1W8c4mDrqkv6Z-uIP-vOD-d008A-OhCGY",
+   "assets": 6
   },
   {
    "id": 40,
@@ -336,85 +342,109 @@
    "id": 41,
    "name": "🎉 Trial Reels - The Instagram growth feature that feels illegal ❤",
    "url": "https://drive.google.com/drive/folders/1CRW1BZWX52xbRJxzUvCEFGymuUHjefZV",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1CRW1BZWX52xbRJxzUvCEFGymuUHjefZV",
+   "assets": 10
   },
   {
    "id": 42,
    "name": "✨ 90_Second - Go Viral 😎",
    "url": "https://drive.google.com/drive/folders/1YB7ezH26eE-44OKx_c0gVG9VJv73X5tD",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1YB7ezH26eE-44OKx_c0gVG9VJv73X5tD",
+   "assets": 32
   },
   {
    "id": 43,
    "name": "🌟 Justin Brooke - List Building Workshop 📚",
    "url": "https://drive.google.com/drive/folders/1PXu94cc15EXc2_iCaLLTf8MTOxCqvUx2",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1PXu94cc15EXc2_iCaLLTf8MTOxCqvUx2",
+   "assets": 5
   },
   {
    "id": 44,
    "name": "💎 Adam McInnes - GHL Mastery VIP 🎀",
    "url": "https://drive.google.com/drive/folders/1cuiEi9WF-7od__O9Pm3JJ84an4FmyZps",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1cuiEi9WF-7od__O9Pm3JJ84an4FmyZps",
+   "last_error": "incomplete_download (51/71 failed)"
   },
   {
    "id": 45,
    "name": "🌈 Faceless YouTube Channel Automate & Monetize Fast - Firoz Ahmad 🦋",
    "url": "https://drive.google.com/drive/folders/1dnKf22msuyyGO8BjCfeLobNUKvxQUaxI",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1dnKf22msuyyGO8BjCfeLobNUKvxQUaxI",
+   "assets": 29
   },
   {
    "id": 46,
    "name": "🍀 Meg Jackson - The Video Ad Academy 🔖",
    "url": "https://drive.google.com/drive/folders/1X-aOUzGeV31jzPI5b4S4TR9uiY1oyfOu",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1X-aOUzGeV31jzPI5b4S4TR9uiY1oyfOu",
+   "last_error": "incomplete_download (19/52 failed)"
   },
   {
    "id": 47,
    "name": "🔥 War Dogs Academy – War Dogs Academy Course ☀️",
    "url": "https://drive.google.com/drive/folders/1oDP5PxDwQPnprhxyccfQU4jnNlCf8lCV",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1oDP5PxDwQPnprhxyccfQU4jnNlCf8lCV",
+   "last_error": "incomplete_download (29/52 failed)"
   },
   {
    "id": 48,
    "name": "🎈 Gusten Sun - Personal Brand X 🌜",
    "url": "https://drive.google.com/drive/folders/1YUfxJ99pk8QWcqGZTyyVmkO8rD-NUG9B",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1YUfxJ99pk8QWcqGZTyyVmkO8rD-NUG9B",
+   "last_error": "incomplete_download (54/81 failed)"
   },
   {
    "id": 49,
    "name": "🌹 Academic Vitality Courses CA - ACCA 🎶",
    "url": "https://drive.google.com/drive/folders/1BHyvBo_ivGKyguOXtZZKh-fco1_mfkwC",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1BHyvBo_ivGKyguOXtZZKh-fco1_mfkwC",
+   "last_error": "incomplete_download (150/165 failed)"
   },
   {
    "id": 50,
    "name": "⚡ Generative AI Mastermind – Live! 🤖",
    "url": "https://drive.google.com/drive/folders/1nFw4e5Y-9GylSBrC_4sPTm_0r_FpPGiv",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1nFw4e5Y-9GylSBrC_4sPTm_0r_FpPGiv",
+   "last_error": "incomplete_download (6/7 failed)"
   },
   {
    "id": 51,
    "name": "🎉 YouTube Automation Course By Ammar Nisar ❤",
    "url": "https://drive.google.com/drive/folders/1t2oTbk-_wqhOwmiR5jmH5oqDXxmw1LyY",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1t2oTbk-_wqhOwmiR5jmH5oqDXxmw1LyY",
+   "last_error": "incomplete_download (13/14 failed)"
   },
   {
    "id": 52,
    "name": "✨ Algorithm Alphas by Chris Nik 😎",
    "url": "https://drive.google.com/drive/folders/1_KtJBowLvq1t3BUSrPDmzJR6OQ5pw5M4",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1_KtJBowLvq1t3BUSrPDmzJR6OQ5pw5M4",
+   "last_error": "incomplete_download (26/32 failed)"
   },
   {
    "id": 53,
