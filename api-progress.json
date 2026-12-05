@@ -450,10 +450,10 @@
    "id": 53,
    "name": "🌟 The Reels, Tik tok, & Shorts Course by ContentCreator 📚",
    "url": "https://drive.google.com/drive/folders/18j50Vwy_4ATtKAkV0LadMCDOTMaooxf1",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-18j50Vwy_4ATtKAkV0LadMCDOTMaooxf1",
-   "last_error": "incomplete_download (48/48 failed)"
+   "last_error": "incomplete_download (3/48 failed)"
   },
   {
    "id": 54,
@@ -466,37 +466,37 @@
    "id": 55,
    "name": "🌈 Systems Building With AI by Pollinate Trading 🦋",
    "url": "https://drive.google.com/drive/folders/1mM5_AsCI3zrGfBZI0TwYFPB2JsWgXwdw",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1mM5_AsCI3zrGfBZI0TwYFPB2JsWgXwdw",
-   "last_error": "incomplete_download (11/11 failed)"
+   "assets": 9
   },
   {
    "id": 56,
    "name": "🍀 Authority Hacker Pro 2024 🔖",
    "url": "https://drive.google.com/drive/folders/1VQGlGFPzHo5lg_4Y6XWPFsRnoGZxm9uF",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1VQGlGFPzHo5lg_4Y6XWPFsRnoGZxm9uF",
-   "last_error": "incomplete_download (113/113 failed)"
+   "last_error": "incomplete_download (59/113 failed)"
   },
   {
    "id": 57,
    "name": "🔥 Desing Biz Academy - Summer Sales Camp ☀️",
    "url": "https://drive.google.com/drive/folders/1AX6ETh2vydim_vmvNN1-O2cwWq-OpwGt",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1AX6ETh2vydim_vmvNN1-O2cwWq-OpwGt",
-   "last_error": "incomplete_download (12/12 failed)"
+   "assets": 11
   },
   {
    "id": 58,
    "name": "🎈 Brendan Kane – Viral Content Engineering 🌜",
    "url": "https://drive.google.com/drive/folders/1licnexksSDTJL53hmlaeq_2ke6IIHBwT",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1licnexksSDTJL53hmlaeq_2ke6IIHBwT",
-   "last_error": "incomplete_download (21/22 failed)"
+   "assets": 22
   },
   {
    "id": 59,
@@ -509,33 +509,37 @@
    "id": 60,
    "name": "⚡ The SaaS Launchpad by Rob Walling 🤖",
    "url": "https://drive.google.com/drive/folders/1UoOqSv3D7GgSj7bQRgSOGrwC8jf3iI7s",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1UoOqSv3D7GgSj7bQRgSOGrwC8jf3iI7s",
-   "last_error": "no_videos_found_in_listing"
+   "last_error": "no_videos_found"
   },
   {
    "id": 61,
    "name": "🎉 Iman Gadzhi - 8-Figure Personal Brand Chanllenge on YouTube ❤",
    "url": "https://drive.google.com/drive/folders/12MPIY-3wx42_7ew-8yhHBHs7Wzdde0XH",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-12MPIY-3wx42_7ew-8yhHBHs7Wzdde0XH",
-   "last_error": "incomplete_download (5/5 failed)"
+   "assets": 5
   },
   {
    "id": 62,
    "name": "✨ Justin Sung - iCan Study 😎",
    "url": "https://drive.google.com/drive/folders/18tcGhVCUIAESasXJZux3-eMt1-veY39u",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-18tcGhVCUIAESasXJZux3-eMt1-veY39u",
+   "last_error": "incomplete_download (114/133 failed)"
   },
   {
    "id": 63,
    "name": "🌟 Maria Wendt - Dream Team 📚",
    "url": "https://drive.google.com/drive/folders/1vhTpIMSUhLBeP03G38BtpTw2WMRZADYL",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1vhTpIMSUhLBeP03G38BtpTw2WMRZADYL",
+   "assets": 30
   },
   {
    "id": 64,
@@ -548,43 +552,55 @@
    "id": 65,
    "name": "🌈 TAKE CHARGE OF YOUR MONEY ANKUR WARIKO 🦋",
    "url": "https://drive.google.com/drive/folders/1QJ-xRBV-CEXDqAPjbj6Y0719Ycdoc46E",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1QJ-xRBV-CEXDqAPjbj6Y0719Ycdoc46E",
+   "assets": 29
   },
   {
    "id": 66,
    "name": "🍀 Create Intelligent Excel Spreadsheets Enhanced with AI (GPT) 🔖",
    "url": "https://drive.google.com/drive/folders/1mR4JErqvCSndDo-f-1SxSaQxisuFsEQ_",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1mR4JErqvCSndDo-f-1SxSaQxisuFsEQ_",
+   "assets": 19
   },
   {
    "id": 67,
    "name": "🔥 EDITING EDITION VIDEO EDITING COURSE ☀️",
    "url": "https://drive.google.com/drive/folders/1yqdtYKVr9YuvdA4QHIYvHQFZwzBXHd8G",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1yqdtYKVr9YuvdA4QHIYvHQFZwzBXHd8G",
+   "last_error": "no_videos_found"
   },
   {
    "id": 68,
    "name": "🎈 Start an AI agency - personal strategy from an AI influencer 🌜",
    "url": "https://drive.google.com/drive/folders/1YmlKQh8P3RxH6lyfY-4W7L2sJH4-gA6a",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1YmlKQh8P3RxH6lyfY-4W7L2sJH4-gA6a",
+   "assets": 10
   },
   {
    "id": 69,
    "name": "🌹 Shlomo_Genchin_Boring_Products_Fun_Ads_Course_SLENDE 🎶",
    "url": "https://drive.google.com/drive/folders/1GSJ8Q1zR7lW1KiVcWezTK-CQc-06o6F8",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1GSJ8Q1zR7lW1KiVcWezTK-CQc-06o6F8",
+   "assets": 62
   },
   {
    "id": 70,
    "name": "⚡ Grant Cardone 🤖",
    "url": "https://drive.google.com/drive/folders/1eXEkWelmXcZMhWN_S-alxHen_GwzezFU",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1eXEkWelmXcZMhWN_S-alxHen_GwzezFU",
+   "last_error": "incomplete_download (22/59 failed)"
   },
   {
    "id": 71,
