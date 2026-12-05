@@ -527,10 +527,10 @@
    "id": 62,
    "name": "✨ Justin Sung - iCan Study 😎",
    "url": "https://drive.google.com/drive/folders/18tcGhVCUIAESasXJZux3-eMt1-veY39u",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-18tcGhVCUIAESasXJZux3-eMt1-veY39u",
-   "last_error": "incomplete_download (114/133 failed)"
+   "last_error": "incomplete_download (132/133 failed)"
   },
   {
    "id": 63,
@@ -570,7 +570,7 @@
    "id": 67,
    "name": "🔥 EDITING EDITION VIDEO EDITING COURSE ☀️",
    "url": "https://drive.google.com/drive/folders/1yqdtYKVr9YuvdA4QHIYvHQFZwzBXHd8G",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1yqdtYKVr9YuvdA4QHIYvHQFZwzBXHd8G",
    "last_error": "no_videos_found"
@@ -597,10 +597,10 @@
    "id": 70,
    "name": "⚡ Grant Cardone 🤖",
    "url": "https://drive.google.com/drive/folders/1eXEkWelmXcZMhWN_S-alxHen_GwzezFU",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1eXEkWelmXcZMhWN_S-alxHen_GwzezFU",
-   "last_error": "incomplete_download (22/59 failed)"
+   "last_error": "incomplete_download (20/59 failed)"
   },
   {
    "id": 71,
@@ -613,43 +613,55 @@
    "id": 72,
    "name": "✨ Tom Stoic Copywriting Crash Course _ 😎",
    "url": "https://drive.google.com/drive/folders/1lvyouzohUW2nv5-zDbaPcACkQiNWuLaO",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1lvyouzohUW2nv5-zDbaPcACkQiNWuLaO",
+   "assets": 51
   },
   {
    "id": 73,
    "name": "🌟 Data Recovery 📚",
    "url": "https://drive.google.com/drive/folders/16EmtyWBsOnlLjfTtO2gb4Ea-Arp41UvL",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-16EmtyWBsOnlLjfTtO2gb4Ea-Arp41UvL",
+   "last_error": "no_videos_found"
   },
   {
    "id": 74,
    "name": "💎 Pollinate Trading - Systems Building With AI_ 🎀",
    "url": "https://drive.google.com/drive/folders/148D6h9oWIy4zwwtg6FJI54W1Lbe4V1_4",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-148D6h9oWIy4zwwtg6FJI54W1Lbe4V1_4",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 148D6h9oWIy4zwwtg6FJI54W1Lbe4V1_4 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 75,
    "name": "🌈 Ultimate Guide to Creating Presentations with PowerPoint_ 🦋",
    "url": "https://drive.google.com/drive/folders/1vMO0SIGnG1ul2-96PQQR-SsINryWVXww",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1vMO0SIGnG1ul2-96PQQR-SsINryWVXww",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1vMO0SIGnG1ul2-96PQQR-SsINryWVXww (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 76,
    "name": "🍀 THE ULTIMATE GUIDE TO EFFECTIVE COMMUNICATION_ 🔖",
    "url": "https://drive.google.com/drive/folders/1FyE846gYb6B_urVLumiMNnKBX_a-3pXm",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1FyE846gYb6B_urVLumiMNnKBX_a-3pXm",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1FyE846gYb6B_urVLumiMNnKBX_a-3pXm (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 77,
    "name": "🔥 Sunil Minglani Master Trading Course 2025 ☀️",
    "url": "https://drive.google.com/drive/folders/1CmYkcTkAZP7a1qItvTqio1iB4OMp7Ln_",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1CmYkcTkAZP7a1qItvTqio1iB4OMp7Ln_",
+   "assets": 20
   },
   {
    "id": 78,
@@ -669,15 +681,19 @@
    "id": 80,
    "name": "⚡ Rana Ali Nasir Afiliate Marketing _ 🤖",
    "url": "https://drive.google.com/drive/folders/1hXXl5zFCAspNPlQOpgBhKLBFE1PX3UNi",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1hXXl5zFCAspNPlQOpgBhKLBFE1PX3UNi",
+   "assets": 10
   },
   {
    "id": 81,
    "name": "🎉 Video Editing Mastery - Become a Video Editing PRO (CapCut)_ ❤",
    "url": "https://drive.google.com/drive/folders/1o-xgqEi_HvVO5F3zMifr9psMc2tMQPST",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1o-xgqEi_HvVO5F3zMifr9psMc2tMQPST",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1o-xgqEi_HvVO5F3zMifr9psMc2tMQPST (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 82,
@@ -690,29 +706,37 @@
    "id": 83,
    "name": "🌟 Lik Foon - IG Profits Blueprint .__ 📚",
    "url": "https://drive.google.com/drive/folders/1ow-YYD9C1yVhixrK_Qbzt5gXfLqptMG7",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1ow-YYD9C1yVhixrK_Qbzt5gXfLqptMG7",
+   "assets": 22
   },
   {
    "id": 84,
    "name": "💎 Photoshop Compositing Basics Tips Every New User Needs to Know_ 🎀",
    "url": "https://drive.google.com/drive/folders/1wV_2KP6ndeDKYsYm2O39u54XCbaXrNba",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1wV_2KP6ndeDKYsYm2O39u54XCbaXrNba",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1wV_2KP6ndeDKYsYm2O39u54XCbaXrNba (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 85,
    "name": "🌈 Hannah Pippins - Roadmap Exclusive_ 🦋",
    "url": "https://drive.google.com/drive/folders/1YQ4CbCQH3tKjxcrW9Hi_X3nnlNE3FgHH",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1YQ4CbCQH3tKjxcrW9Hi_X3nnlNE3FgHH",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1YQ4CbCQH3tKjxcrW9Hi_X3nnlNE3FgHH (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 86,
    "name": "🍀 The Ultimate Guide to Blogging with AI_ 🔖",
    "url": "https://drive.google.com/drive/folders/1YRZXv_hHcidgAPoJ6M5YvQ9FodXCGt4H",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1YRZXv_hHcidgAPoJ6M5YvQ9FodXCGt4H",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1YRZXv_hHcidgAPoJ6M5YvQ9FodXCGt4H (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 87,
