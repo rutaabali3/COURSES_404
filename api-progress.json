@@ -886,10 +886,10 @@
    "id": 103,
    "name": "🌟 Billy Sticker - Agency On Fire Coaching _ 📚",
    "url": "https://drive.google.com/drive/folders/1up_8eQHyoWP6oNq4nEyxY1upAH-V6DxP",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1up_8eQHyoWP6oNq4nEyxY1upAH-V6DxP",
-   "last_error": "incomplete_download (21/163 failed)"
+   "last_error": "incomplete_download (134/163 failed)"
   },
   {
    "id": 104,
@@ -902,7 +902,7 @@
    "id": 105,
    "name": "🌈 Hamza Baig Automation Accelerator _ 🦋",
    "url": "https://drive.google.com/drive/folders/1ed4g2vM--mT2QQQD0YxIHoQ22ZHX0Dlu",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1ed4g2vM--mT2QQQD0YxIHoQ22ZHX0Dlu",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1ed4g2vM--mT2QQQD0YxIHoQ22ZHX0Dlu (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -911,7 +911,7 @@
    "id": 106,
    "name": "🍀 BLOGGING COURSE_ 🔖",
    "url": "https://drive.google.com/drive/folders/11j7Bk1Hx8Ny8OfYS5FBU303Mjad5KszO",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-11j7Bk1Hx8Ny8OfYS5FBU303Mjad5KszO",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 11j7Bk1Hx8Ny8OfYS5FBU303Mjad5KszO (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -929,7 +929,7 @@
    "id": 108,
    "name": "🎈 Communication Skills For Success - In Business & In Life_ 🌜",
    "url": "https://drive.google.com/drive/folders/12sJvgLxh2vFcBqhw1B6FWcURd6W3Lkhp",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-12sJvgLxh2vFcBqhw1B6FWcURd6W3Lkhp",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 12sJvgLxh2vFcBqhw1B6FWcURd6W3Lkhp (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -938,7 +938,7 @@
    "id": 109,
    "name": "🌹 Camtasia Mastery Beginner to Pro in Video Editing_ 🎶",
    "url": "https://drive.google.com/drive/folders/1fZ92-T8S-2BPG_prbLqIMmG9zs3vkd3r",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1fZ92-T8S-2BPG_prbLqIMmG9zs3vkd3r",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1fZ92-T8S-2BPG_prbLqIMmG9zs3vkd3r (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -947,7 +947,7 @@
    "id": 110,
    "name": "⚡ Academy of Animated Art - Nuke Technical Workshop_ 🤖",
    "url": "https://drive.google.com/drive/folders/1ygtD5dZBL9f8CdvFcThePdDMH-h9ywoc",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1ygtD5dZBL9f8CdvFcThePdDMH-h9ywoc",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1ygtD5dZBL9f8CdvFcThePdDMH-h9ywoc (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -956,50 +956,64 @@
    "id": 111,
    "name": "🎉 Tina Lee – Mobile Editing Magic__ ❤",
    "url": "https://drive.google.com/drive/folders/1UdzPpDhZ9ZiVD9Hgt5Trno7etzYGUZc6",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1UdzPpDhZ9ZiVD9Hgt5Trno7etzYGUZc6",
+   "last_error": "incomplete_download (5/42 failed)"
   },
   {
    "id": 112,
    "name": "✨ The Blender Bros Design Course_ 😎",
    "url": "https://drive.google.com/drive/folders/1GzE5xxhD9_KPpA-l-b7eaAHhYKIEWynF",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1GzE5xxhD9_KPpA-l-b7eaAHhYKIEWynF",
+   "assets": 23
   },
   {
    "id": 113,
    "name": "🌟 Talia Datt Foundr - Social Media Monetization _ 📚",
    "url": "https://drive.google.com/drive/folders/1-_4rKI2FHm0MC4Ux3uvz3ri0zGrKLkbx",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1-_4rKI2FHm0MC4Ux3uvz3ri0zGrKLkbx",
+   "last_error": "incomplete_download (29/48 failed)"
   },
   {
    "id": 114,
    "name": "💎 The Branding Journal – The Ultimate Brand Building System _ 🎀",
    "url": "https://drive.google.com/drive/folders/1W5gwy5X-oR_ImxbphaucOBFRAVNpozGq",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1W5gwy5X-oR_ImxbphaucOBFRAVNpozGq",
+   "assets": 60
   },
   {
    "id": 115,
    "name": "🌈 Capcut Video Editing for Social Media Reels Shorts Videos_ 🦋",
    "url": "https://drive.google.com/drive/folders/1PejwaMS3SNn0p-Ouqqpv2LpQ-Uhb68lG",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1PejwaMS3SNn0p-Ouqqpv2LpQ-Uhb68lG",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1PejwaMS3SNn0p-Ouqqpv2LpQ-Uhb68lG (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 116,
    "name": "🍀 Badar Tanveer Trading Course_ 🔖",
    "url": "https://drive.google.com/drive/folders/147IyrLsqs87zb31jALKqXEzwjzZgw2K4",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-147IyrLsqs87zb31jALKqXEzwjzZgw2K4",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 147IyrLsqs87zb31jALKqXEzwjzZgw2K4 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 117,
    "name": "🔥 Adi Singh - Video Editing Secrets February 2025 ☀️",
    "url": "https://drive.google.com/drive/folders/1VjHnyj4Eg5PjCgZtH3g5BtcbfHxNENZ3",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1VjHnyj4Eg5PjCgZtH3g5BtcbfHxNENZ3",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1VjHnyj4Eg5PjCgZtH3g5BtcbfHxNENZ3 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 118,
@@ -1012,15 +1026,19 @@
    "id": 119,
    "name": "🌹 (Saddam Kassim) MY SECRET TO EARN RS 50000 PER MONTH WITH WORDPRESS 🎶",
    "url": "https://drive.google.com/drive/folders/1s9toT51XePVanMBhSZpl38wM-CbEkxJE",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1s9toT51XePVanMBhSZpl38wM-CbEkxJE",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1s9toT51XePVanMBhSZpl38wM-CbEkxJE (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 120,
    "name": "⚡ Faisal Saleh Hayat Fb Ads Course 🤖",
    "url": "https://drive.google.com/drive/folders/1wZ8ZaB0WchCzHVNo-LkTIsoPsS7crKtW",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1wZ8ZaB0WchCzHVNo-LkTIsoPsS7crKtW",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1wZ8ZaB0WchCzHVNo-LkTIsoPsS7crKtW (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 121,
