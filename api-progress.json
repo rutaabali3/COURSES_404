@@ -956,10 +956,10 @@
    "id": 111,
    "name": "🎉 Tina Lee – Mobile Editing Magic__ ❤",
    "url": "https://drive.google.com/drive/folders/1UdzPpDhZ9ZiVD9Hgt5Trno7etzYGUZc6",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1UdzPpDhZ9ZiVD9Hgt5Trno7etzYGUZc6",
-   "last_error": "incomplete_download (5/42 failed)"
+   "assets": 42
   },
   {
    "id": 112,
@@ -974,10 +974,10 @@
    "id": 113,
    "name": "🌟 Talia Datt Foundr - Social Media Monetization _ 📚",
    "url": "https://drive.google.com/drive/folders/1-_4rKI2FHm0MC4Ux3uvz3ri0zGrKLkbx",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1-_4rKI2FHm0MC4Ux3uvz3ri0zGrKLkbx",
-   "last_error": "incomplete_download (29/48 failed)"
+   "assets": 48
   },
   {
    "id": 114,
@@ -992,7 +992,7 @@
    "id": 115,
    "name": "🌈 Capcut Video Editing for Social Media Reels Shorts Videos_ 🦋",
    "url": "https://drive.google.com/drive/folders/1PejwaMS3SNn0p-Ouqqpv2LpQ-Uhb68lG",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1PejwaMS3SNn0p-Ouqqpv2LpQ-Uhb68lG",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1PejwaMS3SNn0p-Ouqqpv2LpQ-Uhb68lG (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -1001,7 +1001,7 @@
    "id": 116,
    "name": "🍀 Badar Tanveer Trading Course_ 🔖",
    "url": "https://drive.google.com/drive/folders/147IyrLsqs87zb31jALKqXEzwjzZgw2K4",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-147IyrLsqs87zb31jALKqXEzwjzZgw2K4",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 147IyrLsqs87zb31jALKqXEzwjzZgw2K4 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -1010,7 +1010,7 @@
    "id": 117,
    "name": "🔥 Adi Singh - Video Editing Secrets February 2025 ☀️",
    "url": "https://drive.google.com/drive/folders/1VjHnyj4Eg5PjCgZtH3g5BtcbfHxNENZ3",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1VjHnyj4Eg5PjCgZtH3g5BtcbfHxNENZ3",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1VjHnyj4Eg5PjCgZtH3g5BtcbfHxNENZ3 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -1026,7 +1026,7 @@
    "id": 119,
    "name": "🌹 (Saddam Kassim) MY SECRET TO EARN RS 50000 PER MONTH WITH WORDPRESS 🎶",
    "url": "https://drive.google.com/drive/folders/1s9toT51XePVanMBhSZpl38wM-CbEkxJE",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1s9toT51XePVanMBhSZpl38wM-CbEkxJE",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1s9toT51XePVanMBhSZpl38wM-CbEkxJE (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -1035,7 +1035,7 @@
    "id": 120,
    "name": "⚡ Faisal Saleh Hayat Fb Ads Course 🤖",
    "url": "https://drive.google.com/drive/folders/1wZ8ZaB0WchCzHVNo-LkTIsoPsS7crKtW",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1wZ8ZaB0WchCzHVNo-LkTIsoPsS7crKtW",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1wZ8ZaB0WchCzHVNo-LkTIsoPsS7crKtW (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -1044,57 +1044,73 @@
    "id": 121,
    "name": "🎉 Master Image Editing unique Lightroom & Photoshop Shorcuts_ ❤",
    "url": "https://drive.google.com/drive/folders/1mrQNEyTInCxEbapHMabW9SXVmjWGCfGO",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1mrQNEyTInCxEbapHMabW9SXVmjWGCfGO",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1mrQNEyTInCxEbapHMabW9SXVmjWGCfGO (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 122,
    "name": "✨ Cyndi Zaweski - Short-Form Storytelling_ 😎",
    "url": "https://drive.google.com/drive/folders/192KnKFOj_f8vTfyLMMSJBXDsnDFFt-TQ",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-192KnKFOj_f8vTfyLMMSJBXDsnDFFt-TQ",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 192KnKFOj_f8vTfyLMMSJBXDsnDFFt-TQ (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 123,
    "name": "🌟 Design Tiny House _ 📚",
    "url": "https://drive.google.com/drive/folders/1S6gJPT0MdzmyOsDJ6qEGgoI66zHRsJMd",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1S6gJPT0MdzmyOsDJ6qEGgoI66zHRsJMd",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1S6gJPT0MdzmyOsDJ6qEGgoI66zHRsJMd (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 124,
    "name": "💎 Amazon A.i. Passive Income Strategy_ 🎀",
    "url": "https://drive.google.com/drive/folders/18Bf7nouiw5sZGdApPdEgbhpK60VgW8gV",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-18Bf7nouiw5sZGdApPdEgbhpK60VgW8gV",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 18Bf7nouiw5sZGdApPdEgbhpK60VgW8gV (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 125,
    "name": "🌈 High Contrast YouTube Thumbnail Youtube Thumbnails that Pop__ 🦋",
    "url": "https://drive.google.com/drive/folders/1apCTGDWraWeN4slea5i1lqj6qtmb4s5m",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1apCTGDWraWeN4slea5i1lqj6qtmb4s5m",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1apCTGDWraWeN4slea5i1lqj6qtmb4s5m (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 126,
    "name": "🍀 Saravanan Ganesh – Easy Rank and Bank Mini Course__ 🔖",
    "url": "https://drive.google.com/drive/folders/1ntPwvjTgI4qwP0JsqGq6eJythrQdmldP",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1ntPwvjTgI4qwP0JsqGq6eJythrQdmldP",
+   "assets": 26
   },
   {
    "id": 127,
    "name": "🔥 Amazon S3 Mastery Bootcamp 2025_ ☀️",
    "url": "https://drive.google.com/drive/folders/1GmH4na6s7_u9sH7sU-bEYxkwJFALunIE",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1GmH4na6s7_u9sH7sU-bEYxkwJFALunIE",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1GmH4na6s7_u9sH7sU-bEYxkwJFALunIE (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 128,
    "name": "🎈 Daraz Hands-on-Experience Course 2.0 ._ 🌜",
    "url": "https://drive.google.com/drive/folders/1fE38E23f9vo0k_Ka4SR3MmAA_OFzytHf",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1fE38E23f9vo0k_Ka4SR3MmAA_OFzytHf",
+   "last_error": "incomplete_download (14/14 failed)"
   },
   {
    "id": 129,
