@@ -1019,7 +1019,7 @@
    "id": 118,
    "name": "🎈 Adi Singh - Video Editing Secrets - February 2025🌜",
    "url": "https://drive.google.com/drive/folders/1pyELyuD2y3bYO0BiLFcAYCXX9V_4u006",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1pyELyuD2y3bYO0BiLFcAYCXX9V_4u006",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1pyELyuD2y3bYO0BiLFcAYCXX9V_4u006 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -1134,7 +1134,7 @@
    "id": 131,
    "name": "🎉 YouTube Automation Full Course By Awais ecom_ ❤",
    "url": "https://drive.google.com/drive/folders/1JT6504E_J3Jggcbp53mvSkxeFjyyj6lc",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1JT6504E_J3Jggcbp53mvSkxeFjyyj6lc",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1JT6504E_J3Jggcbp53mvSkxeFjyyj6lc (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -1143,7 +1143,7 @@
    "id": 132,
    "name": "✨ Capcut Editing Tutorials_ 😎",
    "url": "https://drive.google.com/drive/folders/1qdJBpGNh584_nYQn-_wbmgr5cCuGt7BW",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1qdJBpGNh584_nYQn-_wbmgr5cCuGt7BW",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1qdJBpGNh584_nYQn-_wbmgr5cCuGt7BW (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -1152,7 +1152,7 @@
    "id": 133,
    "name": "🌟 Malala Teaches Creating Changes_ 📚",
    "url": "https://drive.google.com/drive/folders/19kSs3aUEPV7b30D0xckAEVm9smKQYT3l",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-19kSs3aUEPV7b30D0xckAEVm9smKQYT3l",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 19kSs3aUEPV7b30D0xckAEVm9smKQYT3l (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -1170,7 +1170,7 @@
    "id": 135,
    "name": "🌈 Everyday English _° 🦋",
    "url": "https://drive.google.com/drive/folders/1HbfIXTpeqt1vZbQqSyxcUobZGZnBkCBu",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1HbfIXTpeqt1vZbQqSyxcUobZGZnBkCBu",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1HbfIXTpeqt1vZbQqSyxcUobZGZnBkCBu (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -1186,7 +1186,7 @@
    "id": 137,
    "name": "🔥 Aryan Tripathi Advanced Facebook Ads Course_ ☀️",
    "url": "https://drive.google.com/drive/folders/1d64jLLYa0p-w4y_4PRCQj750cSdbF-Ki",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1d64jLLYa0p-w4y_4PRCQj750cSdbF-Ki",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1d64jLLYa0p-w4y_4PRCQj750cSdbF-Ki (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -1195,22 +1195,28 @@
    "id": 138,
    "name": "🎈 Ezra Firestone - Smart Ecommerce_ 🌜",
    "url": "https://drive.google.com/drive/folders/1tiRMyUhxZ6jegAWvJsVAMJK20gSvqq8F",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1tiRMyUhxZ6jegAWvJsVAMJK20gSvqq8F",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1tiRMyUhxZ6jegAWvJsVAMJK20gSvqq8F (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 139,
    "name": "🌹 Grant Cardone - Advanced Sales Negotiation Certification_ 🎶",
    "url": "https://drive.google.com/drive/folders/1OjkRQ_MEJuxike9En_tG5yny10SivDtP",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1OjkRQ_MEJuxike9En_tG5yny10SivDtP",
+   "last_error": "incomplete_download (124/984 failed)"
   },
   {
    "id": 140,
    "name": "⚡ 15 Million products 🤖",
    "url": "https://drive.google.com/drive/folders/1YtOjSVDS64wTzoZpLqDppSwT_CSiM_SY",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1YtOjSVDS64wTzoZpLqDppSwT_CSiM_SY",
+   "last_error": "no_videos_found_in_listing"
   },
   {
    "id": 141,
@@ -1223,15 +1229,19 @@
    "id": 142,
    "name": "✨ Steal My Ads – UPDATED FOR 2024 Steal 100 of the HOTTEST Client-Getting Ads_ 😎",
    "url": "https://drive.google.com/drive/folders/1vzq1WU7J0BNCfFEkGUC2pTXtN9pSZxo3",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1vzq1WU7J0BNCfFEkGUC2pTXtN9pSZxo3",
+   "assets": 151
   },
   {
    "id": 143,
    "name": "🌟 Marketing Mindset_ 📚",
    "url": "https://drive.google.com/drive/folders/1oFNUtGzW3Daq52VJMjJlHV-LyWT9EpjO",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1oFNUtGzW3Daq52VJMjJlHV-LyWT9EpjO",
+   "assets": 9
   },
   {
    "id": 144,
@@ -1251,29 +1261,37 @@
    "id": 146,
    "name": "🍀 Mastering Google Docs - Complete Google Docs Course _ 🔖",
    "url": "https://drive.google.com/drive/folders/1Ue_vvHm2KdJEYOMeWfccbtsk542l-mZ_",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1Ue_vvHm2KdJEYOMeWfccbtsk542l-mZ_",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1Ue_vvHm2KdJEYOMeWfccbtsk542l-mZ_ (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 147,
    "name": "🔥 Become a Social Media Design Pro—No Experience Needed! _ ☀️",
    "url": "https://drive.google.com/drive/folders/1nkV3-6vSd5rJuP0zeiDueJwCCcARgoOW",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1nkV3-6vSd5rJuP0zeiDueJwCCcARgoOW",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1nkV3-6vSd5rJuP0zeiDueJwCCcARgoOW (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 148,
    "name": "🎈 Atlas Forex Trading Course_ 🌜",
    "url": "https://drive.google.com/drive/folders/1T5Fl50DqkdxZZFPI6E80CFC70TJHQZcM",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1T5Fl50DqkdxZZFPI6E80CFC70TJHQZcM",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1T5Fl50DqkdxZZFPI6E80CFC70TJHQZcM (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 149,
    "name": "🌹 Domestika - 3D Character Modeling for Organic and Hard Surfaces 🎶",
    "url": "https://drive.google.com/drive/folders/1K1BVzdj5px0WPA5ky5TnRV5njPcjmrLv",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1K1BVzdj5px0WPA5ky5TnRV5njPcjmrLv",
+   "assets": 27
   },
   {
    "id": 150,
