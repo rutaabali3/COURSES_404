@@ -251,6 +251,63 @@ function drawRoundedRect(ctx, x, y, w, h, r) {
   ctx.closePath();
 }
 
+function cleanCertificateTitle(title) {
+  let clean = String(title || "");
+  try {
+    clean = clean
+      .replace(/[\p{Extended_Pictographic}\p{Regional_Indicator}\u200D\uFE0E\uFE0F\u20E3]/gu, " ")
+      .replace(/[\u{1F000}-\u{1FAFF}\u2600-\u27BF]/gu, " ");
+  } catch (e) {
+    clean = clean.replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]|[\u2600-\u27BF\uFE0E\uFE0F\u200D\u20E3]/g, " ");
+  }
+  clean = clean
+    .replace(/\s+/g, " ")
+    .trim()
+    .replace(/^[\s._-]+/, "")
+    .replace(/(?:\s*\._+|\s+_+|\s*_+)\s*$/, "")
+    .trim();
+  return clean || String(title || "").trim() || "Course";
+}
+
+function computeWrappedLines(ctx, text, maxWidth) {
+  const words = String(text || "").split(/\s+/).filter(Boolean);
+  const lines = [];
+  let current = "";
+  for (let i = 0; i < words.length; i++) {
+    const test = current ? current + " " + words[i] : words[i];
+    if (ctx.measureText(test).width <= maxWidth) {
+      current = test;
+    } else {
+      if (current) lines.push(current);
+      current = words[i];
+    }
+  }
+  if (current) lines.push(current);
+  return lines;
+}
+
+function drawFittedCourseTitle(ctx, text, x, y, maxWidth, maxBottomY) {
+  const sizes = [38, 34, 30, 26, 22];
+  const availH = Math.max(48, maxBottomY - y);
+  for (let i = 0; i < sizes.length; i++) {
+    const size = sizes[i];
+    const lineHeight = Math.round(size * 1.26);
+    ctx.font = "700 " + size + "px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+    const lines = computeWrappedLines(ctx, text, maxWidth);
+    if (lines.length * lineHeight <= availH) {
+      for (let j = 0; j < lines.length; j++) {
+        ctx.fillText(lines[j], x, y + j * lineHeight);
+      }
+      return lines.length;
+    }
+  }
+  const fallbackSize = 22;
+  const fallbackLH = Math.round(fallbackSize * 1.26);
+  const maxLines = Math.max(1, Math.floor(availH / fallbackLH));
+  ctx.font = "700 " + fallbackSize + "px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  return wrapTextLeft(ctx, text, x, y, maxWidth, fallbackLH, maxLines);
+}
+
 function wrapTextLeft(ctx, text, x, y, maxWidth, lineHeight, maxLines) {
   const words = String(text || "").split(/\s+/).filter(Boolean);
   const lines = [];
@@ -541,15 +598,16 @@ function renderCertificate() {
   ctx.font = "600 22px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
   ctx.fillText("FOR SUCCESSFULLY COMPLETING THE COURSE", padX, 650);
 
-  // Course Title
-  ctx.fillStyle = "#0f172a";
-  ctx.font = "700 38px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
-  ctx.textBaseline = "top";
-  wrapTextLeft(ctx, activeCourse.title, padX, 694, contentMaxW, 48, 2);
-
-  // Bottom 2-column row: Date (left) | QR Verify (right)
+  // Course Title (emoji-free, auto-fitted so the full title displays)
+  const displayCourseTitle = cleanCertificateTitle(activeCourse.title);
   const footerLineY = 918;
   const colRightX = W - 108;
+
+  ctx.fillStyle = "#0f172a";
+  ctx.textBaseline = "top";
+  drawFittedCourseTitle(ctx, displayCourseTitle, padX, 694, contentMaxW, footerLineY - 72);
+
+  // Bottom 2-column row: Date (left) | QR Verify (right)
 
   // Left: Date
   ctx.textAlign = "left";
@@ -577,7 +635,7 @@ function renderCertificate() {
     verifyUrl.searchParams.set("id", issuedRecordId);
   } else {
     verifyUrl.searchParams.set("name", studentName);
-    verifyUrl.searchParams.set("course", activeCourse.title);
+    verifyUrl.searchParams.set("course", displayCourseTitle);
     verifyUrl.searchParams.set("date", completionDateText);
   }
 
@@ -600,7 +658,7 @@ async function syncCertificateRecord() {
       body: JSON.stringify({
         name: studentName,
         courseTag: activeCourse.tag,
-        courseTitle: activeCourse.title,
+        courseTitle: cleanCertificateTitle(activeCourse.title),
         completionDate: completionDateText,
         completedCount: activeStats.completedCount,
         totalCount: activeStats.totalCount
