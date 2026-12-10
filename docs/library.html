@@ -184,30 +184,20 @@ function createUdemyCourseCard(course) {
 
   // URL to dedicated Udemy learning classroom
   const playerUrl = "course.html?id=" + encodeURIComponent(course.tag) + (DEMO_MODE ? "&demo=1" : "");
+  const certUrl = "certificate.html?id=" + encodeURIComponent(course.tag) + (DEMO_MODE ? "&demo=1" : "");
 
-  // Check if an image asset exists in the release
-  let bannerHtml = "";
-  if (course.images && course.images.length > 0) {
-    const bannerUrl = course.images[0].browser_download_url;
-    bannerHtml =
-      "<div class='card-banner'>" +
-      "<img class='card-banner-img' src='" + bannerUrl + "' alt='" + course.title.replace(/"/g, "&quot;") + "' loading='lazy'>" +
-      "<div class='play-hover-overlay'>" +
-      "<div class='play-btn-circle'><svg width='20' height='20' viewBox='0 0 24 24' fill='currentColor'><polygon points='5 3 19 12 5 21 5 3'></polygon></svg></div>" +
-      "</div>" +
-      "</div>";
-  } else {
-    bannerHtml =
-      "<div class='card-banner' style='background:" + palette.bg + "'>" +
-      "<div class='card-vector-banner'>" +
-      "<div class='banner-badge' style='color:" + palette.accent + "'>" + meta.category + "</div>" +
-      "<div class='banner-icon'>" + meta.icon + "</div>" +
-      "</div>" +
-      "<div class='play-hover-overlay'>" +
-      "<div class='play-btn-circle'><svg width='20' height='20' viewBox='0 0 24 24' fill='currentColor'><polygon points='5 3 19 12 5 21 5 3'></polygon></svg></div>" +
-      "</div>" +
-      "</div>";
-  }
+  // Use uploaded banner image if present; otherwise auto-generate a title card image
+  const bannerUrl = (course.images && course.images.length > 0)
+    ? course.images[0].browser_download_url
+    : CourseEngine.generateCourseCardImage(course, meta, palette);
+
+  const bannerHtml =
+    "<div class='card-banner'>" +
+    "<img class='card-banner-img' src='" + bannerUrl + "' alt='" + course.title.replace(/"/g, "&quot;") + "' loading='lazy'>" +
+    "<div class='play-hover-overlay'>" +
+    "<div class='play-btn-circle'><svg width='20' height='20' viewBox='0 0 24 24' fill='currentColor'><polygon points='5 3 19 12 5 21 5 3'></polygon></svg></div>" +
+    "</div>" +
+    "</div>";
 
   // Progress Bar HTML
   let progressHtml = "";
@@ -265,6 +255,7 @@ function createUdemyCourseCard(course) {
     "</div>" +
     "<div class='card-footer'>" +
     "<a class='" + actionClass + "' href='" + playerUrl + "'>" + actionText + "</a>" +
+    (stats.isCompleted ? "<a class='btn-card-cert' href='" + certUrl + "'>Certificate</a>" : "") +
     "</div>";
 
   // Clicking anywhere on card opens the course

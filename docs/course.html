@@ -27,6 +27,7 @@
       <span>Progress:</span>
       <strong id="headerProgressPct">0%</strong>
     </div>
+    <a class="btn-certificate" id="btnCertificate" href="#" hidden>Get Certificate</a>
     <button class="btn-toggle-sidebar" id="toggleSidebarBtn" title="Toggle curriculum sidebar">
       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="15" y1="3" x2="15" y2="21"></line></svg>
       Course Content
@@ -130,6 +131,13 @@
         <p style="color:var(--ink-muted);font-size:14px;line-height:1.6">
           This course is part of the free <strong>Courses 404</strong> video library. All lessons decrypt client-side directly in your browser. Progress is saved automatically on this device.
         </p>
+        <div class="certificate-banner" id="certificateBanner" hidden>
+          <div class="certificate-banner-text">
+            <strong>Course Completed!</strong>
+            <span>You finished all lectures in this course. Claim your personalized certificate of completion.</span>
+          </div>
+          <a class="btn-primary" id="btnClaimCertificate" href="#">Claim Certificate &rarr;</a>
+        </div>
       </div>
 
       <div class="tab-pane" id="tab-resources">
@@ -240,6 +248,9 @@ const backLink = document.getElementById("backLink");
 const metaEncryption = document.getElementById("metaEncryption");
 const metaFileSize = document.getElementById("metaFileSize");
 const metaProgressRatio = document.getElementById("metaProgressRatio");
+const btnCertificate = document.getElementById("btnCertificate");
+const certificateBanner = document.getElementById("certificateBanner");
+const btnClaimCertificate = document.getElementById("btnClaimCertificate");
 const resourcesList = document.getElementById("resourcesList");
 const resCount = document.getElementById("resCount");
 
@@ -659,6 +670,16 @@ function updateProgressUI() {
   sidebarProgressPctText.textContent = stats.percent + "%";
   sidebarProgressFill.style.width = stats.percent + "%";
   metaProgressRatio.textContent = stats.completedCount + " of " + stats.totalCount + " completed (" + stats.percent + "%)";
+
+  const certUrl = "certificate.html?id=" + encodeURIComponent(activeCourse.tag) + (DEMO_MODE ? "&demo=1" : "");
+  if (btnCertificate) {
+    btnCertificate.href = certUrl;
+    btnCertificate.hidden = !stats.isCompleted;
+  }
+  if (certificateBanner && btnClaimCertificate) {
+    btnClaimCertificate.href = certUrl;
+    certificateBanner.hidden = !stats.isCompleted;
+  }
 }
 
 /* ═══════════════ CURRICULUM SIDEBAR RENDERING ═══════════════ */

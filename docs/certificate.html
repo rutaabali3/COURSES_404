@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Certificate of Completion — Courses 404</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231c1b18'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3E404%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="theme.css">
+<style>
+  .cert-page {
+    max-width: 1040px;
+    margin: 36px auto 64px;
+    padding: 0 20px;
+  }
+  .cert-controls {
+    background: var(--surface, #ffffff);
+    border: 1px solid var(--line, #e2e0d8);
+    border-radius: 16px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .cert-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1 1 280px;
+  }
+  .cert-field label {
+    font-size: 12.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--ink-muted);
+  }
+  .cert-field input {
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--line, #d4d1c7);
+    font: 500 15px var(--sans);
+    color: var(--ink);
+    background: var(--bg, #faf9f5);
+  }
+  .cert-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .cert-canvas-wrap {
+    background: #ffffff;
+    border: 1px solid var(--line, #e2e0d8);
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.06);
+  }
+  .cert-canvas-wrap canvas {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+  }
+  .cert-locked {
+    background: var(--surface, #ffffff);
+    border: 1px solid var(--line, #e2e0d8);
+    border-radius: 16px;
+    padding: 48px 28px;
+    text-align: center;
+  }
+  .cert-locked h2 {
+    margin: 0 0 10px;
+    font-size: 24px;
+  }
+  .cert-locked p {
+    margin: 0 0 22px;
+    color: var(--ink-muted);
+    font-size: 15px;
+  }
+  @media print {
+    .cert-page {
+      max-width: 100%;
+      margin: 0;
+      padding: 0;
+    }
+    .cert-canvas-wrap {
+      border: none;
+      box-shadow: none;
+      padding: 0;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header no-print">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">Courses&nbsp;<em>404</em></a>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="library.html">Library</a>
+      <a id="backToCourseNav" class="nav-cta" href="library.html">Back to Course</a>
+    </nav>
+  </div>
+</header>
+
+<main class="cert-page">
+  <div id="certUnlocked" hidden>
+    <div class="cert-controls no-print">
+      <div class="cert-field">
+        <label for="studentNameInput">Recipient Name on Certificate</label>
+        <input id="studentNameInput" type="text" maxlength="64" placeholder="Enter your full name">
+      </div>
+      <div class="cert-actions">
+        <button class="btn btn-primary" id="btnDownloadPng" type="button">Download PNG</button>
+        <button class="btn btn-outline" id="btnPrintCert" type="button">Print / Save PDF</button>
+      </div>
+    </div>
+
+    <div class="cert-canvas-wrap">
+      <canvas id="certCanvas" width="1600" height="1131"></canvas>
+    </div>
+  </div>
+
+  <div id="certLocked" class="cert-locked" hidden>
+    <h2>Certificate Locked</h2>
+    <p id="certLockedMsg">Complete all lectures in this course to unlock your certificate.</p>
+    <a class="btn btn-primary" id="btnResumeCourse" href="library.html">Continue Course &rarr;</a>
+  </div>
+
+  <div id="certLoading" class="cert-locked">
+    <h2>Preparing Certificate…</h2>
+    <p>Loading course details and completion status.</p>
+  </div>
+</main>
+
+<script src="player-engine.js"></script>
+<script src="proxy.js"></script>
+<script src="site-config.js"></script>
+<script>
+"use strict";
+
+const NAME_STORAGE_KEY = "courses404_student_name";
+const PROXY = (typeof window.MEDIA_PROXY === "string" && /^https:\/\//.test(window.MEDIA_PROXY))
+  ? window.MEDIA_PROXY.replace(/\/+$/, "") : null;
+const API = "https://api.github.com";
+
+const params = new URLSearchParams(location.search);
+const targetTag = params.get("id") || "";
+const DEMO_MODE = params.get("demo") === "1";
+
+const certLoading = document.getElementById("certLoading");
+const certLocked = document.getElementById("certLocked");
+const certLockedMsg = document.getElementById("certLockedMsg");
+const certUnlocked = document.getElementById("certUnlocked");
+const btnResumeCourse = document.getElementById("btnResumeCourse");
+const backToCourseNav = document.getElementById("backToCourseNav");
+const studentNameInput = document.getElementById("studentNameInput");
+const certCanvas = document.getElementById("certCanvas");
+const btnDownloadPng = document.getElementById("btnDownloadPng");
+const btnPrintCert = document.getElementById("btnPrintCert");
+
+let activeCourse = null;
+let completionDateText = "";
+let certificateId = "";
+
+function getDemoModel() {
+  const mk = function (name, size) {
+    return { name: name, size: size, state: "uploaded", browser_download_url: "#", demo: true, enc: true };
+  };
+  return CourseEngine.buildCourseModel([
+    {
+      tag_name: "webm-43",
+      name: "YouTube Automation & AI Cash Cow Channels",
+      created_at: new Date(Date.now() - 3600e3).toISOString(),
+      assets: [
+        mk("01_Getting_Started__01-welcome.webm.enc", 181 * 1048576),
+        mk("01_Getting_Started__02-niches.webm.enc", 74 * 1048576),
+        mk("02_AI_Production__03-scripts.webm.enc", 133 * 1048576),
+        mk("02_AI_Production__04-voiceover.webm.enc", 228 * 1048576),
+        mk("03_Scaling__05-monetization.webm.enc", 312 * 1048576)
+      ]
+    }
+  ]);
+}
+
+async function fetchReleases(repo) {
+  const all = [];
+  for (let p = 1; p <= 20; p++) {
+    const path = "/repos/" + encodeURIComponent(repo.owner) + "/" + encodeURIComponent(repo.repo) +
+      "/releases?per_page=100&page=" + p;
+    const url = (PROXY ? PROXY + path : API + path);
+    const res = await fetch(url, { headers: { Accept: "application/vnd.github+json" } });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const batch = await res.json();
+    if (!Array.isArray(batch) || !batch.length) break;
+    all.push.apply(all, batch);
+    if (batch.length < 100) break;
+  }
+  return all;
+}
+
+function makeCertId(tag) {
+  let hash = 0;
+  const src = (tag || "course") + "|" + completionDateText;
+  for (let i = 0; i < src.length; i++) {
+    hash = ((hash << 5) - hash) + src.charCodeAt(i);
+    hash |= 0;
+  }
+  const hex = Math.abs(hash).toString(16).toUpperCase().padStart(8, "0");
+  return "C404-" + hex.slice(0, 4) + "-" + hex.slice(4, 8);
+}
+
+function wrapText(ctx, text, x, y, maxWidth, lineHeight, maxLines) {
+  const words = String(text || "").split(/\s+/).filter(Boolean);
+  const lines = [];
+  let current = "";
+  for (let i = 0; i < words.length; i++) {
+    const test = current ? current + " " + words[i] : words[i];
+    if (ctx.measureText(test).width <= maxWidth) {
+      current = test;
+    } else {
+      if (current) lines.push(current);
+      current = words[i];
+      if (lines.length === maxLines - 1) {
+        lines.push(current + (i < words.length - 1 ? "…" : ""));
+        current = "";
+        break;
+      }
+    }
+  }
+  if (current) lines.push(current);
+  for (let j = 0; j < lines.length; j++) {
+    ctx.fillText(lines[j], x, y + j * lineHeight);
+  }
+  return lines.length;
+}
+
+function renderCertificate() {
+  if (!activeCourse || !certCanvas) return;
+  const ctx = certCanvas.getContext("2d");
+  const W = certCanvas.width;
+  const H = certCanvas.height;
+  const meta = CourseEngine.extractCourseMeta(activeCourse.title);
+  const studentName = (studentNameInput.value || "").trim() || "Valued Student";
+
+  // Ivory background
+  ctx.fillStyle = "#fcfbf7";
+  ctx.fillRect(0, 0, W, H);
+
+  // Outer deep forest border
+  ctx.strokeStyle = "#0d6b4f";
+  ctx.lineWidth = 14;
+  ctx.strokeRect(36, 36, W - 72, H - 72);
+
+  // Inner gold accent border
+  ctx.strokeStyle = "#c9a227";
+  ctx.lineWidth = 3;
+  ctx.strokeRect(58, 58, W - 116, H - 116);
+
+  // Subtle corner ornaments
+  const corners = [
+    [58, 58], [W - 58, 58], [58, H - 58], [W - 58, H - 58]
+  ];
+  ctx.fillStyle = "#c9a227";
+  corners.forEach(function (pt) {
+    ctx.beginPath();
+    ctx.arc(pt[0], pt[1], 8, 0, Math.PI * 2);
+    ctx.fill();
+  });
+
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+
+  // Brand header
+  ctx.fillStyle = "#0d6b4f";
+  ctx.font = "700 28px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  ctx.fillText("COURSES 404", W / 2, 150);
+
+  // Main heading
+  ctx.fillStyle = "#1c1b18";
+  ctx.font = "700 62px Georgia, 'Times New Roman', serif";
+  ctx.fillText("Certificate of Completion", W / 2, 232);
+
+  // Gold divider
+  ctx.strokeStyle = "#c9a227";
+  ctx.lineWidth = 3;
+  ctx.beginPath();
+  ctx.moveTo(W / 2 - 140, 290);
+  ctx.lineTo(W / 2 + 140, 290);
+  ctx.stroke();
+
+  // Presented to
+  ctx.fillStyle = "#5f5d56";
+  ctx.font = "500 24px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  ctx.fillText("THIS IS PROUDLY PRESENTED TO", W / 2, 365);
+
+  // Student Name
+  ctx.fillStyle = "#0d6b4f";
+  ctx.font = "700 68px Georgia, 'Times New Roman', serif";
+  ctx.fillText(studentName, W / 2, 460);
+
+  // Underline under name
+  const nameWidth = Math.min(820, Math.max(380, ctx.measureText(studentName).width + 80));
+  ctx.strokeStyle = "#d9d6cc";
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(W / 2 - nameWidth / 2, 514);
+  ctx.lineTo(W / 2 + nameWidth / 2, 514);
+  ctx.stroke();
+
+  // Course completion line
+  ctx.fillStyle = "#5f5d56";
+  ctx.font = "500 24px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  ctx.fillText("FOR SUCCESSFULLY COMPLETING THE COURSE", W / 2, 585);
+
+  // Course Title
+  ctx.fillStyle = "#1c1b18";
+  ctx.font = "700 40px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  wrapText(ctx, activeCourse.title, W / 2, 665, 1180, 52, 2);
+
+  // Course details line
+  ctx.fillStyle = "#5f5d56";
+  ctx.font = "500 22px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  const lectures = activeCourse.videos.length;
+  ctx.fillText(
+    meta.category + "  •  " + lectures + " Lecture" + (lectures === 1 ? "" : "s") +
+    "  •  Instructor: " + meta.instructor,
+    W / 2,
+    785
+  );
+
+  // Bottom signatures & seal
+  const sigY = 945;
+
+  // Left: Date
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#1c1b18";
+  ctx.font = "600 24px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  ctx.fillText(completionDateText, 360, sigY - 22);
+  ctx.strokeStyle = "#b8b4a8";
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(210, sigY + 10);
+  ctx.lineTo(510, sigY + 10);
+  ctx.stroke();
+  ctx.fillStyle = "#5f5d56";
+  ctx.font = "500 18px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  ctx.fillText("DATE OF COMPLETION", 360, sigY + 42);
+
+  // Center: Verified Seal
+  ctx.save();
+  ctx.translate(W / 2, sigY - 4);
+  ctx.fillStyle = "#0d6b4f";
+  ctx.beginPath();
+  ctx.arc(0, 0, 58, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.strokeStyle = "#c9a227";
+  ctx.lineWidth = 4;
+  ctx.beginPath();
+  ctx.arc(0, 0, 50, 0, Math.PI * 2);
+  ctx.stroke();
+  ctx.fillStyle = "#ffffff";
+  ctx.font = "700 20px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  ctx.fillText("VERIFIED", 0, -8);
+  ctx.font = "600 16px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  ctx.fillStyle = "#f5dc82";
+  ctx.fillText("100%", 0, 18);
+  ctx.restore();
+
+  // Right: Certificate ID
+  ctx.fillStyle = "#1c1b18";
+  ctx.font = "600 22px 'Roboto Mono', monospace, sans-serif";
+  ctx.fillText(certificateId, W - 360, sigY - 22);
+  ctx.strokeStyle = "#b8b4a8";
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(W - 510, sigY + 10);
+  ctx.lineTo(W - 210, sigY + 10);
+  ctx.stroke();
+  ctx.fillStyle = "#5f5d56";
+  ctx.font = "500 18px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  ctx.fillText("CERTIFICATE ID", W - 360, sigY + 42);
+}
+
+async function init() {
+  let model = [];
+  if (DEMO_MODE) {
+    model = getDemoModel();
+  } else {
+    const repo = CourseEngine.detectRepo(location);
+    if (!repo) {
+      model = getDemoModel();
+    } else {
+      try {
+        const releases = await fetchReleases(repo);
+        model = CourseEngine.buildCourseModel(releases);
+      } catch (e) {
+        model = getDemoModel();
+      }
+    }
+  }
+
+  activeCourse = model.find(function (c) {
+    return c.tag === targetTag || (targetTag && c.title.toLowerCase().includes(targetTag.toLowerCase()));
+  }) || model[0];
+
+  certLoading.hidden = true;
+
+  if (!activeCourse) {
+    certLocked.hidden = false;
+    certLockedMsg.textContent = "Course not found. Return to the library to choose a course.";
+    return;
+  }
+
+  const courseUrl = "course.html?id=" + encodeURIComponent(activeCourse.tag) + (DEMO_MODE ? "&demo=1" : "");
+  backToCourseNav.href = courseUrl;
+  btnResumeCourse.href = courseUrl;
+
+  const stats = CourseEngine.calculateCourseStats(activeCourse.tag, activeCourse.videos.length);
+  if (!stats.isCompleted && !DEMO_MODE) {
+    certLocked.hidden = false;
+    certLockedMsg.textContent =
+      "You have completed " + stats.completedCount + " of " + stats.totalCount +
+      " lectures (" + stats.percent + "%). Finish all lectures to unlock your certificate.";
+    return;
+  }
+
+  const prog = CourseEngine.getCourseProgress(activeCourse.tag);
+  const ts = prog.updatedAt ? new Date(prog.updatedAt) : new Date();
+  completionDateText = ts.toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric" });
+  certificateId = makeCertId(activeCourse.tag);
+
+  try {
+    studentNameInput.value = localStorage.getItem(NAME_STORAGE_KEY) || "";
+  } catch (e) {}
+
+  certUnlocked.hidden = false;
+  renderCertificate();
+}
+
+studentNameInput.addEventListener("input", function () {
+  try {
+    localStorage.setItem(NAME_STORAGE_KEY, studentNameInput.value);
+  } catch (e) {}
+  renderCertificate();
+});
+
+btnDownloadPng.addEventListener("click", function () {
+  if (!activeCourse) return;
+  const link = document.createElement("a");
+  const safeSlug = String(activeCourse.tag || "course").replace(/[^a-z0-9_-]+/gi, "-").toLowerCase();
+  link.download = "certificate-" + safeSlug + ".png";
+  link.href = certCanvas.toDataURL("image/png");
+  link.click();
+});
+
+btnPrintCert.addEventListener("click", function () {
+  window.print();
+});
+
+init();
+</script>
+</body>
+</html>

@@ -361,6 +361,182 @@
     return palettes[idx];
   }
 
+  function wrapCanvasText(ctx, text, maxWidth, maxLines) {
+    const words = String(text || "").split(/\s+/).filter(Boolean);
+    const lines = [];
+    let current = "";
+    for (let i = 0; i < words.length; i++) {
+      const test = current ? current + " " + words[i] : words[i];
+      if (ctx.measureText(test).width <= maxWidth) {
+        current = test;
+      } else {
+        if (current) lines.push(current);
+        current = words[i];
+        if (lines.length === maxLines - 1) {
+          // Last allowed line: append remaining words and truncate if needed
+          const rest = [current].concat(words.slice(i + 1)).join(" ");
+          let clipped = rest;
+          while (clipped.length > 3 && ctx.measureText(clipped + "…").width > maxWidth) {
+            clipped = clipped.slice(0, -1).trim();
+          }
+          lines.push(clipped !== rest ? clipped + "…" : clipped);
+          return lines;
+        }
+      }
+    }
+    if (current) lines.push(current);
+    return lines.length ? lines : ["Untitled Course"];
+  }
+
+  function drawRoundedRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.lineTo(x + w - r, y);
+    ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+    ctx.lineTo(x + w, y + h - r);
+    ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+    ctx.lineTo(x + r, y + h);
+    ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+    ctx.lineTo(x, y + r);
+    ctx.quadraticCurveTo(x, y, x + r, y);
+    ctx.closePath();
+  }
+
+  /**
+   * Automatically generates a 16:9 PNG title card image from course metadata.
+   */
+  function generateCourseCardImage(course, meta, palette) {
+    const width = 1200;
+    const height = 675;
+    const info = meta || extractCourseMeta(course && course.title);
+    const pal = palette || generateBannerStyle(course && course.title);
+    const title = cleanCourseTitle(course && course.title);
+    const lectures = (course && Array.isArray(course.videos)) ? course.videos.length : 0;
+    const sizeText = formatBytes(course && course.total ? course.total : 0);
+
+    try {
+      const canvas = document.createElement("canvas");
+      canvas.width = width;
+      canvas.height = height;
+      const ctx = canvas.getContext("2d");
+      if (!ctx) throw new Error("2D context unavailable");
+
+      // Extract hex stops from CSS linear-gradient if present
+      const hexMatches = String(pal.bg || "").match(/#[0-9a-fA-F]{6}/g) || ["#0f2027", "#203a43", "#2c5364"];
+      const grad = ctx.createLinearGradient(0, 0, width, height);
+      grad.addColorStop(0, hexMatches[0]);
+      grad.addColorStop(0.55, hexMatches[Math.min(1, hexMatches.length - 1)]);
+      grad.addColorStop(1, hexMatches[hexMatches.length - 1]);
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, width, height);
+
+      // Subtle dark scrim for crisp text contrast
+      ctx.fillStyle = "rgba(10, 14, 20, 0.34)";
+      ctx.fillRect(0, 0, width, height);
+
+      // Decorative radial glow
+      const glow = ctx.createRadialGradient(width * 0.85, height * 0.2, 20, width * 0.85, height * 0.2, 420);
+      glow.addColorStop(0, "rgba(255, 255, 255, 0.14)");
+      glow.addColorStop(1, "rgba(255, 255, 255, 0)");
+      ctx.fillStyle = glow;
+      ctx.fillRect(0, 0, width, height);
+
+      // Subtle dot pattern
+      ctx.fillStyle = "rgba(255, 255, 255, 0.06)";
+      for (let gx = 60; gx < width; gx += 48) {
+        for (let gy = 60; gy < height; gy += 48) {
+          ctx.beginPath();
+          ctx.arc(gx, gy, 1.5, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+
+      const pad = 72;
+
+      // Top-left category badge
+      const catText = (info.category || "Course").toUpperCase();
+      ctx.font = "600 22px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+      const catW = ctx.measureText(catText).width + 44;
+      drawRoundedRect(ctx, pad, 62, catW, 48, 24);
+      ctx.fillStyle = "rgba(255, 255, 255, 0.14)";
+      ctx.fill();
+      ctx.strokeStyle = pal.accent || "#ffffff";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.fillStyle = "#ffffff";
+      ctx.textBaseline = "middle";
+      ctx.fillText(catText, pad + 22, 87);
+
+      // Top-right brand mark
+      const brandText = "COURSES 404";
+      ctx.font = "700 20px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+      const brandW = ctx.measureText(brandText).width;
+      ctx.fillStyle = "rgba(255, 255, 255, 0.72)";
+      ctx.fillText(brandText, width - pad - brandW, 87);
+
+      // Main course title
+      const fontSize = title.length > 52 ? 48 : 56;
+      const lineHeight = fontSize * 1.24;
+      ctx.font = "700 " + fontSize + "px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+      const lines = wrapCanvasText(ctx, title, width - pad * 2, 3);
+      const blockH = lines.length * lineHeight;
+      let startY = Math.max(175, (height - blockH) / 2 + 12);
+
+      ctx.fillStyle = "#ffffff";
+      ctx.textBaseline = "top";
+      ctx.shadowColor = "rgba(0, 0, 0, 0.35)";
+      ctx.shadowBlur = 12;
+      for (let i = 0; i < lines.length; i++) {
+        ctx.fillText(lines[i], pad, startY + i * lineHeight);
+      }
+      ctx.shadowBlur = 0;
+
+      // Bottom divider
+      const footerY = height - 122;
+      ctx.strokeStyle = "rgba(255, 255, 255, 0.2)";
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(pad, footerY);
+      ctx.lineTo(width - pad, footerY);
+      ctx.stroke();
+
+      // Bottom metadata
+      ctx.font = "500 24px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+      ctx.fillStyle = "rgba(255, 255, 255, 0.9)";
+      ctx.textBaseline = "middle";
+      const metaParts = [
+        info.instructor ? "By " + info.instructor : "Featured Course",
+        lectures + " lecture" + (lectures === 1 ? "" : "s"),
+        sizeText
+      ].filter(Boolean);
+      ctx.fillText(metaParts.join("   •   "), pad, footerY + 52);
+
+      // Bottom-right FREE pill
+      const freeText = "FREE";
+      ctx.font = "700 20px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+      const freeW = ctx.measureText(freeText).width + 36;
+      drawRoundedRect(ctx, width - pad - freeW, footerY + 32, freeW, 40, 20);
+      ctx.fillStyle = pal.accent || "#38ef7d";
+      ctx.fill();
+      ctx.fillStyle = "#0e1419";
+      ctx.fillText(freeText, width - pad - freeW + 18, footerY + 53);
+
+      return canvas.toDataURL("image/png");
+    } catch (e) {
+      // Fallback SVG data URI if Canvas is unavailable
+      const safeTitle = title.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+      const safeCat = (info.category || "Course").replace(/&/g, "&amp;").replace(/</g, "&lt;");
+      const svg =
+        "<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='675' viewBox='0 0 1200 675'>" +
+        "<rect width='1200' height='675' fill='#1b263b'/>" +
+        "<text x='72' y='96' fill='#778da9' font-family='sans-serif' font-size='26' font-weight='bold'>" + safeCat + "</text>" +
+        "<text x='72' y='320' fill='#ffffff' font-family='sans-serif' font-size='48' font-weight='bold'>" + safeTitle.slice(0, 42) + "</text>" +
+        "<text x='72' y='590' fill='#cbd5e1' font-family='sans-serif' font-size='26'>" + lectures + " lectures • " + sizeText + "</text>" +
+        "</svg>";
+      return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+    }
+  }
+
   /* ═══════════════ CURRICULUM STRUCTURING ═══════════════ */
 
   function structureCurriculum(videos) {
@@ -522,6 +698,7 @@
     normalizeCourseTitle,
     extractCourseMeta,
     generateBannerStyle,
+    generateCourseCardImage,
     structureCurriculum,
     buildCourseModel,
     detectRepo
