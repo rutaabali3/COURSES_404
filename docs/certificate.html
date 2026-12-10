@@ -147,6 +147,7 @@ const NAME_STORAGE_KEY = "courses404_student_name";
 const PROXY = (typeof window.MEDIA_PROXY === "string" && /^https:\/\//.test(window.MEDIA_PROXY))
   ? window.MEDIA_PROXY.replace(/\/+$/, "") : null;
 const API = "https://api.github.com";
+const MAX_PAGES = 100;
 
 const params = new URLSearchParams(location.search);
 const targetTag = params.get("id") || "";
@@ -164,8 +165,10 @@ const btnDownloadPng = document.getElementById("btnDownloadPng");
 const btnPrintCert = document.getElementById("btnPrintCert");
 
 let activeCourse = null;
+let activeStats = null;
 let completionDateText = "";
-let certificateId = "";
+let issuedRecordId = "";
+let syncTimer = null;
 
 function getDemoModel() {
   const mk = function (name, size) {
@@ -189,12 +192,32 @@ function getDemoModel() {
 
 async function fetchReleases(repo) {
   const all = [];
-  for (let p = 1; p <= 20; p++) {
-    const path = "/repos/" + encodeURIComponent(repo.owner) + "/" + encodeURIComponent(repo.repo) +
-      "/releases?per_page=100&page=" + p;
-    const url = (PROXY ? PROXY + path : API + path);
-    const res = await fetch(url, { headers: { Accept: "application/vnd.github+json" } });
-    if (!res.ok) throw new Error("HTTP " + res.status);
+  let useProxy = !!PROXY;
+  for (let p = 1; p <= MAX_PAGES; p++) {
+    let url = useProxy
+      ? PROXY + "/releases?per_page=100&page=" + p
+      : API + "/repos/" + encodeURIComponent(repo.owner) + "/" + encodeURIComponent(repo.repo) +
+        "/releases?per_page=100&page=" + p;
+    let res = null;
+    try {
+      res = await fetch(url, { headers: { Accept: "application/vnd.github+json" } });
+    } catch (e) {
+      res = null;
+    }
+    if ((!res || !res.ok) && useProxy) {
+      useProxy = false;
+      url = API + "/repos/" + encodeURIComponent(repo.owner) + "/" + encodeURIComponent(repo.repo) +
+        "/releases?per_page=100&page=" + p;
+      try {
+        res = await fetch(url, { headers: { Accept: "application/vnd.github+json" } });
+      } catch (e) {
+        res = null;
+      }
+    }
+    if (!res || !res.ok) {
+      if (p === 1) throw new Error("HTTP " + (res ? res.status : "network error"));
+      break;
+    }
     const batch = await res.json();
     if (!Array.isArray(batch) || !batch.length) break;
     all.push.apply(all, batch);
@@ -550,9 +573,13 @@ function renderCertificate() {
   const qrSize = 146;
   const qrCenterX = colRightX - qrSize / 2;
   const verifyUrl = new URL("verify.html", location.href);
-  verifyUrl.searchParams.set("name", studentName);
-  verifyUrl.searchParams.set("course", activeCourse.title);
-  verifyUrl.searchParams.set("date", completionDateText);
+  if (issuedRecordId) {
+    verifyUrl.searchParams.set("id", issuedRecordId);
+  } else {
+    verifyUrl.searchParams.set("name", studentName);
+    verifyUrl.searchParams.set("course", activeCourse.title);
+    verifyUrl.searchParams.set("date", completionDateText);
+  }
 
   drawQrBox(ctx, qrCenterX, footerLineY - 40, qrSize, verifyUrl.toString());
 
@@ -562,8 +589,39 @@ function renderCertificate() {
   ctx.fillText("VERIFY CREDENTIAL", qrCenterX, footerLineY + 56);
 }
 
+async function syncCertificateRecord() {
+  if (!activeCourse || !activeStats || DEMO_MODE || !activeStats.isCompleted) return;
+  const studentName = (studentNameInput.value || "").trim();
+  if (!studentName) return;
+  try {
+    const res = await fetch("/api/certificates", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        name: studentName,
+        courseTag: activeCourse.tag,
+        courseTitle: activeCourse.title,
+        completionDate: completionDateText,
+        completedCount: activeStats.completedCount,
+        totalCount: activeStats.totalCount
+      })
+    });
+    if (!res.ok) return;
+    const data = await res.json();
+    if (data && data.ok && data.certificate && data.certificate.id) {
+      if (issuedRecordId !== data.certificate.id) {
+        issuedRecordId = data.certificate.id;
+        renderCertificate();
+      }
+    }
+  } catch (e) {
+    // Graceful fallback when running without Vercel Functions
+  }
+}
+
 async function init() {
   let model = [];
+  let fetchFailed = false;
   if (DEMO_MODE) {
     model = getDemoModel();
   } else {
@@ -575,20 +633,29 @@ async function init() {
         const releases = await fetchReleases(repo);
         model = CourseEngine.buildCourseModel(releases);
       } catch (e) {
-        model = getDemoModel();
+        fetchFailed = true;
       }
     }
   }
 
-  activeCourse = model.find(function (c) {
-    return c.tag === targetTag || (targetTag && c.title.toLowerCase().includes(targetTag.toLowerCase()));
-  }) || model[0];
+  activeCourse = targetTag
+    ? model.find(function (c) {
+        return c.tag === targetTag || c.title.toLowerCase().includes(targetTag.toLowerCase());
+      })
+    : model[0];
 
   certLoading.hidden = true;
 
   if (!activeCourse) {
+    if (targetTag) {
+      const retryUrl = "course.html?id=" + encodeURIComponent(targetTag) + (DEMO_MODE ? "&demo=1" : "");
+      backToCourseNav.href = retryUrl;
+      btnResumeCourse.href = retryUrl;
+    }
     certLocked.hidden = false;
-    certLockedMsg.textContent = "Course not found. Return to the library to choose a course.";
+    certLockedMsg.textContent = fetchFailed
+      ? "Could not load course details. Please check your connection and try again."
+      : "Course not found. Return to the library to choose a course.";
     return;
   }
 
@@ -597,6 +664,7 @@ async function init() {
   btnResumeCourse.href = courseUrl;
 
   const stats = CourseEngine.calculateCourseStats(activeCourse.tag, activeCourse.videos.length);
+  activeStats = stats;
   if (!stats.isCompleted && !DEMO_MODE) {
     certLocked.hidden = false;
     certLockedMsg.textContent =
@@ -608,7 +676,6 @@ async function init() {
   const prog = CourseEngine.getCourseProgress(activeCourse.tag);
   const ts = prog.updatedAt ? new Date(prog.updatedAt) : new Date();
   completionDateText = ts.toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric" });
-  certificateId = makeCertId(activeCourse.tag);
 
   try {
     studentNameInput.value = localStorage.getItem(NAME_STORAGE_KEY) || "";
@@ -616,13 +683,17 @@ async function init() {
 
   certUnlocked.hidden = false;
   renderCertificate();
+  syncCertificateRecord();
 }
 
 studentNameInput.addEventListener("input", function () {
   try {
     localStorage.setItem(NAME_STORAGE_KEY, studentNameInput.value);
   } catch (e) {}
+  issuedRecordId = "";
   renderCertificate();
+  clearTimeout(syncTimer);
+  syncTimer = setTimeout(syncCertificateRecord, 600);
 });
 
 btnDownloadPng.addEventListener("click", function () {

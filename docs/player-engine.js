@@ -177,6 +177,10 @@
   }
 
   const blobCache = new Map(); // key -> { url, size }
+  const inFlightDecrypts = new Map(); // key -> Promise<string>
+  const VIDEO_DB_NAME = "courses404_video_cache";
+  const VIDEO_STORE_NAME = "videos";
+  const VIDEO_DB_MAX_ITEMS = 20;
 
   function cachePut(key, blob) {
     if (blobCache.has(key)) {
@@ -187,7 +191,7 @@
     }
     const url = URL.createObjectURL(blob);
     blobCache.set(key, { url: url, size: blob.size });
-    while (blobCache.size > 5) {
+    while (blobCache.size > VIDEO_DB_MAX_ITEMS) {
       const oldest = blobCache.keys().next().value;
       try {
         URL.revokeObjectURL(blobCache.get(oldest).url);
@@ -195,6 +199,132 @@
       blobCache.delete(oldest);
     }
     return url;
+  }
+
+  function openVideoDb() {
+    return new Promise(function (resolve) {
+      if (typeof indexedDB === "undefined") {
+        resolve(null);
+        return;
+      }
+      try {
+        const req = indexedDB.open(VIDEO_DB_NAME, 1);
+        req.onupgradeneeded = function () {
+          const db = req.result;
+          if (!db.objectStoreNames.contains(VIDEO_STORE_NAME)) {
+            const store = db.createObjectStore(VIDEO_STORE_NAME, { keyPath: "key" });
+            store.createIndex("updatedAt", "updatedAt", { unique: false });
+          }
+        };
+        req.onsuccess = function () { resolve(req.result); };
+        req.onerror = function () { resolve(null); };
+      } catch (e) {
+        resolve(null);
+      }
+    });
+  }
+
+  async function getCachedVideoUrl(key) {
+    if (blobCache.has(key)) {
+      const hit = blobCache.get(key);
+      blobCache.delete(key);
+      blobCache.set(key, hit);
+      return hit.url;
+    }
+    const db = await openVideoDb();
+    if (!db) return null;
+    return await new Promise(function (resolve) {
+      try {
+        const tx = db.transaction(VIDEO_STORE_NAME, "readonly");
+        const req = tx.objectStore(VIDEO_STORE_NAME).get(key);
+        req.onsuccess = function () {
+          const rec = req.result;
+          if (rec && rec.blob) {
+            resolve(cachePut(key, rec.blob));
+          } else {
+            resolve(null);
+          }
+        };
+        req.onerror = function () { resolve(null); };
+      } catch (e) {
+        resolve(null);
+      }
+    });
+  }
+
+  async function putCachedVideoBlob(key, blob) {
+    const url = cachePut(key, blob);
+    const db = await openVideoDb();
+    if (!db) return url;
+    await new Promise(function (resolve) {
+      try {
+        const tx = db.transaction(VIDEO_STORE_NAME, "readwrite");
+        const store = tx.objectStore(VIDEO_STORE_NAME);
+        store.put({ key: key, blob: blob, updatedAt: Date.now() });
+        tx.oncomplete = function () { resolve(); };
+        tx.onerror = function () { resolve(); };
+      } catch (e) {
+        resolve();
+      }
+    });
+    // Trim oldest entries beyond VIDEO_DB_MAX_ITEMS
+    try {
+      const tx2 = db.transaction(VIDEO_STORE_NAME, "readwrite");
+      const store2 = tx2.objectStore(VIDEO_STORE_NAME);
+      const countReq = store2.count();
+      countReq.onsuccess = function () {
+        let excess = (countReq.result || 0) - VIDEO_DB_MAX_ITEMS;
+        if (excess <= 0) return;
+        const idx = store2.index("updatedAt");
+        idx.openCursor().onsuccess = function (ev) {
+          const cursor = ev.target.result;
+          if (cursor && excess > 0) {
+            store2.delete(cursor.primaryKey);
+            excess--;
+            cursor.continue();
+          }
+        };
+      };
+    } catch (e) {}
+    return url;
+  }
+
+  async function getOrDecryptAsset(asset, creds, proxyUrl, onProgress) {
+    if (!asset) throw new Error("Missing lesson asset");
+    if (!asset.enc) return asset.browser_download_url;
+    const key = asset.name + "|" + asset.browser_download_url;
+
+    const existing = await getCachedVideoUrl(key);
+    if (existing) return existing;
+
+    if (inFlightDecrypts.has(key)) {
+      return await inFlightDecrypts.get(key);
+    }
+
+    const job = (async function () {
+      if (!proxyUrl || !creds || !asset.browser_download_url || asset.browser_download_url === "#") {
+        throw new Error("Proxy or encryption key missing");
+      }
+      const buf = await fetchWithProgress(
+        proxyUrl + "?url=" + encodeURIComponent(asset.browser_download_url),
+        function (pct) {
+          if (onProgress) onProgress(pct, "downloading");
+        }
+      );
+      if (onProgress) onProgress(99, "decrypting");
+      const plain = await decryptEnc(buf, creds);
+      const fmt = detectVideoFormat(plain, asset.name);
+      if (!fmt.valid) throw new Error("Corrupted or invalid decrypted video file");
+      const blob = new Blob([plain], { type: fmt.mime });
+      return await putCachedVideoBlob(key, blob);
+    })();
+
+    inFlightDecrypts.set(key, job);
+    try {
+      return await job;
+    } finally {
+      inFlightDecrypts.delete(key);
+    }
   }
 
   async function fetchWithProgress(url, onPct) {
@@ -686,6 +816,9 @@
     isMP4,
     detectVideoFormat,
     cachePut,
+    getCachedVideoUrl,
+    putCachedVideoBlob,
+    getOrDecryptAsset,
     blobCache,
     fetchWithProgress,
     b64ToBytes,

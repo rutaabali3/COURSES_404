@@ -960,7 +960,7 @@ p {
 }
 
 .catalog-content {
-  padding: 32px 0 64px;
+  padding: 32px clamp(16px, 3vw, 36px) 64px;
 }
 
 .results-summary {
@@ -970,13 +970,33 @@ p {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 
 /* Udemy Course Card */
 .course-grid {
   display: grid;
   gap: 26px;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+}
+
+@media (max-width: 1024px) {
+  .catalog-content {
+    padding: 28px 20px 56px;
+  }
+  .course-grid {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .catalog-content {
+    padding: 22px 16px 48px;
+  }
+  .course-grid {
+    gap: 18px;
+  }
 }
 
 .udemy-card {
@@ -1799,4 +1819,52 @@ video::-webkit-media-controls-overflow-menu-list-item:nth-child(n) {
   body {
     background: #ffffff !important;
   }
+}
+
+/* ── Pagination Bar (library.html) ─────────────────────────────────── */
+.pagination-bar {
+  margin-top: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.page-btn {
+  min-width: 40px;
+  height: 40px;
+  padding: 0 14px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--md-sys-color-outline-variant);
+  background: var(--md-sys-color-surface);
+  color: var(--md-sys-color-on-surface);
+  font: 600 13.5px var(--sans);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--md-hover-transition);
+}
+
+.page-btn:hover:not(:disabled) {
+  background: var(--md-sys-color-surface-container-high);
+  border-color: var(--md-sys-color-outline);
+}
+
+.page-btn.active {
+  background: var(--md-sys-color-primary);
+  border-color: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+}
+
+.page-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.page-ellipsis {
+  padding: 0 6px;
+  color: var(--md-sys-color-on-surface-variant);
+  font-weight: 600;
 }

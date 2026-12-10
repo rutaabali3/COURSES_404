@@ -416,7 +416,7 @@ async function loadAndDecryptLesson(index, autoPlayImmediately) {
         const buf = CourseEngine.b64ToBytes(DEMO_ENC_DATA);
         const plain = await CourseEngine.decryptEnc(buf, creds);
         const blob = new Blob([plain], { type: "video/webm" });
-        const blobUrl = CourseEngine.cachePut(cacheKey, blob);
+        const blobUrl = await CourseEngine.putCachedVideoBlob(cacheKey, blob);
         onLessonDecrypted(index, blobUrl, autoPlayImmediately);
       } catch (err) {
         onLessonDecryptError(index, asset, err.message);
@@ -439,7 +439,7 @@ async function loadAndDecryptLesson(index, autoPlayImmediately) {
         const fmt = CourseEngine.detectVideoFormat(plain, asset.name);
         if (!fmt.valid) throw new Error("Corrupted or invalid decrypted video file");
         const blob = new Blob([plain], { type: fmt.mime });
-        const blobUrl = CourseEngine.cachePut(cacheKey, blob);
+        const blobUrl = await CourseEngine.putCachedVideoBlob(cacheKey, blob);
         onLessonDecrypted(index, blobUrl, autoPlayImmediately);
       } catch (err) {
         onLessonDecryptError(index, asset, err.message);
@@ -500,14 +500,14 @@ async function playLessonAtIndex(index, autoPlayImmediately) {
     return;
   }
 
-  // Encrypted asset — check cache first
+  // Encrypted asset — check memory + IndexedDB persistent cache first
   const cacheKey = asset.name + "|" + asset.browser_download_url;
-  if (CourseEngine.blobCache.has(cacheKey)) {
-    const hit = CourseEngine.blobCache.get(cacheKey);
-    CourseEngine.blobCache.delete(cacheKey);
-    CourseEngine.blobCache.set(cacheKey, hit);
+  const cachedUrl = await CourseEngine.getCachedVideoUrl(cacheKey);
+  if (cachedUrl) {
+    lessonLoadState.set(index, { status: "ready", blobUrl: cachedUrl, error: null });
+    updateLessonSidebarBadge(index);
     hideOverlay();
-    videoPlayer.src = hit.url;
+    videoPlayer.src = cachedUrl;
     if (autoPlayImmediately !== false) {
       videoPlayer.play().catch(function () {});
     }
@@ -556,7 +556,7 @@ filePicker.addEventListener("change", async function () {
     if (!fmt.valid) throw new Error("Selected file is not a valid decrypted video");
     const blob = new Blob([plain], { type: fmt.mime });
     const cacheKey = asset.name + "|" + asset.browser_download_url;
-    const blobUrl = CourseEngine.cachePut(cacheKey, blob);
+    const blobUrl = await CourseEngine.putCachedVideoBlob(cacheKey, blob);
     onLessonDecrypted(targetIndex, blobUrl, true);
   } catch (err) {
     onLessonDecryptError(targetIndex, asset, err.message);
@@ -956,6 +956,47 @@ async function init() {
   }
 
   playLessonAtIndex(startIdx, false);
+  predecryptRemainingLessons(startIdx);
+}
+
+async function predecryptRemainingLessons(startIdx) {
+  if (!flatLessons.length) return;
+  const order = [];
+  for (let offset = 1; offset < flatLessons.length; offset++) {
+    order.push((startIdx + offset) % flatLessons.length);
+  }
+
+  // Mark any already-cached lessons from library.html immediately
+  for (let i = 0; i < flatLessons.length; i++) {
+    const asset = flatLessons[i].asset;
+    if (!asset || !asset.enc) continue;
+    const key = asset.name + "|" + asset.browser_download_url;
+    const hit = await CourseEngine.getCachedVideoUrl(key);
+    if (hit) {
+      lessonLoadState.set(i, { status: "ready", blobUrl: hit, error: null });
+      updateLessonSidebarBadge(i);
+    }
+  }
+
+  let cursor = 0;
+  const concurrency = 2;
+
+  async function worker() {
+    while (cursor < order.length) {
+      const idx = order[cursor++];
+      const asset = flatLessons[idx] && flatLessons[idx].asset;
+      if (!asset || !asset.enc) continue;
+      const state = lessonLoadState.get(idx);
+      if (state && (state.status === "ready" || state.status === "loading" || state.status === "decrypting")) {
+        continue;
+      }
+      await loadAndDecryptLesson(idx, false);
+    }
+  }
+
+  for (let w = 0; w < Math.min(concurrency, order.length); w++) {
+    worker();
+  }
 }
 
 /* Embedded Demo Sample Encrypted Payload */

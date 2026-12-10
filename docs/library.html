@@ -101,6 +101,8 @@
     <div class="course-grid" id="courseGrid">
       <div class="skel">Loading course catalog…</div>
     </div>
+
+    <nav class="pagination-bar" id="paginationBar" aria-label="Course pages" hidden></nav>
   </main>
 
   <!-- Footer -->
@@ -143,14 +145,17 @@ const PROXY = (typeof window.MEDIA_PROXY === "string" && /^https:\/\//.test(wind
 const DEMO_MODE = new URLSearchParams(location.search).get("demo") === "1";
 const DEMO_AUTH = { configured: true, key: "demo:demo" };
 const AUTH = DEMO_MODE ? DEMO_AUTH : (window.SITE_AUTH || { configured: false });
+const creds = (AUTH.configured && typeof AUTH.key === "string" && AUTH.key) || null;
 
 const API = "https://api.github.com";
 const MAX_PAGES = 100;
+const PAGE_SIZE = 9;
 
 /* DOM elements */
 const app = document.getElementById("app");
 const landing = document.getElementById("landing");
 const courseGrid = document.getElementById("courseGrid");
+const paginationBar = document.getElementById("paginationBar");
 const searchBox = document.getElementById("searchBox");
 const categoryPills = document.getElementById("categoryPills");
 const resultsCount = document.getElementById("resultsCount");
@@ -164,6 +169,8 @@ const statTotalLessonsDone = document.getElementById("statTotalLessonsDone");
 
 let currentCourses = [];
 let activeCategory = "all";
+let currentPage = 1;
+let predecryptRunId = 0;
 
 /* ═══════════════ COURSE CARD COMPONENT ═══════════════ */
 
@@ -266,10 +273,11 @@ function createUdemyCourseCard(course) {
   return card;
 }
 
-/* ═══════════════ RENDERING & FILTERING ═══════════════ */
+/* ═══════════════ RENDERING, PAGINATION & FILTERING ═══════════════ */
 
 function renderCatalog(courses) {
   currentCourses = courses;
+  currentPage = 1;
   updateGlobalStats();
 
   if (!courses.length) {
@@ -279,13 +287,9 @@ function renderCatalog(courses) {
       "<p>New courses will appear here automatically as they are processed.</p>" +
       "</div>";
     resultsCount.textContent = "0 courses";
+    if (paginationBar) paginationBar.hidden = true;
     return;
   }
-
-  courseGrid.innerHTML = "";
-  courses.forEach(function (c) {
-    courseGrid.appendChild(createUdemyCourseCard(c));
-  });
 
   applyFilter();
 }
@@ -298,25 +302,21 @@ function updateGlobalStats() {
   statTotalLessonsDone.textContent = stats.totalCompletedLessons;
 }
 
-function applyFilter() {
+function getFilteredCourses() {
   const q = (searchBox.value || "").trim().toLowerCase();
-  const cards = courseGrid.querySelectorAll(".udemy-card");
-  let visible = 0;
-
-  cards.forEach(function (card) {
-    const title = card.dataset.title || "";
-    const instructor = card.dataset.instructor || "";
-    const category = card.dataset.category || "";
-    const isCompleted = card.dataset.isCompleted === "1";
-    const isStarted = card.dataset.isStarted === "1";
+  return currentCourses.filter(function (course) {
+    const meta = CourseEngine.extractCourseMeta(course.title);
+    const stats = CourseEngine.calculateCourseStats(course.tag, course.videos.length);
+    const title = course.title.toLowerCase();
+    const instructor = meta.instructor.toLowerCase();
+    const category = meta.category.toLowerCase();
 
     const matchesQuery = !q || title.includes(q) || instructor.includes(q);
-
     let matchesCategory = true;
     if (activeCategory === "in-progress") {
-      matchesCategory = isStarted && !isCompleted;
+      matchesCategory = stats.isStarted && !stats.isCompleted;
     } else if (activeCategory === "completed") {
-      matchesCategory = isCompleted;
+      matchesCategory = stats.isCompleted;
     } else if (activeCategory === "video") {
       matchesCategory = category.includes("video") || category.includes("youtube");
     } else if (activeCategory === "ai") {
@@ -327,12 +327,121 @@ function applyFilter() {
       matchesCategory = category.includes("marketing") || category.includes("business");
     }
 
-    const isVisible = matchesQuery && matchesCategory;
-    card.style.display = isVisible ? "flex" : "none";
-    if (isVisible) visible++;
+    return matchesQuery && matchesCategory;
+  });
+}
+
+function renderPagination(totalItems, totalPages) {
+  if (!paginationBar) return;
+  if (totalItems <= PAGE_SIZE || totalPages <= 1) {
+    paginationBar.innerHTML = "";
+    paginationBar.hidden = true;
+    return;
+  }
+
+  paginationBar.hidden = false;
+  paginationBar.innerHTML = "";
+
+  const makeBtn = function (label, page, disabled, isActive) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "page-btn" + (isActive ? " active" : "");
+    btn.textContent = label;
+    btn.disabled = !!disabled;
+    if (!disabled && !isActive) {
+      btn.addEventListener("click", function () {
+        currentPage = page;
+        applyFilter(false);
+        courseGrid.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    }
+    return btn;
+  };
+
+  paginationBar.appendChild(makeBtn("Prev", currentPage - 1, currentPage === 1, false));
+
+  for (let p = 1; p <= totalPages; p++) {
+    const near = Math.abs(p - currentPage) <= 1 || p === 1 || p === totalPages;
+    if (!near) {
+      if (p === 2 || p === totalPages - 1) {
+        const dots = document.createElement("span");
+        dots.className = "page-ellipsis";
+        dots.textContent = "…";
+        paginationBar.appendChild(dots);
+      }
+      continue;
+    }
+    paginationBar.appendChild(makeBtn(String(p), p, false, p === currentPage));
+  }
+
+  paginationBar.appendChild(makeBtn("Next", currentPage + 1, currentPage === totalPages, false));
+}
+
+function predecryptVisibleFirstLessons(pageCourses) {
+  if (!PROXY || !creds || !Array.isArray(pageCourses) || !pageCourses.length) return;
+  const runId = ++predecryptRunId;
+  const queue = pageCourses
+    .map(function (c) { return c.videos && c.videos[0]; })
+    .filter(function (asset) {
+      return asset && asset.enc && asset.browser_download_url && asset.browser_download_url !== "#";
+    });
+
+  let idx = 0;
+  const concurrency = 2;
+
+  async function worker() {
+    while (idx < queue.length) {
+      if (runId !== predecryptRunId) return;
+      const asset = queue[idx++];
+      try {
+        await CourseEngine.getOrDecryptAsset(asset, creds, PROXY);
+      } catch (e) {
+        // Silent background preload failure; player handles retries on open
+      }
+    }
+  }
+
+  for (let w = 0; w < Math.min(concurrency, queue.length); w++) {
+    worker();
+  }
+}
+
+function applyFilter(resetPage) {
+  if (resetPage !== false) {
+    currentPage = 1;
+  }
+
+  const filtered = getFilteredCourses();
+  const totalItems = filtered.length;
+  const totalPages = Math.max(1, Math.ceil(totalItems / PAGE_SIZE));
+  if (currentPage > totalPages) currentPage = totalPages;
+
+  const startIdx = (currentPage - 1) * PAGE_SIZE;
+  const pageItems = filtered.slice(startIdx, startIdx + PAGE_SIZE);
+
+  courseGrid.innerHTML = "";
+  if (!pageItems.length) {
+    courseGrid.innerHTML =
+      "<div class='empty-state' style='grid-column:1/-1'>" +
+      "<h3>No matching courses</h3>" +
+      "<p>Try another keyword or clear your category filter.</p>" +
+      "</div>";
+    resultsCount.textContent = "0 courses available";
+    renderPagination(0, 1);
+    return;
+  }
+
+  pageItems.forEach(function (c) {
+    courseGrid.appendChild(createUdemyCourseCard(c));
   });
 
-  resultsCount.textContent = visible + " course" + (visible === 1 ? "" : "s") + " available";
+  const endNum = startIdx + pageItems.length;
+  resultsCount.textContent =
+    "Showing " + (startIdx + 1) + "–" + endNum + " of " + totalItems +
+    " course" + (totalItems === 1 ? "" : "s");
+
+  renderPagination(totalItems, totalPages);
+  predecryptVisibleFirstLessons(pageItems);
 }
 
 categoryPills.addEventListener("click", function (e) {
@@ -341,10 +450,12 @@ categoryPills.addEventListener("click", function (e) {
   categoryPills.querySelectorAll(".cat-pill").forEach(function (p) { p.classList.remove("active"); });
   pill.classList.add("active");
   activeCategory = pill.dataset.cat;
-  applyFilter();
+  applyFilter(true);
 });
 
-searchBox.addEventListener("input", applyFilter);
+searchBox.addEventListener("input", function () {
+  applyFilter(true);
+});
 
 /* ═══════════════ DATA LOADING ═══════════════ */
 
@@ -466,6 +577,38 @@ function getDemoCourses() {
       assets: [
         mk("01_Foundation__01-customer-acquisition-loops.webm.enc", 210 * 1048576),
         mk("02_Funnels__02-conversion-rate-optimization.webm.enc", 320 * 1048576)
+      ]
+    },
+    {
+      tag_name: "webm-37", name: "🎨 Framer Mastery — Build & Sell High-Ticket Websites",
+      created_at: new Date(Date.now() - 518400e3).toISOString(),
+      assets: [
+        mk("01_Intro__01-framer-layout-fundamentals.webm.enc", 145 * 1048576),
+        mk("02_Components__02-interactive-animations.webm.enc", 190 * 1048576)
+      ]
+    },
+    {
+      tag_name: "webm-36", name: "📈 Meta & Google Ads Scaling Blueprint By Hamza Tariq",
+      created_at: new Date(Date.now() - 604800e3).toISOString(),
+      assets: [
+        mk("01_Pixel__01-conversion-tracking-setup.webm.enc", 112 * 1048576),
+        mk("02_Scaling__02-roas-optimization.webm.enc", 176 * 1048576)
+      ]
+    },
+    {
+      tag_name: "webm-35", name: "🤖 AI Content & Faceless Reels Production System",
+      created_at: new Date(Date.now() - 691200e3).toISOString(),
+      assets: [
+        mk("01_Workflow__01-batch-scripting-prompts.webm.enc", 98 * 1048576),
+        mk("02_Editing__02-captions-and-retention-hooks.webm.enc", 154 * 1048576)
+      ]
+    },
+    {
+      tag_name: "webm-34", name: "💼 Freelancing & Client Acquisition Playbook",
+      created_at: new Date(Date.now() - 777600e3).toISOString(),
+      assets: [
+        mk("01_Outreach__01-cold-email-systems.webm.enc", 88 * 1048576),
+        mk("02_Closing__02-discovery-calls-and-pricing.webm.enc", 164 * 1048576)
       ]
     }
   ]);
