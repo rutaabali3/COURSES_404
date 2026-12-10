@@ -120,7 +120,7 @@
     </div>
 
     <div class="cert-canvas-wrap">
-      <canvas id="certCanvas" width="1600" height="1131"></canvas>
+      <canvas id="certCanvas" width="1600" height="1060"></canvas>
     </div>
   </div>
 
@@ -139,6 +139,7 @@
 <script src="player-engine.js"></script>
 <script src="proxy.js"></script>
 <script src="site-config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
 <script>
 "use strict";
 
@@ -213,7 +214,21 @@ function makeCertId(tag) {
   return "C404-" + hex.slice(0, 4) + "-" + hex.slice(4, 8);
 }
 
-function wrapText(ctx, text, x, y, maxWidth, lineHeight, maxLines) {
+function drawRoundedRect(ctx, x, y, w, h, r) {
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.lineTo(x + w - r, y);
+  ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+  ctx.lineTo(x + w, y + h - r);
+  ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  ctx.lineTo(x + r, y + h);
+  ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+  ctx.lineTo(x, y + r);
+  ctx.quadraticCurveTo(x, y, x + r, y);
+  ctx.closePath();
+}
+
+function wrapTextLeft(ctx, text, x, y, maxWidth, lineHeight, maxLines) {
   const words = String(text || "").split(/\s+/).filter(Boolean);
   const lines = [];
   let current = "";
@@ -225,7 +240,12 @@ function wrapText(ctx, text, x, y, maxWidth, lineHeight, maxLines) {
       if (current) lines.push(current);
       current = words[i];
       if (lines.length === maxLines - 1) {
-        lines.push(current + (i < words.length - 1 ? "…" : ""));
+        const rest = [current].concat(words.slice(i + 1)).join(" ");
+        let clipped = rest;
+        while (clipped.length > 3 && ctx.measureText(clipped + "…").width > maxWidth) {
+          clipped = clipped.slice(0, -1).trim();
+        }
+        lines.push(clipped !== rest ? clipped + "…" : clipped);
         current = "";
         break;
       }
@@ -238,151 +258,308 @@ function wrapText(ctx, text, x, y, maxWidth, lineHeight, maxLines) {
   return lines.length;
 }
 
+function drawCircuitSidebar(ctx, sideW, H) {
+  // Deep navy background
+  const navGrad = ctx.createLinearGradient(0, 0, sideW, H);
+  navGrad.addColorStop(0, "#0b1528");
+  navGrad.addColorStop(1, "#0d1b36");
+  ctx.fillStyle = navGrad;
+  ctx.fillRect(0, 0, sideW, H);
+
+  ctx.save();
+  ctx.beginPath();
+  ctx.rect(0, 0, sideW, H);
+  ctx.clip();
+
+  // Subtle geometric circuit/grid lines
+  ctx.strokeStyle = "rgba(77, 134, 240, 0.24)";
+  ctx.lineWidth = 1.5;
+
+  for (let x = 24; x < sideW; x += 28) {
+    ctx.beginPath();
+    ctx.moveTo(x, 0);
+    ctx.lineTo(x, H);
+    ctx.stroke();
+  }
+
+  for (let y = 40; y < H; y += 64) {
+    ctx.beginPath();
+    ctx.moveTo(0, y);
+    ctx.lineTo(sideW, y);
+    ctx.stroke();
+  }
+
+  ctx.strokeStyle = "rgba(100, 160, 255, 0.34)";
+  ctx.lineWidth = 1.6;
+  const diagonals = [
+    [-20, 120, sideW + 20, 420],
+    [-20, 260, sideW + 20, 560],
+    [-20, 460, sideW + 20, 140],
+    [-20, 680, sideW + 20, 380],
+    [-20, 820, sideW + 20, 520],
+    [-20, 580, sideW + 20, 920],
+    [-20, 960, sideW + 20, 680]
+  ];
+  diagonals.forEach(function (d) {
+    ctx.beginPath();
+    ctx.moveTo(d[0], d[1]);
+    ctx.lineTo(d[2], d[3]);
+    ctx.stroke();
+  });
+
+  // Circuit nodes
+  ctx.fillStyle = "rgba(130, 185, 255, 0.45)";
+  const nodes = [[52, 168], [136, 308], [80, 444], [164, 572], [52, 712], [108, 860]];
+  nodes.forEach(function (n) {
+    ctx.beginPath();
+    ctx.arc(n[0], n[1], 3.5, 0, Math.PI * 2);
+    ctx.fill();
+  });
+
+  ctx.restore();
+
+  // Bright royal blue vertical accent bar
+  ctx.fillStyle = "#1d63ed";
+  ctx.fillRect(sideW, 0, 12, H);
+}
+
+function drawTopographicWaves(ctx, startX, W, H) {
+  ctx.save();
+  ctx.beginPath();
+  ctx.rect(startX, 0, W - startX, H);
+  ctx.clip();
+
+  ctx.strokeStyle = "rgba(180, 195, 215, 0.35)";
+  ctx.lineWidth = 1.4;
+
+  // Top-right flowing contour waves
+  for (let i = 0; i < 14; i++) {
+    ctx.beginPath();
+    const off = i * 16;
+    ctx.moveTo(W - 460 + off, -20);
+    ctx.bezierCurveTo(
+      W - 360 + off, 140 + i * 6,
+      W - 180 + off, 90 + i * 10,
+      W + 40, 260 + off
+    );
+    ctx.stroke();
+  }
+
+  // Bottom-right flowing contour waves
+  for (let i = 0; i < 14; i++) {
+    ctx.beginPath();
+    const off = i * 16;
+    ctx.moveTo(W - 320 + off, H + 20);
+    ctx.bezierCurveTo(
+      W - 220 + off, H - 150 - i * 4,
+      W - 110 + off, H - 90 - i * 8,
+      W + 40, H - 240 - off
+    );
+    ctx.stroke();
+  }
+
+  // Bottom-left subtle contour waves
+  for (let i = 0; i < 10; i++) {
+    ctx.beginPath();
+    const off = i * 14;
+    ctx.moveTo(startX - 20, H - 220 + off);
+    ctx.bezierCurveTo(
+      startX + 120 + off, H - 170 + i * 4,
+      startX + 210 + off, H - 60 + i * 5,
+      startX + 340 + off, H + 20
+    );
+    ctx.stroke();
+  }
+
+  ctx.restore();
+}
+
+function drawQrBox(ctx, cx, cy, boxSize, verifyUrl) {
+  // White rounded card with subtle border
+  const bx = cx - boxSize / 2;
+  const by = cy - boxSize / 2;
+  drawRoundedRect(ctx, bx, by, boxSize, boxSize, 14);
+  ctx.fillStyle = "#ffffff";
+  ctx.fill();
+  ctx.strokeStyle = "#cbd5e1";
+  ctx.lineWidth = 2;
+  ctx.stroke();
+
+  const innerPad = 14;
+  const qrArea = boxSize - innerPad * 2;
+
+  if (typeof window.qrcode === "function") {
+    try {
+      const qr = window.qrcode(0, "M");
+      qr.addData(verifyUrl);
+      qr.make();
+      const count = qr.getModuleCount();
+      const cell = qrArea / count;
+      ctx.fillStyle = "#0f172a";
+      for (let r = 0; r < count; r++) {
+        for (let c = 0; c < count; c++) {
+          if (qr.isDark(r, c)) {
+            ctx.fillRect(
+              bx + innerPad + c * cell,
+              by + innerPad + r * cell,
+              Math.ceil(cell),
+              Math.ceil(cell)
+            );
+          }
+        }
+      }
+      return;
+    } catch (e) {}
+  }
+
+  // Deterministic matrix fallback if offline / CDN blocked
+  const grid = 21;
+  const cell = qrArea / grid;
+  let seed = 0;
+  for (let i = 0; i < verifyUrl.length; i++) {
+    seed = ((seed << 5) - seed) + verifyUrl.charCodeAt(i);
+    seed |= 0;
+  }
+  const drawFinder = function (fr, fc) {
+    ctx.fillStyle = "#0f172a";
+    ctx.fillRect(bx + innerPad + fc * cell, by + innerPad + fr * cell, 7 * cell, 7 * cell);
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(bx + innerPad + (fc + 1) * cell, by + innerPad + (fr + 1) * cell, 5 * cell, 5 * cell);
+    ctx.fillStyle = "#0f172a";
+    ctx.fillRect(bx + innerPad + (fc + 2) * cell, by + innerPad + (fr + 2) * cell, 3 * cell, 3 * cell);
+  };
+  drawFinder(0, 0);
+  drawFinder(0, grid - 7);
+  drawFinder(grid - 7, 0);
+
+  ctx.fillStyle = "#0f172a";
+  for (let r = 0; r < grid; r++) {
+    for (let c = 0; c < grid; c++) {
+      const inFinder = (r < 8 && c < 8) || (r < 8 && c >= grid - 8) || (r >= grid - 8 && c < 8);
+      if (inFinder) continue;
+      seed = (seed * 1664525 + 1013904223) | 0;
+      if ((seed >>> 30) & 1) {
+        ctx.fillRect(bx + innerPad + c * cell, by + innerPad + r * cell, Math.ceil(cell), Math.ceil(cell));
+      }
+    }
+  }
+}
+
 function renderCertificate() {
   if (!activeCourse || !certCanvas) return;
   const ctx = certCanvas.getContext("2d");
   const W = certCanvas.width;
   const H = certCanvas.height;
-  const meta = CourseEngine.extractCourseMeta(activeCourse.title);
+  const sideW = 240;
+  const contentStartX = sideW + 12;
+  const padX = contentStartX + 100;
+  const contentMaxW = W - padX - 96;
   const studentName = (studentNameInput.value || "").trim() || "Valued Student";
 
-  // Ivory background
-  ctx.fillStyle = "#fcfbf7";
+  // Clean light background
+  const bgGrad = ctx.createLinearGradient(contentStartX, 0, W, H);
+  bgGrad.addColorStop(0, "#ffffff");
+  bgGrad.addColorStop(1, "#f4f7fb");
+  ctx.fillStyle = bgGrad;
   ctx.fillRect(0, 0, W, H);
 
-  // Outer deep forest border
-  ctx.strokeStyle = "#0d6b4f";
-  ctx.lineWidth = 14;
-  ctx.strokeRect(36, 36, W - 72, H - 72);
+  // Subtle topographic wave lines & left circuit sidebar
+  drawTopographicWaves(ctx, contentStartX, W, H);
+  drawCircuitSidebar(ctx, sideW, H);
 
-  // Inner gold accent border
-  ctx.strokeStyle = "#c9a227";
-  ctx.lineWidth = 3;
-  ctx.strokeRect(58, 58, W - 116, H - 116);
+  // Top-left 404 icon badge + COURSES 404 wordmark
+  const badgeX = padX;
+  const badgeY = 92;
+  const badgeS = 84;
+  drawRoundedRect(ctx, badgeX, badgeY, badgeS, badgeS, 18);
+  ctx.fillStyle = "#1c1b18";
+  ctx.fill();
 
-  // Subtle corner ornaments
-  const corners = [
-    [58, 58], [W - 58, 58], [58, H - 58], [W - 58, H - 58]
-  ];
-  ctx.fillStyle = "#c9a227";
-  corners.forEach(function (pt) {
-    ctx.beginPath();
-    ctx.arc(pt[0], pt[1], 8, 0, Math.PI * 2);
-    ctx.fill();
-  });
-
+  ctx.fillStyle = "#ffffff";
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
+  ctx.font = "700 30px Georgia, 'Times New Roman', serif";
+  ctx.fillText("404", badgeX + badgeS / 2, badgeY + badgeS / 2 + 2);
 
-  // Brand header
-  ctx.fillStyle = "#0d6b4f";
-  ctx.font = "700 28px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
-  ctx.fillText("COURSES 404", W / 2, 150);
+  ctx.textAlign = "left";
+  ctx.fillStyle = "#0f172a";
+  ctx.font = "700 34px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  ctx.fillText("COURSES 404", badgeX + badgeS + 22, badgeY + badgeS / 2 + 2);
 
-  // Main heading
-  ctx.fillStyle = "#1c1b18";
-  ctx.font = "700 62px Georgia, 'Times New Roman', serif";
-  ctx.fillText("Certificate of Completion", W / 2, 232);
+  // Main Title: Certificate of Completion
+  ctx.fillStyle = "#0f172a";
+  ctx.font = "700 72px Georgia, 'Times New Roman', serif";
+  ctx.fillText("Certificate of Completion", padX, 280);
 
-  // Gold divider
-  ctx.strokeStyle = "#c9a227";
-  ctx.lineWidth = 3;
-  ctx.beginPath();
-  ctx.moveTo(W / 2 - 140, 290);
-  ctx.lineTo(W / 2 + 140, 290);
-  ctx.stroke();
+  // Royal blue underline bar
+  ctx.fillStyle = "#1d63ed";
+  ctx.fillRect(padX, 344, 108, 7);
 
   // Presented to
-  ctx.fillStyle = "#5f5d56";
-  ctx.font = "500 24px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
-  ctx.fillText("THIS IS PROUDLY PRESENTED TO", W / 2, 365);
+  ctx.fillStyle = "#64748b";
+  ctx.font = "600 22px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  ctx.fillText("THIS IS PROUDLY PRESENTED TO", padX, 430);
 
   // Student Name
-  ctx.fillStyle = "#0d6b4f";
-  ctx.font = "700 68px Georgia, 'Times New Roman', serif";
-  ctx.fillText(studentName, W / 2, 460);
+  ctx.fillStyle = "#0f172a";
+  ctx.font = "700 76px Georgia, 'Times New Roman', serif";
+  ctx.fillText(studentName, padX, 520);
 
-  // Underline under name
-  const nameWidth = Math.min(820, Math.max(380, ctx.measureText(studentName).width + 80));
-  ctx.strokeStyle = "#d9d6cc";
+  // Thin horizontal divider under name
+  ctx.strokeStyle = "#cbd5e1";
   ctx.lineWidth = 2;
   ctx.beginPath();
-  ctx.moveTo(W / 2 - nameWidth / 2, 514);
-  ctx.lineTo(W / 2 + nameWidth / 2, 514);
+  ctx.moveTo(padX, 582);
+  ctx.lineTo(W - 108, 582);
   ctx.stroke();
 
-  // Course completion line
-  ctx.fillStyle = "#5f5d56";
-  ctx.font = "500 24px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
-  ctx.fillText("FOR SUCCESSFULLY COMPLETING THE COURSE", W / 2, 585);
+  // For completing
+  ctx.fillStyle = "#64748b";
+  ctx.font = "600 22px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  ctx.fillText("FOR SUCCESSFULLY COMPLETING THE COURSE", padX, 650);
 
   // Course Title
-  ctx.fillStyle = "#1c1b18";
-  ctx.font = "700 40px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
-  wrapText(ctx, activeCourse.title, W / 2, 665, 1180, 52, 2);
+  ctx.fillStyle = "#0f172a";
+  ctx.font = "700 38px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  ctx.textBaseline = "top";
+  wrapTextLeft(ctx, activeCourse.title, padX, 694, contentMaxW, 48, 2);
 
-  // Course details line
-  ctx.fillStyle = "#5f5d56";
-  ctx.font = "500 22px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
-  const lectures = activeCourse.videos.length;
-  ctx.fillText(
-    meta.category + "  •  " + lectures + " Lecture" + (lectures === 1 ? "" : "s") +
-    "  •  Instructor: " + meta.instructor,
-    W / 2,
-    785
-  );
-
-  // Bottom signatures & seal
-  const sigY = 945;
+  // Bottom 2-column row: Date (left) | QR Verify (right)
+  const footerLineY = 918;
+  const colRightX = W - 108;
 
   // Left: Date
+  ctx.textAlign = "left";
+  ctx.textBaseline = "middle";
+  ctx.fillStyle = "#0f172a";
+  ctx.font = "600 26px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  ctx.fillText(completionDateText, padX, footerLineY - 26);
+
+  ctx.strokeStyle = "#cbd5e1";
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(padX, footerLineY);
+  ctx.lineTo(padX + 270, footerLineY);
+  ctx.stroke();
+
+  ctx.fillStyle = "#64748b";
+  ctx.font = "600 18px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  ctx.fillText("DATE OF COMPLETION", padX, footerLineY + 32);
+
+  // Right: QR Code + VERIFY CREDENTIAL
+  const qrSize = 146;
+  const qrCenterX = colRightX - qrSize / 2;
+  const verifyUrl = new URL("verify.html", location.href);
+  verifyUrl.searchParams.set("name", studentName);
+  verifyUrl.searchParams.set("course", activeCourse.title);
+  verifyUrl.searchParams.set("date", completionDateText);
+
+  drawQrBox(ctx, qrCenterX, footerLineY - 40, qrSize, verifyUrl.toString());
+
   ctx.textAlign = "center";
-  ctx.fillStyle = "#1c1b18";
-  ctx.font = "600 24px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
-  ctx.fillText(completionDateText, 360, sigY - 22);
-  ctx.strokeStyle = "#b8b4a8";
-  ctx.lineWidth = 2;
-  ctx.beginPath();
-  ctx.moveTo(210, sigY + 10);
-  ctx.lineTo(510, sigY + 10);
-  ctx.stroke();
-  ctx.fillStyle = "#5f5d56";
-  ctx.font = "500 18px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
-  ctx.fillText("DATE OF COMPLETION", 360, sigY + 42);
-
-  // Center: Verified Seal
-  ctx.save();
-  ctx.translate(W / 2, sigY - 4);
-  ctx.fillStyle = "#0d6b4f";
-  ctx.beginPath();
-  ctx.arc(0, 0, 58, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.strokeStyle = "#c9a227";
-  ctx.lineWidth = 4;
-  ctx.beginPath();
-  ctx.arc(0, 0, 50, 0, Math.PI * 2);
-  ctx.stroke();
-  ctx.fillStyle = "#ffffff";
-  ctx.font = "700 20px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
-  ctx.fillText("VERIFIED", 0, -8);
-  ctx.font = "600 16px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
-  ctx.fillStyle = "#f5dc82";
-  ctx.fillText("100%", 0, 18);
-  ctx.restore();
-
-  // Right: Certificate ID
-  ctx.fillStyle = "#1c1b18";
-  ctx.font = "600 22px 'Roboto Mono', monospace, sans-serif";
-  ctx.fillText(certificateId, W - 360, sigY - 22);
-  ctx.strokeStyle = "#b8b4a8";
-  ctx.lineWidth = 2;
-  ctx.beginPath();
-  ctx.moveTo(W - 510, sigY + 10);
-  ctx.lineTo(W - 210, sigY + 10);
-  ctx.stroke();
-  ctx.fillStyle = "#5f5d56";
-  ctx.font = "500 18px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
-  ctx.fillText("CERTIFICATE ID", W - 360, sigY + 42);
+  ctx.fillStyle = "#64748b";
+  ctx.font = "600 17px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  ctx.fillText("VERIFY CREDENTIAL", qrCenterX, footerLineY + 56);
 }
 
 async function init() {
