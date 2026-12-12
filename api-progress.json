@@ -1735,7 +1735,7 @@
    "id": 201,
    "name": "🎉 Beginner Machine Learning in Python + ChatGPT Prize [2023] _ ❤",
    "url": "https://drive.google.com/drive/folders/1L_vhxl9LnR_XPpJILnPF17EZKRQCtEOp",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1L_vhxl9LnR_XPpJILnPF17EZKRQCtEOp",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1L_vhxl9LnR_XPpJILnPF17EZKRQCtEOp (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -1834,10 +1834,10 @@
    "id": 214,
    "name": "💎 Trading Dominion - Mining For Gold _ 🎀",
    "url": "https://drive.google.com/drive/folders/1DAglTiQsjQ4tcpqNP1id4aMx_IG0UBIO",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1DAglTiQsjQ4tcpqNP1id4aMx_IG0UBIO",
-   "last_error": "incomplete_download (54/132 failed)"
+   "last_error": "incomplete_processing (1 failed)"
   },
   {
    "id": 215,
@@ -1859,10 +1859,10 @@
    "id": 217,
    "name": "🔥 Fractal Flow Pro Trading Strategies Complete Package _ ☀️",
    "url": "https://drive.google.com/drive/folders/1oPe-98EjugGP5EwPuElyYPdsaj9_EEkc",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1oPe-98EjugGP5EwPuElyYPdsaj9_EEkc",
-   "last_error": "incomplete_download (35/148 failed)"
+   "last_error": "incomplete_download (1/148 failed)"
   },
   {
    "id": 218,
@@ -1898,7 +1898,7 @@
    "id": 222,
    "name": "✨ Avdhut Sathe Trading Course_ 😎",
    "url": "https://drive.google.com/drive/folders/1wcS0ORA5ZFtBM9GProG1Z6L0Y4VWNb3-",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1wcS0ORA5ZFtBM9GProG1Z6L0Y4VWNb3-",
    "last_error": "empty_drive_folder"
@@ -1930,7 +1930,7 @@
    "id": 226,
    "name": "🍀 Content Writing Course_ 🔖",
    "url": "https://drive.google.com/drive/folders/1J3q6pil_D_yG9ZjEO8dWpwP5h4klKGVn",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1J3q6pil_D_yG9ZjEO8dWpwP5h4klKGVn",
    "last_error": "incomplete_processing (9 failed)"
@@ -1946,8 +1946,10 @@
    "id": 228,
    "name": "🎈 SEO Complete Guide to Building Amazon Affliate sites_ 🌜",
    "url": "https://drive.google.com/drive/folders/1YRr2qtwJyrY920jEdA3YeV6fMiMi8VyO",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1YRr2qtwJyrY920jEdA3YeV6fMiMi8VyO",
+   "last_error": "incomplete_download (87/257 failed)"
   },
   {
    "id": 229,
@@ -1988,57 +1990,73 @@
    "id": 234,
    "name": "💎 Matt Par - Quantum Courses 🎀",
    "url": "https://drive.google.com/drive/folders/1tW0w37MYAQ4FFclhJvUC8RvkBoSpU_ZL",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1tW0w37MYAQ4FFclhJvUC8RvkBoSpU_ZL",
+   "last_error": "incomplete_download (14/82 failed)"
   },
   {
    "id": 235,
    "name": "🌈 Andy Skraga - The Facebook Traffic Blueprint 🦋",
    "url": "https://drive.google.com/drive/folders/1n-xxNG6UnUOtreaSX6KuXj6x2A_2__vK",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1n-xxNG6UnUOtreaSX6KuXj6x2A_2__vK",
+   "last_error": "no_videos_found"
   },
   {
    "id": 236,
    "name": "🍀 Digital Calligraphy Course 🔖",
    "url": "https://drive.google.com/drive/folders/10H9Gap-WLKuumHwL8RBK_QTr22kjKApd",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-10H9Gap-WLKuumHwL8RBK_QTr22kjKApd",
+   "assets": 25
   },
   {
    "id": 237,
    "name": "🔥 Forex Trading Full Course ☀️",
    "url": "https://drive.google.com/drive/folders/1pRVa3G8F48PUfy7l4H_9AuWitXWDghRr",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1pRVa3G8F48PUfy7l4H_9AuWitXWDghRr",
+   "assets": 12
   },
   {
    "id": 238,
    "name": "🎈 AMAZON ADS COURSE 2024 🌜",
    "url": "https://drive.google.com/drive/folders/1wLNnUg_dFgiR-qlZVoIJu8IYukc2pZSe",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1wLNnUg_dFgiR-qlZVoIJu8IYukc2pZSe",
+   "assets": 43
   },
   {
    "id": 239,
    "name": "🌹 2tb+ Courses 🎶",
    "url": "https://drive.google.com/drive/folders/1SLaDF4PA8ub8D_noyUSaoxQilCc3tcV5",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1SLaDF4PA8ub8D_noyUSaoxQilCc3tcV5",
+   "last_error": "no_videos_found_in_listing"
   },
   {
    "id": 240,
    "name": "⚡ YT Shorts Automation 🤖",
    "url": "https://drive.google.com/drive/folders/1crlnm4IABNVLSTLXDuqUEV7h9ehw-yS5",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1crlnm4IABNVLSTLXDuqUEV7h9ehw-yS5",
+   "assets": 46
   },
   {
    "id": 241,
    "name": "🎉 Rachel Harrison - Low-Content Profits Academy ❤",
    "url": "https://drive.google.com/drive/folders/10ZwR0euy5LEMPqp-ZBpN7J6Wez-e0fy0",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-10ZwR0euy5LEMPqp-ZBpN7J6Wez-e0fy0",
+   "assets": 39
   },
   {
    "id": 242,
@@ -2058,8 +2076,10 @@
    "id": 244,
    "name": "💎 Master Content Creation By Abhi And Niyo 🎀",
    "url": "https://drive.google.com/drive/folders/1TYw1v6HNZ0cw1rZhItMzevY5laEWVPdo",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1TYw1v6HNZ0cw1rZhItMzevY5laEWVPdo",
+   "assets": 9
   },
   {
    "id": 245,
