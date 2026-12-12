@@ -1677,7 +1677,7 @@
    "id": 194,
    "name": "💎 Tharun Speaks Video Editing [UPDATED] 🎀",
    "url": "https://drive.google.com/drive/folders/1F18fakiCHAHRzlBRqr5hpYzlwcrhwpqh",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "last_error": "worker_aborted_or_timed_out"
   },
@@ -1701,7 +1701,7 @@
    "id": 197,
    "name": "🔥 Python Demonstrations For Practice Course ☀️",
    "url": "https://drive.google.com/drive/folders/1U2UCzUTz3gd5HPMUxVmYB_ZMCJyw9P2P",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1U2UCzUTz3gd5HPMUxVmYB_ZMCJyw9P2P",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1U2UCzUTz3gd5HPMUxVmYB_ZMCJyw9P2P (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -1710,8 +1710,10 @@
    "id": 198,
    "name": "🎈 Technical & Fundamental Analysis of Financial Markets 🌜",
    "url": "https://drive.google.com/drive/folders/1gZV6YtnlZESrXN9JyUFtQmXTyVonofjV",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1gZV6YtnlZESrXN9JyUFtQmXTyVonofjV",
+   "assets": 12
   },
   {
    "id": 199,
@@ -1724,15 +1726,19 @@
    "id": 200,
    "name": "⚡ YouTube Creator Course By Mr How 🤖",
    "url": "https://drive.google.com/drive/folders/1kjbYK1m1twQiy_1CZA8305mSjcA6I0Z0",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1kjbYK1m1twQiy_1CZA8305mSjcA6I0Z0",
+   "assets": 4
   },
   {
    "id": 201,
    "name": "🎉 Beginner Machine Learning in Python + ChatGPT Prize [2023] _ ❤",
    "url": "https://drive.google.com/drive/folders/1L_vhxl9LnR_XPpJILnPF17EZKRQCtEOp",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1L_vhxl9LnR_XPpJILnPF17EZKRQCtEOp",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1L_vhxl9LnR_XPpJILnPF17EZKRQCtEOp (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 202,
@@ -1745,22 +1751,28 @@
    "id": 203,
    "name": "🌟 Beverage Photography in Examples_ 📚",
    "url": "https://drive.google.com/drive/folders/1UHswGMg0AMQgplXsKx420RQq6ForVWaH",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1UHswGMg0AMQgplXsKx420RQq6ForVWaH",
+   "assets": 25
   },
   {
    "id": 204,
    "name": "💎 FAIZ SMC TRADING COURSE_ 🎀",
    "url": "https://drive.google.com/drive/folders/156o0gbL1CXD4gRFpXOh0BUL4r_dxyOD8",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-156o0gbL1CXD4gRFpXOh0BUL4r_dxyOD8",
+   "assets": 112
   },
   {
    "id": 205,
    "name": "🌈 Facebook & Instagram Advertising For Real Estate Agent_ 🦋",
    "url": "https://drive.google.com/drive/folders/1meDU8ej527NoY5ejCEKh1dTwmk6rx81k",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1meDU8ej527NoY5ejCEKh1dTwmk6rx81k",
+   "assets": 18
   },
   {
    "id": 206,
@@ -1822,15 +1834,19 @@
    "id": 214,
    "name": "💎 Trading Dominion - Mining For Gold _ 🎀",
    "url": "https://drive.google.com/drive/folders/1DAglTiQsjQ4tcpqNP1id4aMx_IG0UBIO",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1DAglTiQsjQ4tcpqNP1id4aMx_IG0UBIO",
+   "last_error": "incomplete_download (54/132 failed)"
   },
   {
    "id": 215,
    "name": "🌈 Mastering Adobe Photoshop CC",
    "url": "https://drive.google.com/drive/folders/1Swdw3bDVC9CDl_77aAtho7yM6iofbnNy",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1Swdw3bDVC9CDl_77aAtho7yM6iofbnNy",
+   "assets": 65
   },
   {
    "id": 216,
@@ -1843,15 +1859,19 @@
    "id": 217,
    "name": "🔥 Fractal Flow Pro Trading Strategies Complete Package _ ☀️",
    "url": "https://drive.google.com/drive/folders/1oPe-98EjugGP5EwPuElyYPdsaj9_EEkc",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1oPe-98EjugGP5EwPuElyYPdsaj9_EEkc",
+   "last_error": "incomplete_download (35/148 failed)"
   },
   {
    "id": 218,
    "name": "🎈 Filmora Editing _ 🌜",
    "url": "https://drive.google.com/drive/folders/1SYXKW72UksrbMdRuBcHOp2DAWOims2uq",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1SYXKW72UksrbMdRuBcHOp2DAWOims2uq",
+   "assets": 18
   },
   {
    "id": 219,
@@ -1878,15 +1898,19 @@
    "id": 222,
    "name": "✨ Avdhut Sathe Trading Course_ 😎",
    "url": "https://drive.google.com/drive/folders/1wcS0ORA5ZFtBM9GProG1Z6L0Y4VWNb3-",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1wcS0ORA5ZFtBM9GProG1Z6L0Y4VWNb3-",
+   "last_error": "empty_drive_folder"
   },
   {
    "id": 223,
    "name": "🌟 Waheed Zen Client Hunting_ 📚",
    "url": "https://drive.google.com/drive/folders/1Y7CtE3jObTIcsGys3ZHhEC54sCEDa63t",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1Y7CtE3jObTIcsGys3ZHhEC54sCEDa63t",
+   "assets": 56
   },
   {
    "id": 224,
@@ -1906,8 +1930,10 @@
    "id": 226,
    "name": "🍀 Content Writing Course_ 🔖",
    "url": "https://drive.google.com/drive/folders/1J3q6pil_D_yG9ZjEO8dWpwP5h4klKGVn",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1J3q6pil_D_yG9ZjEO8dWpwP5h4klKGVn",
+   "last_error": "incomplete_processing (9 failed)"
   },
   {
    "id": 227,
