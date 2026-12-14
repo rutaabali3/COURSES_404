@@ -2087,9 +2087,10 @@
    "id": 245,
    "name": "🌈 Quran Primary Course By Azan Guru 🦋",
    "url": "https://drive.google.com/drive/folders/1XMyvtRGwsr7F226Apo8KUCarENvJoBTd",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
-   "last_error": "worker_aborted_or_timed_out"
+   "last_error": "incomplete_download (164/180 failed)",
+   "tag": "drive-1XMyvtRGwsr7F226Apo8KUCarENvJoBTd"
   },
   {
    "id": 246,
@@ -2219,7 +2220,7 @@
    "id": 262,
    "name": "✨ YouTube Storytelling Beyond Retention 😎",
    "url": "https://drive.google.com/drive/folders/1MgAMp9iGxkphSTwT4-UiDs6FlVj5nu-A",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1MgAMp9iGxkphSTwT4-UiDs6FlVj5nu-A",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1MgAMp9iGxkphSTwT4-UiDs6FlVj5nu-A (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -2228,7 +2229,7 @@
    "id": 263,
    "name": "🌟 Essential Adobe Lightroom Course for Photo Editing 📚",
    "url": "https://drive.google.com/drive/folders/1c2PUgHJ_a_VaiJttETG6iUKqGh9vqd3t",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1c2PUgHJ_a_VaiJttETG6iUKqGh9vqd3t",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1c2PUgHJ_a_VaiJttETG6iUKqGh9vqd3t (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -2267,8 +2268,10 @@
    "id": 268,
    "name": "🎈 SHOPYFIY DROPSHIPING Course 🌜",
    "url": "https://drive.google.com/drive/folders/1D5WakU16RToWYIZvvMsCHpdH3EeMKHFd",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1D5WakU16RToWYIZvvMsCHpdH3EeMKHFd",
+   "assets": 17
   },
   {
    "id": 269,
@@ -2288,8 +2291,10 @@
    "id": 271,
    "name": "🎉 Shahzad Khan Copywriting ❤",
    "url": "https://drive.google.com/drive/folders/1Nz-NgwFJpaSbL2bNSoSJS7hxfJbPD91Y",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1Nz-NgwFJpaSbL2bNSoSJS7hxfJbPD91Y",
+   "last_error": "incomplete_download (2/30 failed)"
   },
   {
    "id": 272,
@@ -2323,8 +2328,10 @@
    "id": 276,
    "name": "🍀 Public Speaking for Startup Founders and Entrepreneurs 🔖",
    "url": "https://drive.google.com/drive/folders/1LMeg0p6Bkshg05SScz7Ae4PJe0AMnkuA",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1LMeg0p6Bkshg05SScz7Ae4PJe0AMnkuA",
+   "last_error": "incomplete_processing (21 failed)"
   },
   {
    "id": 277,
@@ -2337,22 +2344,28 @@
    "id": 278,
    "name": "🎈 Facebook Ads Course 🌜",
    "url": "https://drive.google.com/drive/folders/1kNTuqDFJDl5m1b97-GrRItGv0DAPYSjy",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1kNTuqDFJDl5m1b97-GrRItGv0DAPYSjy",
+   "assets": 90
   },
   {
    "id": 279,
    "name": "🌹 The 100k Online Writing System - Matt Giaro – 🎶",
    "url": "https://drive.google.com/drive/folders/14pVBuaO4kMvYgnw0z8_nOHLiEwEUZKe6",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-14pVBuaO4kMvYgnw0z8_nOHLiEwEUZKe6",
+   "assets": 25
   },
   {
    "id": 280,
    "name": "⚡ The YouTube Scriptwriter's Playbook V2 - George Blackman 🤖",
    "url": "https://drive.google.com/drive/folders/1vyxxI6E4NRAV2JcI5l32A2iDnbwFBq8s",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1vyxxI6E4NRAV2JcI5l32A2iDnbwFBq8s",
+   "assets": 26
   },
   {
    "id": 281,
@@ -2365,8 +2378,10 @@
    "id": 282,
    "name": "✨ 250+GBs Video Editing Pack 😎",
    "url": "https://drive.google.com/drive/folders/1Mzv8kKIYAgoZffwETEC1lkub69g0qIXX",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1Mzv8kKIYAgoZffwETEC1lkub69g0qIXX",
+   "last_error": "empty_drive_folder"
   },
   {
    "id": 283,
@@ -2379,8 +2394,10 @@
    "id": 284,
    "name": "💎 Organic Digital Marketing: The Updated Masterclass . 🎀",
    "url": "https://drive.google.com/drive/folders/1Sceabl4pjomgZxnfSagSq9OSg4Urd3PH",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1Sceabl4pjomgZxnfSagSq9OSg4Urd3PH",
+   "assets": 23
   },
   {
    "id": 285,
@@ -2407,8 +2424,10 @@
    "id": 288,
    "name": "🎈 MindValley - Mystic Brain 🌜",
    "url": "https://drive.google.com/drive/folders/18wl1IuDnUNMZsOm6_uSbn7GSKhgitbmU",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-18wl1IuDnUNMZsOm6_uSbn7GSKhgitbmU",
+   "assets": 29
   },
   {
    "id": 289,
@@ -2428,22 +2447,28 @@
    "id": 291,
    "name": "🎉 Felix Tay – Your First $10k' Workshop - Google Drive google. ❤",
    "url": "https://drive.google.com/drive/folders/14GQ7a9gdxMh1v6L9MR_kmuDFfY7SahoP",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-14GQ7a9gdxMh1v6L9MR_kmuDFfY7SahoP",
+   "assets": 2
   },
   {
    "id": 292,
    "name": "✨ fine-art-family-portrait-photography-course - Google Drive google. 😎",
    "url": "https://drive.google.com/drive/folders/1t5paQR5Ks8zjLbenczs4oZBqtXLxmdQD",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1t5paQR5Ks8zjLbenczs4oZBqtXLxmdQD",
+   "assets": 55
   },
   {
    "id": 293,
    "name": "🌟 The Science-Based Process of Manifesting Your Dreams - Google Drive google. 📚",
    "url": "https://drive.google.com/drive/folders/1TBO1FkV9asYaS5R_ou-lMfMk4qR6MTLE",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1TBO1FkV9asYaS5R_ou-lMfMk4qR6MTLE",
+   "assets": 19
   },
   {
    "id": 294,
