@@ -2291,10 +2291,10 @@
    "id": 271,
    "name": "🎉 Shahzad Khan Copywriting ❤",
    "url": "https://drive.google.com/drive/folders/1Nz-NgwFJpaSbL2bNSoSJS7hxfJbPD91Y",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1Nz-NgwFJpaSbL2bNSoSJS7hxfJbPD91Y",
-   "last_error": "incomplete_download (2/30 failed)"
+   "assets": 12
   },
   {
    "id": 272,
@@ -2328,7 +2328,7 @@
    "id": 276,
    "name": "🍀 Public Speaking for Startup Founders and Entrepreneurs 🔖",
    "url": "https://drive.google.com/drive/folders/1LMeg0p6Bkshg05SScz7Ae4PJe0AMnkuA",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1LMeg0p6Bkshg05SScz7Ae4PJe0AMnkuA",
    "last_error": "incomplete_processing (21 failed)"
@@ -2378,7 +2378,7 @@
    "id": 282,
    "name": "✨ 250+GBs Video Editing Pack 😎",
    "url": "https://drive.google.com/drive/folders/1Mzv8kKIYAgoZffwETEC1lkub69g0qIXX",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1Mzv8kKIYAgoZffwETEC1lkub69g0qIXX",
    "last_error": "empty_drive_folder"
@@ -2474,15 +2474,19 @@
    "id": 294,
    "name": "💎 Mastering Facebook Content Monetization Using AI - Google Drive google. 🎀",
    "url": "https://drive.google.com/drive/folders/10NMpHrGA5EN6dENHGT0ID0YK9fZWuvT3",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-10NMpHrGA5EN6dENHGT0ID0YK9fZWuvT3",
+   "assets": 28
   },
   {
    "id": 295,
    "name": "🌈 Price Action Volume Trader – Trading with Market & Volume Profile - Google Drive google. 🦋",
    "url": "https://drive.google.com/drive/folders/1BCnv6lS4auiL1UkAwaBuFLHK7sW-FtcC",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1BCnv6lS4auiL1UkAwaBuFLHK7sW-FtcC",
+   "assets": 25
   },
   {
    "id": 296,
@@ -2495,22 +2499,28 @@
    "id": 297,
    "name": "🔥 AI for Video Production - Google Drive google. ☀️",
    "url": "https://drive.google.com/drive/folders/1X7aqlTgX2l2vAQqg2zM4At_PXs-1YfRN",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1X7aqlTgX2l2vAQqg2zM4At_PXs-1YfRN",
+   "assets": 13
   },
   {
    "id": 298,
    "name": "🎈 Pay_Per_Call_Masterclass . 🌜",
    "url": "https://drive.google.com/drive/folders/1ieUb9w3wqM6NDlgwrAu5Jnxzvd6jRula",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1ieUb9w3wqM6NDlgwrAu5Jnxzvd6jRula",
+   "assets": 123
   },
   {
    "id": 299,
    "name": "🌹 Midjourney Mastery Hacking Visual Content Creation . 🎶",
    "url": "https://drive.google.com/drive/folders/1q9-mn5PPFjoNSCAHAyaA0YsGrC9qQ-pc",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1q9-mn5PPFjoNSCAHAyaA0YsGrC9qQ-pc",
+   "assets": 34
   },
   {
    "id": 300,
@@ -2544,36 +2554,46 @@
    "id": 304,
    "name": "💎 Creating First Project in Revit Architecture 🎀",
    "url": "https://drive.google.com/drive/folders/1QPhjI0M0rJyA--Zt4NzW-MWdIns2KgAW",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1QPhjI0M0rJyA--Zt4NzW-MWdIns2KgAW",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1QPhjI0M0rJyA--Zt4NzW-MWdIns2KgAW (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 305,
    "name": "🌈 Essential Lightroom Course for Beginner to Advanced 🦋",
    "url": "https://drive.google.com/drive/folders/1tMMtVCMKYifETQhWhUcnpeMViFnOyjQ1",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1tMMtVCMKYifETQhWhUcnpeMViFnOyjQ1",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1tMMtVCMKYifETQhWhUcnpeMViFnOyjQ1 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 306,
    "name": "🍀 Adobe Illustrator Course For Beginner 🔖",
    "url": "https://drive.google.com/drive/folders/1JEHn6w2Q8y_OjRQpVbVJyv0bTN6AspXi",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1JEHn6w2Q8y_OjRQpVbVJyv0bTN6AspXi",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1JEHn6w2Q8y_OjRQpVbVJyv0bTN6AspXi (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 307,
    "name": "🔥 Excel for Everyone Essential Skills for Work and Life ☀️",
    "url": "https://drive.google.com/drive/folders/1n8UswFA_CjiaLdE8X_o4Ge6B_cOdNE5P",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1n8UswFA_CjiaLdE8X_o4Ge6B_cOdNE5P",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1n8UswFA_CjiaLdE8X_o4Ge6B_cOdNE5P (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 308,
    "name": "🎈 Jumpstart Python & Gen AI Zero to Hero for Beginners 🌜",
    "url": "https://drive.google.com/drive/folders/1rrNr_wTPtey7Vr9jjyyPUz8enSocEA_H",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1rrNr_wTPtey7Vr9jjyyPUz8enSocEA_H",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1rrNr_wTPtey7Vr9jjyyPUz8enSocEA_H (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 309,
@@ -2586,15 +2606,19 @@
    "id": 310,
    "name": "⚡ Easy watercolor painting- night sky galaxy manga portrait 🤖",
    "url": "https://drive.google.com/drive/folders/14wkH6ugKDVok6005qrUBMA4nZ0KDfSiN",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-14wkH6ugKDVok6005qrUBMA4nZ0KDfSiN",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 14wkH6ugKDVok6005qrUBMA4nZ0KDfSiN (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 311,
    "name": "🎉 The Best ChatGPT & AI Course Make Money With AI ❤",
    "url": "https://drive.google.com/drive/folders/1E_L2Z1uRwo14wksrAknhpt1pYZNQsjU7",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1E_L2Z1uRwo14wksrAknhpt1pYZNQsjU7",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1E_L2Z1uRwo14wksrAknhpt1pYZNQsjU7 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 312,
