@@ -2624,7 +2624,7 @@
    "id": 312,
    "name": "✨ Wordpress (No Coding), Domain not Needed, within 35 hours 😎",
    "url": "https://drive.google.com/drive/folders/1C0WnHhUzoxYsfHMjwveR3vZryqRqXri1",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1C0WnHhUzoxYsfHMjwveR3vZryqRqXri1",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1C0WnHhUzoxYsfHMjwveR3vZryqRqXri1 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -2647,7 +2647,7 @@
    "id": 315,
    "name": "🌈 AHMAD WAQAS LOCAL DROPSHIPPING COMPLETE COURSE . 🦋",
    "url": "https://drive.google.com/drive/folders/1ZJdax5Yvkhl1zwOSzoxkAuyt3chBj405",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1ZJdax5Yvkhl1zwOSzoxkAuyt3chBj405",
    "last_error": "incomplete_processing (1 failed)"
@@ -2679,7 +2679,7 @@
    "id": 319,
    "name": "🌹 Arabic for beginners (A0) level 🎶",
    "url": "https://drive.google.com/drive/folders/1aXG5yPmvvwzpu9THHSvd_diThEmJkecb",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1aXG5yPmvvwzpu9THHSvd_diThEmJkecb",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1aXG5yPmvvwzpu9THHSvd_diThEmJkecb (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -2688,7 +2688,7 @@
    "id": 320,
    "name": "⚡ Essential Canva Course for Graphics Design Learn in 2 Hour 🤖",
    "url": "https://drive.google.com/drive/folders/1sWTF0PWjrDoSEdFsoBo1oSofEsgWd5Ow",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1sWTF0PWjrDoSEdFsoBo1oSofEsgWd5Ow",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1sWTF0PWjrDoSEdFsoBo1oSofEsgWd5Ow (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -2697,7 +2697,7 @@
    "id": 321,
    "name": "🎉 Learn Canva for Advance Graphics Design ❤",
    "url": "https://drive.google.com/drive/folders/1qJXNquwrKeouv91NEQO8GQGO5fPlunyK",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1qJXNquwrKeouv91NEQO8GQGO5fPlunyK",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1qJXNquwrKeouv91NEQO8GQGO5fPlunyK (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -2706,7 +2706,7 @@
    "id": 322,
    "name": "✨ The Complete Photo Editing Masterclass With Adobe and Canva 😎",
    "url": "https://drive.google.com/drive/folders/1pCdZr9cLlgIp2mgtaHUio4JerDYWm-eY",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1pCdZr9cLlgIp2mgtaHUio4JerDYWm-eY",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1pCdZr9cLlgIp2mgtaHUio4JerDYWm-eY (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -2715,7 +2715,7 @@
    "id": 323,
    "name": "🌟 How to Make AI Videos Mastering AI Text-to-Video Creation 📚",
    "url": "https://drive.google.com/drive/folders/1F8ZJzphxBk1KOPj8JaTtBOZQG5-sJx2q",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1F8ZJzphxBk1KOPj8JaTtBOZQG5-sJx2q",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1F8ZJzphxBk1KOPj8JaTtBOZQG5-sJx2q (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -2724,8 +2724,10 @@
    "id": 324,
    "name": "💎 TOEFL Preparation Speak English with Confidence 🎀",
    "url": "https://drive.google.com/drive/folders/1fr3pWB1MeovkZgp_TTSzJ8z6pyFjAqR3",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1fr3pWB1MeovkZgp_TTSzJ8z6pyFjAqR3",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1fr3pWB1MeovkZgp_TTSzJ8z6pyFjAqR3 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 325,
@@ -2738,15 +2740,19 @@
    "id": 326,
    "name": "🍀 8 iNeuron _ Job Guaranteed BigData Bootcamp 2.0 🔖",
    "url": "https://drive.google.com/drive/folders/1mSXkha5OKY0sBAz-o0Er22omju_wzqgg",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1mSXkha5OKY0sBAz-o0Er22omju_wzqgg",
+   "assets": 47
   },
   {
    "id": 327,
    "name": "🔥 Sara Finance - Stock Market Course ☀️",
    "url": "https://drive.google.com/drive/folders/1JyCzgwdfHhg6eAN2bB2u_X4D_6JYjAqE",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1JyCzgwdfHhg6eAN2bB2u_X4D_6JYjAqE",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1JyCzgwdfHhg6eAN2bB2u_X4D_6JYjAqE (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 328,
@@ -2759,22 +2765,28 @@
    "id": 329,
    "name": "🌹 IDM AI Agent Course 🎶",
    "url": "https://drive.google.com/drive/folders/1cwQM6Ph3wP5ZJ_8gvsNjluPWH0SOZ1FY",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1cwQM6Ph3wP5ZJ_8gvsNjluPWH0SOZ1FY",
+   "assets": 42
   },
   {
    "id": 330,
    "name": "⚡ Learn Ai Coding, Agents & LLM Applications 🤖",
    "url": "https://drive.google.com/drive/folders/1j2a8ZCGKQCw9Wm8KPtPBoS0gek-LYtoF",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1j2a8ZCGKQCw9Wm8KPtPBoS0gek-LYtoF",
+   "last_error": "incomplete_download (91/93 failed)"
   },
   {
    "id": 331,
    "name": "🎉 Jack Roberts - AI Automations by Jack ❤",
    "url": "https://drive.google.com/drive/folders/1jwcjOCdCAwfwcH1Qg48D3-HsrH6iECbb",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1jwcjOCdCAwfwcH1Qg48D3-HsrH6iECbb",
+   "last_error": "incomplete_download (254/271 failed)"
   },
   {
    "id": 332,
@@ -2794,15 +2806,19 @@
    "id": 334,
    "name": "💎 Ai Automation Agency By Andrew Tate 🎀",
    "url": "https://drive.google.com/drive/folders/1QW4IfTfxASgFz0wtuPQnVGp339XyhVR1",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1QW4IfTfxASgFz0wtuPQnVGp339XyhVR1",
+   "last_error": "incomplete_download (156/176 failed)"
   },
   {
    "id": 335,
    "name": "🌈 Anthony Gallo – The Ai Creator Course 🦋",
    "url": "https://drive.google.com/drive/folders/13gVUwLEmvaQtm2Q02CJHXPhwnvt-KyAF",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-13gVUwLEmvaQtm2Q02CJHXPhwnvt-KyAF",
+   "last_error": "incomplete_download (37/41 failed)"
   },
   {
    "id": 336,
