@@ -2724,7 +2724,7 @@
    "id": 324,
    "name": "💎 TOEFL Preparation Speak English with Confidence 🎀",
    "url": "https://drive.google.com/drive/folders/1fr3pWB1MeovkZgp_TTSzJ8z6pyFjAqR3",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1fr3pWB1MeovkZgp_TTSzJ8z6pyFjAqR3",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1fr3pWB1MeovkZgp_TTSzJ8z6pyFjAqR3 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -2749,7 +2749,7 @@
    "id": 327,
    "name": "🔥 Sara Finance - Stock Market Course ☀️",
    "url": "https://drive.google.com/drive/folders/1JyCzgwdfHhg6eAN2bB2u_X4D_6JYjAqE",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1JyCzgwdfHhg6eAN2bB2u_X4D_6JYjAqE",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1JyCzgwdfHhg6eAN2bB2u_X4D_6JYjAqE (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -2774,19 +2774,19 @@
    "id": 330,
    "name": "⚡ Learn Ai Coding, Agents & LLM Applications 🤖",
    "url": "https://drive.google.com/drive/folders/1j2a8ZCGKQCw9Wm8KPtPBoS0gek-LYtoF",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1j2a8ZCGKQCw9Wm8KPtPBoS0gek-LYtoF",
-   "last_error": "incomplete_download (91/93 failed)"
+   "last_error": "incomplete_download (93/93 failed)"
   },
   {
    "id": 331,
    "name": "🎉 Jack Roberts - AI Automations by Jack ❤",
    "url": "https://drive.google.com/drive/folders/1jwcjOCdCAwfwcH1Qg48D3-HsrH6iECbb",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1jwcjOCdCAwfwcH1Qg48D3-HsrH6iECbb",
-   "last_error": "incomplete_download (254/271 failed)"
+   "last_error": "incomplete_download (270/271 failed)"
   },
   {
    "id": 332,
@@ -2806,19 +2806,19 @@
    "id": 334,
    "name": "💎 Ai Automation Agency By Andrew Tate 🎀",
    "url": "https://drive.google.com/drive/folders/1QW4IfTfxASgFz0wtuPQnVGp339XyhVR1",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1QW4IfTfxASgFz0wtuPQnVGp339XyhVR1",
-   "last_error": "incomplete_download (156/176 failed)"
+   "last_error": "incomplete_download (175/176 failed)"
   },
   {
    "id": 335,
    "name": "🌈 Anthony Gallo – The Ai Creator Course 🦋",
    "url": "https://drive.google.com/drive/folders/13gVUwLEmvaQtm2Q02CJHXPhwnvt-KyAF",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-13gVUwLEmvaQtm2Q02CJHXPhwnvt-KyAF",
-   "last_error": "incomplete_download (37/41 failed)"
+   "last_error": "incomplete_download (41/41 failed)"
   },
   {
    "id": 336,
@@ -2831,29 +2831,37 @@
    "id": 337,
    "name": "🔥 AI Builder Club ☀️",
    "url": "https://drive.google.com/drive/folders/1bm7mV0BVu5dRoKoi86CUBnzAcJcdQyRm",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1bm7mV0BVu5dRoKoi86CUBnzAcJcdQyRm",
+   "last_error": "incomplete_download (92/92 failed)"
   },
   {
    "id": 338,
    "name": "🎈 Faceless YouTube Profits Course - Danny Why 🌜",
    "url": "https://drive.google.com/drive/folders/1_JajX-gkMC22h3heF4_DY9VUfgiLjuVO",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1_JajX-gkMC22h3heF4_DY9VUfgiLjuVO",
+   "last_error": "incomplete_download (19/19 failed)"
   },
   {
    "id": 339,
    "name": "🌹 Build A Bot By Jess Clark 🎶",
    "url": "https://drive.google.com/drive/folders/1-tvXQsI8vbXeB2yQ08aGhEvqdePl7Ou4",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1-tvXQsI8vbXeB2yQ08aGhEvqdePl7Ou4",
+   "last_error": "incomplete_download (23/23 failed)"
   },
   {
    "id": 340,
    "name": "⚡ Millionaire School By Arnav 🤖",
    "url": "https://drive.google.com/drive/folders/1LY8bWOUfkgvwHSy-dk3g4Gvpg5cA1TAK",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1LY8bWOUfkgvwHSy-dk3g4Gvpg5cA1TAK",
+   "last_error": "incomplete_download (85/85 failed)"
   },
   {
    "id": 341,
@@ -2887,15 +2895,19 @@
    "id": 345,
    "name": "🌈 CANVA TO CASH 20 🦋",
    "url": "https://drive.google.com/drive/folders/1UumzSnxKK7zqEEot4Mw5Z-ZuZKbd9uoi",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1UumzSnxKK7zqEEot4Mw5Z-ZuZKbd9uoi",
+   "last_error": "incomplete_download (8/156 failed)"
   },
   {
    "id": 346,
    "name": "🍀 AI Mastery ChatGPT Prompts & MidJourney Image Creation 🔖",
    "url": "https://drive.google.com/drive/folders/1PhNeDczDQRsjLwcEf5e7v0fPo9W7tOSp",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1PhNeDczDQRsjLwcEf5e7v0fPo9W7tOSp",
+   "assets": 76
   },
   {
    "id": 347,
@@ -2908,15 +2920,19 @@
    "id": 348,
    "name": "🎈 Ghostwriter GPT By Dickie Bush 🌜",
    "url": "https://drive.google.com/drive/folders/1fFksCCrNR03skY5jDaUdQWCqi-prwO88",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1fFksCCrNR03skY5jDaUdQWCqi-prwO88",
+   "assets": 40
   },
   {
    "id": 349,
    "name": "🌹 Drake Surach - AI Foundations—a refined collective of AI enthusiasts 🎶",
    "url": "https://drive.google.com/drive/folders/1kKhHE17hie-jGxMYlrSQcHXlw4L47tIk",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1kKhHE17hie-jGxMYlrSQcHXlw4L47tIk",
+   "last_error": "incomplete_download (72/114 failed)"
   },
   {
    "id": 350,
@@ -2950,8 +2966,10 @@
    "id": 354,
    "name": "💎 David Ondrej - New Society Learn How to Make $ Online With Ai Agents 🎀",
    "url": "https://drive.google.com/drive/folders/1qwoX2Cd-Sia8t90vdkkzZSSd22kRzKx4",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1qwoX2Cd-Sia8t90vdkkzZSSd22kRzKx4",
+   "assets": 40
   },
   {
    "id": 355,
