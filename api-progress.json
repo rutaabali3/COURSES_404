@@ -2831,7 +2831,7 @@
    "id": 337,
    "name": "🔥 AI Builder Club ☀️",
    "url": "https://drive.google.com/drive/folders/1bm7mV0BVu5dRoKoi86CUBnzAcJcdQyRm",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1bm7mV0BVu5dRoKoi86CUBnzAcJcdQyRm",
    "last_error": "incomplete_download (92/92 failed)"
@@ -2840,7 +2840,7 @@
    "id": 338,
    "name": "🎈 Faceless YouTube Profits Course - Danny Why 🌜",
    "url": "https://drive.google.com/drive/folders/1_JajX-gkMC22h3heF4_DY9VUfgiLjuVO",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1_JajX-gkMC22h3heF4_DY9VUfgiLjuVO",
    "last_error": "incomplete_download (19/19 failed)"
@@ -2849,7 +2849,7 @@
    "id": 339,
    "name": "🌹 Build A Bot By Jess Clark 🎶",
    "url": "https://drive.google.com/drive/folders/1-tvXQsI8vbXeB2yQ08aGhEvqdePl7Ou4",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1-tvXQsI8vbXeB2yQ08aGhEvqdePl7Ou4",
    "last_error": "incomplete_download (23/23 failed)"
@@ -2858,7 +2858,7 @@
    "id": 340,
    "name": "⚡ Millionaire School By Arnav 🤖",
    "url": "https://drive.google.com/drive/folders/1LY8bWOUfkgvwHSy-dk3g4Gvpg5cA1TAK",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1LY8bWOUfkgvwHSy-dk3g4Gvpg5cA1TAK",
    "last_error": "incomplete_download (85/85 failed)"
@@ -2895,10 +2895,10 @@
    "id": 345,
    "name": "🌈 CANVA TO CASH 20 🦋",
    "url": "https://drive.google.com/drive/folders/1UumzSnxKK7zqEEot4Mw5Z-ZuZKbd9uoi",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1UumzSnxKK7zqEEot4Mw5Z-ZuZKbd9uoi",
-   "last_error": "incomplete_download (8/156 failed)"
+   "last_error": "incomplete_download (148/156 failed)"
   },
   {
    "id": 346,
@@ -2929,10 +2929,10 @@
    "id": 349,
    "name": "🌹 Drake Surach - AI Foundations—a refined collective of AI enthusiasts 🎶",
    "url": "https://drive.google.com/drive/folders/1kKhHE17hie-jGxMYlrSQcHXlw4L47tIk",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1kKhHE17hie-jGxMYlrSQcHXlw4L47tIk",
-   "last_error": "incomplete_download (72/114 failed)"
+   "last_error": "incomplete_download (114/114 failed)"
   },
   {
    "id": 350,
@@ -2975,15 +2975,19 @@
    "id": 355,
    "name": "🌈 Fabian Markl – AI Automations & Agent Templates 🦋",
    "url": "https://drive.google.com/drive/folders/1SofDWHei5DvOdtCgDouQbOT4V1F8Hw3a",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1SofDWHei5DvOdtCgDouQbOT4V1F8Hw3a",
+   "last_error": "incomplete_download (133/133 failed)"
   },
   {
    "id": 356,
    "name": "🍀 Integromat Automation Course 🔖",
    "url": "https://drive.google.com/drive/folders/1JCa2wPz8dDI4ozzviJ-OddsxVfRRs6mK",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1JCa2wPz8dDI4ozzviJ-OddsxVfRRs6mK",
+   "last_error": "incomplete_download (19/19 failed)"
   },
   {
    "id": 357,
@@ -2996,15 +3000,19 @@
    "id": 358,
    "name": "🎈 Romayroh & Views For Income 🌜",
    "url": "https://drive.google.com/drive/folders/13YS1FO9lOC_hhAPOQt3JoJC8lkAPU4xv",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-13YS1FO9lOC_hhAPOQt3JoJC8lkAPU4xv",
+   "assets": 69
   },
   {
    "id": 359,
    "name": "🌹 Anton Voroniuk Ai Courses Courses 🎶",
    "url": "https://drive.google.com/drive/folders/1YKEUOb8Mx0tiLjEBLErhawQ5TMWEsrNM",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1YKEUOb8Mx0tiLjEBLErhawQ5TMWEsrNM",
+   "assets": 104
   },
   {
    "id": 360,
@@ -3017,36 +3025,46 @@
    "id": 361,
    "name": "🎉 Aryan Singh (30 Days Coding Courses) ❤",
    "url": "https://drive.google.com/drive/folders/1v1J2jEdVImHGgPYRzDj1UnY_OvxkQ2rz",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1v1J2jEdVImHGgPYRzDj1UnY_OvxkQ2rz",
+   "last_error": "incomplete_download (44/254 failed)"
   },
   {
    "id": 362,
    "name": "✨ Complete Web3 Cohort 😎",
    "url": "https://drive.google.com/drive/folders/1gZUiznPl41XvofUenZYrIMe4gMRA23GP",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1gZUiznPl41XvofUenZYrIMe4gMRA23GP",
+   "last_error": "incomplete_download (78/117 failed)"
   },
   {
    "id": 363,
    "name": "🌟 CodeWithMosh - React 18 for Beginners 📚",
    "url": "https://drive.google.com/drive/folders/1HmwSQbnHkxcCowLr8dH14Z8lvyr4iqNv",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1HmwSQbnHkxcCowLr8dH14Z8lvyr4iqNv",
+   "assets": 119
   },
   {
    "id": 364,
    "name": "💎 Alan & Daniel Walsh - The AI Automator's 2025 🎀",
    "url": "https://drive.google.com/drive/folders/11Hz8Enl-rJoYr2m_ILvMsv2WfO21tLr7",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-11Hz8Enl-rJoYr2m_ILvMsv2WfO21tLr7",
+   "last_error": "incomplete_download (98/137 failed)"
   },
   {
    "id": 365,
    "name": "🌈 Makers School - AI Automation Agency 🦋",
    "url": "https://drive.google.com/drive/folders/1f-SBwqdsXahsrDUFxb8qFX_O-0ZIlaRV",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1f-SBwqdsXahsrDUFxb8qFX_O-0ZIlaRV",
+   "last_error": "incomplete_download (43/105 failed)"
   },
   {
    "id": 366,
