@@ -3079,19 +3079,19 @@
    "id": 367,
    "name": "🔥 Anthony Gallo - The Ai Creator Course ☀️",
    "url": "https://drive.google.com/drive/folders/1NgBeTZfuYZI13ZnYZk-fVxDvTNcTkQrr",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1NgBeTZfuYZI13ZnYZk-fVxDvTNcTkQrr",
-   "last_error": "incomplete_download (11/40 failed)"
+   "last_error": "incomplete_download (40/40 failed)"
   },
   {
    "id": 368,
    "name": "🎈 AI VAULT by Mathieu Ofm 🌜",
    "url": "https://drive.google.com/drive/folders/1rx6t9XNukS55xCzVBGX4KW9hxDj0WiUj",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1rx6t9XNukS55xCzVBGX4KW9hxDj0WiUj",
-   "last_error": "incomplete_processing (17 failed)"
+   "last_error": "incomplete_download (19/19 failed)"
   },
   {
    "id": 369,
@@ -3113,10 +3113,10 @@
    "id": 371,
    "name": "🎉 AI Workshop by Zubair Trabzada ❤",
    "url": "https://drive.google.com/drive/folders/1pLMZPO3Ra1NZclwZpW9YBkCU8LFC3A3I",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1pLMZPO3Ra1NZclwZpW9YBkCU8LFC3A3I",
-   "last_error": "incomplete_processing (2 failed)"
+   "last_error": "incomplete_download (58/58 failed)"
   },
   {
    "id": 372,
@@ -3138,25 +3138,25 @@
    "id": 374,
    "name": "💎 AI Automation Society Plus 🎀",
    "url": "https://drive.google.com/drive/folders/1IypUudUMVNP3CtEl57kPF9B3ThR8TsK3",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1IypUudUMVNP3CtEl57kPF9B3ThR8TsK3",
-   "last_error": "incomplete_download (55/67 failed)"
+   "last_error": "incomplete_download (67/67 failed)"
   },
   {
    "id": 375,
    "name": "🌈 System And Teams 🦋",
    "url": "https://drive.google.com/drive/folders/1dXT5URVUd3o0YrLkgDlKErr3li0J4Z1c",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1dXT5URVUd3o0YrLkgDlKErr3li0J4Z1c",
-   "last_error": "incomplete_download (232/233 failed)"
+   "last_error": "incomplete_download (233/233 failed)"
   },
   {
    "id": 376,
    "name": "🍀 CashCow Accelerator by Wanner Aarts 🔖",
    "url": "https://drive.google.com/drive/folders/1HZ7Jio3cnKSZZUwsiSLq5Vnx0Hg78IYh",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1HZ7Jio3cnKSZZUwsiSLq5Vnx0Hg78IYh",
    "last_error": "incomplete_download (54/54 failed)"
@@ -3165,22 +3165,28 @@
    "id": 377,
    "name": "🔥 Matt C Milne - The Savvy SAAS System ☀️",
    "url": "https://drive.google.com/drive/folders/1A8CiL7zcYFX-xM14C0Osd3naGsGPyDRG",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1A8CiL7zcYFX-xM14C0Osd3naGsGPyDRG",
+   "last_error": "incomplete_download (44/44 failed)"
   },
   {
    "id": 378,
    "name": "🎈 Zarak - Cold Traffic Copywriter 2025 🌜",
    "url": "https://drive.google.com/drive/folders/1JL9WuYIEVXQm5FSqJyrXRdliRDmKNRwA",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1JL9WuYIEVXQm5FSqJyrXRdliRDmKNRwA",
+   "last_error": "incomplete_download (84/84 failed)"
   },
   {
    "id": 379,
    "name": "🌹 1 Prompt - Eugene Kadzin 🎶",
    "url": "https://drive.google.com/drive/folders/1mI6TK6H9n2IrYStSy8FfB2Qh3YKTjEPH",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1mI6TK6H9n2IrYStSy8FfB2Qh3YKTjEPH",
+   "last_error": "incomplete_download (69/69 failed)"
   },
   {
    "id": 380,
@@ -3193,8 +3199,10 @@
    "id": 381,
    "name": "🎉 Nat Eliason - Build Your Own Apps ❤",
    "url": "https://drive.google.com/drive/folders/1GkcLjRf_ZMZaA9aR7-kKy_jsxtEtMw7r",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1GkcLjRf_ZMZaA9aR7-kKy_jsxtEtMw7r",
+   "assets": 65
   },
   {
    "id": 382,
@@ -3221,8 +3229,10 @@
    "id": 385,
    "name": "🌈 AI Agents & Master AI 2025_ 🦋",
    "url": "https://drive.google.com/drive/folders/1Fm3c66kDMxyWZ4GT32dXvVO6pDLTyNhy",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1Fm3c66kDMxyWZ4GT32dXvVO6pDLTyNhy",
+   "assets": 34
   },
   {
    "id": 386,
@@ -3235,15 +3245,19 @@
    "id": 387,
    "name": "🔥 AutoCAD 3D From Basics to Advanced Modelling_ ☀️",
    "url": "https://drive.google.com/drive/folders/14tQAVy7MWO4eJCe_GsooNMDTze4WO1wd",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-14tQAVy7MWO4eJCe_GsooNMDTze4WO1wd",
+   "assets": 27
   },
   {
    "id": 388,
    "name": "🎈 Tim Gabe - Framer Zero to Hero_ 🌜",
    "url": "https://drive.google.com/drive/folders/1kpZQni0peSG71jen6WpNYi6XYcmXqalu",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1kpZQni0peSG71jen6WpNYi6XYcmXqalu",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1kpZQni0peSG71jen6WpNYi6XYcmXqalu (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 389,
@@ -3256,8 +3270,10 @@
    "id": 390,
    "name": "⚡ REDBUBBLE_SEO_TAGGING_ 🤖",
    "url": "https://drive.google.com/drive/folders/1SMoZ4sR1iqHP-9rziJ5Cil0Hnv_4z0gJ",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1SMoZ4sR1iqHP-9rziJ5Cil0Hnv_4z0gJ",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1SMoZ4sR1iqHP-9rziJ5Cil0Hnv_4z0gJ (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 391,
@@ -3270,8 +3286,10 @@
    "id": 392,
    "name": "✨ AI UGC FOR PROS – Scale Ads with AI by Hey Sirio 😎",
    "url": "https://drive.google.com/drive/folders/169oxla-4LT2VTkSo-BJquPO5tzxlYLM1",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-169oxla-4LT2VTkSo-BJquPO5tzxlYLM1",
+   "assets": 24
   },
   {
    "id": 393,
