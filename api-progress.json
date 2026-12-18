@@ -3399,7 +3399,7 @@
    "id": 405,
    "name": "🌈 Detyo Bon - Instagram Algorithm Course 🦋",
    "url": "https://drive.google.com/drive/folders/1h7a0m7Vpm4dLGCYAHCkBlEMPaWDRvWOE",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1h7a0m7Vpm4dLGCYAHCkBlEMPaWDRvWOE",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1h7a0m7Vpm4dLGCYAHCkBlEMPaWDRvWOE (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -3417,7 +3417,7 @@
    "id": 407,
    "name": "🔥 DMT- Xtreme Wordpress Course_ ☀️",
    "url": "https://drive.google.com/drive/folders/1X61OBO2TqndqvCadlpJehe63pE-nxzin",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1X61OBO2TqndqvCadlpJehe63pE-nxzin",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1X61OBO2TqndqvCadlpJehe63pE-nxzin (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -3426,7 +3426,7 @@
    "id": 408,
    "name": "🎈 Creative Brilliance Project Based Professional Photoshop_ 🌜",
    "url": "https://drive.google.com/drive/folders/1WiG-W1CYYEJuFDG_IF2MTfIJXG_scDZh",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1WiG-W1CYYEJuFDG_IF2MTfIJXG_scDZh",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1WiG-W1CYYEJuFDG_IF2MTfIJXG_scDZh (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -3435,7 +3435,7 @@
    "id": 409,
    "name": "🌹 C++ For Everyone In Easy And Understandable Language_ 🎶",
    "url": "https://drive.google.com/drive/folders/15cnTs3jG3hQDbE8UQVwT44lAVRdoUo53",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-15cnTs3jG3hQDbE8UQVwT44lAVRdoUo53",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 15cnTs3jG3hQDbE8UQVwT44lAVRdoUo53 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -3458,7 +3458,7 @@
    "id": 412,
    "name": "✨ Master AI Voice Agents Automate Calls with AI and No-Code_ 😎",
    "url": "https://drive.google.com/drive/folders/1LU2wGyzcefmNJ0mUZo-HT-rX6iyu8Cuk",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1LU2wGyzcefmNJ0mUZo-HT-rX6iyu8Cuk",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1LU2wGyzcefmNJ0mUZo-HT-rX6iyu8Cuk (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -3467,8 +3467,10 @@
    "id": 413,
    "name": "🌟 CreatorHQ – The Complete Creator Operating System__ 📚",
    "url": "https://drive.google.com/drive/folders/1uxjpAjrf_KI-kVhAfcOkRZlIuUJqFSlw",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1uxjpAjrf_KI-kVhAfcOkRZlIuUJqFSlw",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1uxjpAjrf_KI-kVhAfcOkRZlIuUJqFSlw (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 414,
@@ -3481,22 +3483,28 @@
    "id": 415,
    "name": "🌈 REBELWAY - PYTHON FOR HOUDINI ARTIST _ 🦋",
    "url": "https://drive.google.com/drive/folders/1ATUwuu0prVL7_ESYj0O4pSjbO990pvTn",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1ATUwuu0prVL7_ESYj0O4pSjbO990pvTn",
+   "assets": 64
   },
   {
    "id": 416,
    "name": "🍀 AI-Powered Personal Branding Build Your Brand with AI Tools_ 🔖",
    "url": "https://drive.google.com/drive/folders/1v-4pjHiG3KgyhDU-5AdPzbTudZ59SOt2",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1v-4pjHiG3KgyhDU-5AdPzbTudZ59SOt2",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1v-4pjHiG3KgyhDU-5AdPzbTudZ59SOt2 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 417,
    "name": "🔥 Salesforce Development With AI: Cursor, Copilot & Agentforce ☀️",
    "url": "https://drive.google.com/drive/folders/1z2SPWK3SozfivXP0w1BFFeEsVKBIP-CZ",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1z2SPWK3SozfivXP0w1BFFeEsVKBIP-CZ",
+   "assets": 27
   },
   {
    "id": 418,
@@ -3509,22 +3517,28 @@
    "id": 419,
    "name": "🌹 Ai-Basics-Course-By-Sir-Irfan-Malik_ 🎶",
    "url": "https://drive.google.com/drive/folders/1Ztdh0IlHHWnoL1-LYg9Y-pfKyPBwOWB4",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1Ztdh0IlHHWnoL1-LYg9Y-pfKyPBwOWB4",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1Ztdh0IlHHWnoL1-LYg9Y-pfKyPBwOWB4 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 420,
    "name": "⚡ cPanel Essentials: Mastering Web Hosting Management (Urdu/Hindi) . _° 🤖",
    "url": "https://drive.google.com/drive/folders/1hAXLV759-T4VrpFut0fFdtxzZV6IEUgc",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1hAXLV759-T4VrpFut0fFdtxzZV6IEUgc",
+   "assets": 99
   },
   {
    "id": 421,
    "name": "🎉 Python for Data Science and Machine Learning Bootcamp_ ❤",
    "url": "https://drive.google.com/drive/folders/1xM6GjovFGLKtTBtzmuZ9-fNUnA3OrMPU",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1xM6GjovFGLKtTBtzmuZ9-fNUnA3OrMPU",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1xM6GjovFGLKtTBtzmuZ9-fNUnA3OrMPU (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 422,
@@ -3544,22 +3558,28 @@
    "id": 424,
    "name": "💎 How to Make AI Agents Without Coding Full Course (n8n + OpenAI) - اردو / हिंदी 🎀",
    "url": "https://drive.google.com/drive/folders/1UKvet_DQ10hmK7mxOO50Y4XtDwKgeY-2",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1UKvet_DQ10hmK7mxOO50Y4XtDwKgeY-2",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1UKvet_DQ10hmK7mxOO50Y4XtDwKgeY-2 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 425,
    "name": "🌈 Microsoft Offce 365 (course) Like never before_ 🦋",
    "url": "https://drive.google.com/drive/folders/1BAt9DluCkA_akv0--NXbBeebQk7s_G70",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1BAt9DluCkA_akv0--NXbBeebQk7s_G70",
+   "assets": 246
   },
   {
    "id": 426,
    "name": "🍀 Adobe Premiere Pro Essentials Beginner_ 🔖",
    "url": "https://drive.google.com/drive/folders/1ExsAvhv_QwQCoTcpZCI9qC2KID1i6YKB",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1ExsAvhv_QwQCoTcpZCI9qC2KID1i6YKB",
+   "assets": 49
   },
   {
    "id": 427,
