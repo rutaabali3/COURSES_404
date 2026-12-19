@@ -3973,10 +3973,10 @@
    "id": 475,
    "name": "🌈 Umar Tazkeer Google Ads Course - (Certified Advanced Course)_ 🦋",
    "url": "https://drive.google.com/drive/folders/1-BNAip19zR7UKln47JVQYJc455Ua1meW",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1-BNAip19zR7UKln47JVQYJc455Ua1meW",
-   "last_error": "incomplete_download (47/93 failed)"
+   "last_error": "incomplete_download (91/93 failed)"
   },
   {
    "id": 476,
@@ -4000,10 +4000,10 @@
    "id": 478,
    "name": "🎈 Basic to Advance Adobe Animate Course 🌜",
    "url": "https://drive.google.com/drive/folders/1DfQ18BMTX7_DKCm0bJST5C-zeVR5QhGd",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1DfQ18BMTX7_DKCm0bJST5C-zeVR5QhGd",
-   "last_error": "incomplete_download (17/31 failed)"
+   "last_error": "incomplete_download (30/31 failed)"
   },
   {
    "id": 479,
@@ -4016,17 +4016,19 @@
    "id": 480,
    "name": "⚡ - Pathon - Learn Django Framework Online in Hindi 🤖",
    "url": "https://drive.google.com/drive/folders/1COOO8097NibYdszXYoAGFZUHJvtuKQJO",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1COOO8097NibYdszXYoAGFZUHJvtuKQJO",
-   "last_error": "incomplete_download (6/11 failed)"
+   "last_error": "incomplete_download (10/11 failed)"
   },
   {
    "id": 481,
    "name": "🎉 e-commerce-photography-with-iphone-LP ❤",
    "url": "https://drive.google.com/drive/folders/1KusW0Zo_rzK_5yBhUMNbYVGJ_xyqdSQz",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1KusW0Zo_rzK_5yBhUMNbYVGJ_xyqdSQz",
+   "last_error": "incomplete_download (27/27 failed)"
   },
   {
    "id": 482,
@@ -4067,8 +4069,10 @@
    "id": 487,
    "name": "Adobe Premiere Pro CC For Video Editing - Novice to Expert",
    "url": "https://drive.google.com/drive/folders/1zenVlbHAFl28caDhdiGdMn4WUciL_3uw",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1zenVlbHAFl28caDhdiGdMn4WUciL_3uw",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1zenVlbHAFl28caDhdiGdMn4WUciL_3uw (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 488,
@@ -4081,8 +4085,10 @@
    "id": 489,
    "name": "🌹 Tech (t) 🎶",
    "url": "https://drive.google.com/drive/folders/1h5RnvQ6-Mz1D7NvhPcXoLWT9tbPpt1To",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1h5RnvQ6-Mz1D7NvhPcXoLWT9tbPpt1To",
+   "last_error": "empty_drive_folder"
   },
   {
    "id": 490,
@@ -4109,22 +4115,28 @@
    "id": 493,
    "name": "🌟 Instagram Profits Blueprint Masterclass + Bonuses 📚",
    "url": "https://drive.google.com/drive/folders/1uKWSB3Vx7G4FrQnbX6XL8hIKfzKnYV7W",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1uKWSB3Vx7G4FrQnbX6XL8hIKfzKnYV7W",
+   "last_error": "incomplete_download (13/13 failed)"
   },
   {
    "id": 494,
    "name": "💎 Chat GPT & Flutter: Build Smart Chatbots for Android & IOS 🎀",
    "url": "https://drive.google.com/drive/folders/1KCBybDyGbyW579o2wMtyFDdJaNUsTb6f",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1KCBybDyGbyW579o2wMtyFDdJaNUsTb6f",
+   "last_error": "incomplete_download (46/46 failed)"
   },
   {
    "id": 495,
    "name": "Jeff Su - Workspace Academy",
    "url": "https://drive.google.com/drive/folders/1MXW_xNu_sTFlEREs_rhKc__3R7_i2lHN",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1MXW_xNu_sTFlEREs_rhKc__3R7_i2lHN",
+   "last_error": "incomplete_download (19/20 failed)"
   },
   {
    "id": 496,
@@ -4144,8 +4156,10 @@
    "id": 498,
    "name": "🎈 Basic to Advance Computer Course 🌜",
    "url": "https://drive.google.com/drive/folders/1EZDwTQFpyuvbEGui44HoBCWoNmT51VDG",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1EZDwTQFpyuvbEGui44HoBCWoNmT51VDG",
+   "last_error": "incomplete_download (49/49 failed)"
   },
   {
    "id": 499,
@@ -4158,8 +4172,10 @@
    "id": 500,
    "name": "⚡ UX UI Design Process and Principles 🤖",
    "url": "https://drive.google.com/drive/folders/1gsdu5hWh4ewtcHswEPnrVz1DqABZkJ08",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1gsdu5hWh4ewtcHswEPnrVz1DqABZkJ08",
+   "assets": 31
   },
   {
    "id": 501,
@@ -4172,22 +4188,28 @@
    "id": 502,
    "name": "✨ WordPress for Beginners Create Your Own WordPress Website 😎",
    "url": "https://drive.google.com/drive/folders/1h3584LGcjIEw4DdrTI1kK09IXqXoyIzB",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1h3584LGcjIEw4DdrTI1kK09IXqXoyIzB",
+   "assets": 88
   },
   {
    "id": 503,
    "name": "Introduction to AutoCAD -Emphasis on Design (Windows)",
    "url": "https://drive.google.com/drive/folders/1sAqlQyleNto17WxIP3bJz0xGhMNXkm9q",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1sAqlQyleNto17WxIP3bJz0xGhMNXkm9q",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1sAqlQyleNto17WxIP3bJz0xGhMNXkm9q (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 504,
    "name": "💎 Build AI Chatbots, SAAS Apps [AI Automation Agency + NoCode] 🎀",
    "url": "https://drive.google.com/drive/folders/1oJbPtkmnFbbZqvQrVv4sU7aU05D3xoat",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1oJbPtkmnFbbZqvQrVv4sU7aU05D3xoat",
+   "assets": 51
   },
   {
    "id": 505,
@@ -4207,8 +4229,10 @@
    "id": 507,
    "name": "Video Editing & Animation By Miss Sehrish",
    "url": "https://drive.google.com/drive/folders/1InGp2b29XGv_NZQUPmlJ6LueUajQDvN2",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1InGp2b29XGv_NZQUPmlJ6LueUajQDvN2",
+   "assets": 13
   },
   {
    "id": 508,
