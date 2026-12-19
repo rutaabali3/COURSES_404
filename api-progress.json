@@ -4254,7 +4254,7 @@
    "id": 510,
    "name": "⚡ The Complete Guide to Effective Communication Skills 🤖",
    "url": "https://drive.google.com/drive/folders/1A93jL-bBJ5NmNmasfIykq07gNudLIvrE",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1A93jL-bBJ5NmNmasfIykq07gNudLIvrE",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1A93jL-bBJ5NmNmasfIykq07gNudLIvrE (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -4277,7 +4277,7 @@
    "id": 513,
    "name": "Build laravel apps fast with blueprint",
    "url": "https://drive.google.com/drive/folders/1vFu0J1Y5erblRGjtaYrjpYuIbM7zysim",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1vFu0J1Y5erblRGjtaYrjpYuIbM7zysim",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1vFu0J1Y5erblRGjtaYrjpYuIbM7zysim (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -4318,7 +4318,7 @@
    "id": 518,
    "name": "500 TB Data(1)",
    "url": "https://drive.google.com/drive/folders/1LFxyt-C1Nk91mQnYidLLW5k-zrExZfGp",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1LFxyt-C1Nk91mQnYidLLW5k-zrExZfGp",
    "last_error": "no_videos_found"
@@ -4357,8 +4357,10 @@
    "id": 523,
    "name": "LinkedIn Marketing Building Brands and Personal Presence - Google Drive google.",
    "url": "https://drive.google.com/drive/folders/1usDz0toiZbxW5WKm7ONPDOwkat15dHIJ",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1usDz0toiZbxW5WKm7ONPDOwkat15dHIJ",
+   "assets": 10
   },
   {
    "id": 524,
@@ -4371,8 +4373,10 @@
    "id": 525,
    "name": "DSA- Data Structures and Algorithms",
    "url": "https://drive.google.com/drive/folders/1IL13uQVvrd4aVN64CdJp0aGerjRSVSp2",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1IL13uQVvrd4aVN64CdJp0aGerjRSVSp2",
+   "assets": 20
   },
   {
    "id": 526,
@@ -4394,73 +4398,91 @@
    "id": 528,
    "name": "Python 37 - Programming Language Basics",
    "url": "https://drive.google.com/drive/folders/1_-vrer9JgLVEYHEsWdeGmuFGUVCDMbwH",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1_-vrer9JgLVEYHEsWdeGmuFGUVCDMbwH",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1_-vrer9JgLVEYHEsWdeGmuFGUVCDMbwH (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 529,
    "name": "PowerPoint - Microsoft PowerPoint From Basic to Advanced",
    "url": "https://drive.google.com/drive/folders/1I9RbFLOfbVXL1gV5b4U7gsQTUVAp-ZEP",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1I9RbFLOfbVXL1gV5b4U7gsQTUVAp-ZEP",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1I9RbFLOfbVXL1gV5b4U7gsQTUVAp-ZEP (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 530,
    "name": "Learn Filmora Video Editing Masterclass From Beginner to Pro",
    "url": "https://drive.google.com/drive/folders/1bl2FX2mlB2_0G_plj_zT036P1Gooj_Oe",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1bl2FX2mlB2_0G_plj_zT036P1Gooj_Oe",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1bl2FX2mlB2_0G_plj_zT036P1Gooj_Oe (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 531,
    "name": "Revit Expert for Experienced BIM Modelers and Coordinators",
    "url": "https://drive.google.com/drive/folders/1abLEcun7FH37nRvhVQDqCXlJf2fJ_sEJ",
-   "attempts": 0,
-   "status": "pending_requeue",
-   "tag": "drive-1abLEcun7FH37nRvhVQDqCXlJf2fJ_sEJ"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1abLEcun7FH37nRvhVQDqCXlJf2fJ_sEJ",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1abLEcun7FH37nRvhVQDqCXlJf2fJ_sEJ (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 532,
    "name": "Tools to Shape a secure Learning Environment",
    "url": "https://drive.google.com/drive/folders/1uOMY0vlzXk51AmXE95CBhAE7OGyDhYXz",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1uOMY0vlzXk51AmXE95CBhAE7OGyDhYXz",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1uOMY0vlzXk51AmXE95CBhAE7OGyDhYXz (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 533,
    "name": "AWS Certified Developer - Associate",
    "url": "https://drive.google.com/drive/folders/1yIxSp9wK55POrIpq5BDSMSYgSLjEKM_8",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1yIxSp9wK55POrIpq5BDSMSYgSLjEKM_8",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1yIxSp9wK55POrIpq5BDSMSYgSLjEKM_8 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 534,
    "name": "Visual Studio Code Ultimate Guide",
    "url": "https://drive.google.com/drive/folders/1XuPoZQzBChIA1Nx3_g2JFDzvUKPkX_y4",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1XuPoZQzBChIA1Nx3_g2JFDzvUKPkX_y4",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1XuPoZQzBChIA1Nx3_g2JFDzvUKPkX_y4 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 535,
    "name": "AI for Bloggers SEO, Content Writing & Optimization",
    "url": "https://drive.google.com/drive/folders/1NLhPGCxQPQqBl5ndUWlE6LhwWH1g04LP",
-   "attempts": 0,
-   "status": "pending_requeue",
-   "tag": "drive-1NLhPGCxQPQqBl5ndUWlE6LhwWH1g04LP"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1NLhPGCxQPQqBl5ndUWlE6LhwWH1g04LP",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1NLhPGCxQPQqBl5ndUWlE6LhwWH1g04LP (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
    "id": 536,
    "name": "GBP (Google Business Profile) Verification Method",
    "url": "https://drive.google.com/drive/folders/1mf15v3kYzbRblOUhAefzGVYT8G8lqzHt",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1mf15v3kYzbRblOUhAefzGVYT8G8lqzHt",
+   "assets": 25
   },
   {
    "id": 537,
    "name": "Alex Myatt - Copy Career Accelerator .",
    "url": "https://drive.google.com/drive/folders/1RabI9Uq-qIzJ1eE4j6coofM2ZPWG1lOG",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1RabI9Uq-qIzJ1eE4j6coofM2ZPWG1lOG",
+   "last_error": "incomplete_download (12/55 failed)"
   },
   {
    "id": 538,
