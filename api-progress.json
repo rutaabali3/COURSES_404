@@ -4564,7 +4564,7 @@
    "id": 547,
    "name": "Mastering AI Chatbots From Voiceflow, StackAI, and Zapier",
    "url": "https://drive.google.com/drive/folders/1Jz3irxDCk4NJCFgsq30zw6lKMV8_L0BK",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1Jz3irxDCk4NJCFgsq30zw6lKMV8_L0BK",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1Jz3irxDCk4NJCFgsq30zw6lKMV8_L0BK (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -4573,7 +4573,7 @@
    "id": 548,
    "name": "Master AI-Powered Chatbots, 247 Appointment Booking with AI",
    "url": "https://drive.google.com/drive/folders/1jaZKA-NxPvunVTn6tCwXFta5_AYCncvf",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1jaZKA-NxPvunVTn6tCwXFta5_AYCncvf",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1jaZKA-NxPvunVTn6tCwXFta5_AYCncvf (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -4636,10 +4636,126 @@
    "id": 555,
    "name": "Masters in Ethical Hacking with Android",
    "url": "https://drive.google.com/drive/folders/1BK1T7MKID0pZ9mH5cBlN2GgXSqaTpdG-",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1BK1T7MKID0pZ9mH5cBlN2GgXSqaTpdG-",
-   "last_error": "publish_failed: HTTP 422: Validation Failed (https://api.github.com/repos/rutaabali3/COURSES_404/releases/490005348)\ntag_name is not a valid tag\ntag_name is not well-formed\nPublished releases must have a valid tag"
+   "last_error": "publish_failed: HTTP 422: Validation Failed (https://api.github.com/repos/rutaabali3/COURSES_404/releases/490292986)\ntag_name is not a valid tag\ntag_name is not well-formed\nPublished releases must have a valid tag"
+  },
+  {
+   "id": 556,
+   "name": "Cybersecurity and Ethical Hacking in Hindi (हिन्दी)",
+   "url": "https://drive.google.com/drive/folders/1JwkUjALbyy9yMtv56sZsrdr0xxpHLjmH",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1JwkUjALbyy9yMtv56sZsrdr0xxpHLjmH",
+   "assets": 291
+  },
+  {
+   "id": 557,
+   "name": "Web-hacking : Become Professional Web Pentester",
+   "url": "https://drive.google.com/drive/folders/1gi8Jqw80yq-4pPJ2wGQKN4Lq7wuIe3Ah",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1gi8Jqw80yq-4pPJ2wGQKN4Lq7wuIe3Ah",
+   "assets": 1
+  },
+  {
+   "id": 558,
+   "name": "Linux_for_Ethical_Hackers_(Kali_Linux_Tutorial)",
+   "url": "https://drive.google.com/drive/folders/1JoO60UakIHt27KDQG2jgbNJJMNAOF2dW",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1JoO60UakIHt27KDQG2jgbNJJMNAOF2dW",
+   "assets": 1
+  },
+  {
+   "id": 559,
+   "name": "Web Hacking For Beginners_",
+   "url": "https://drive.google.com/drive/folders/18W6q9PMZEru5X4JhkQN2LKEgmzOhnAc-",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-18W6q9PMZEru5X4JhkQN2LKEgmzOhnAc-",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 18W6q9PMZEru5X4JhkQN2LKEgmzOhnAc- (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 560,
+   "name": "Learn Ethical Hacking Beginner to Advanced 2025_",
+   "url": "https://drive.google.com/drive/folders/1OuXjLF1X2UZiEnJNsRYnzf4TZMIZjtNk",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1OuXjLF1X2UZiEnJNsRYnzf4TZMIZjtNk",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1OuXjLF1X2UZiEnJNsRYnzf4TZMIZjtNk (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 561,
+   "name": "AI for CyberSecurity with ChatGPT Automate Security Defense_",
+   "url": "https://drive.google.com/drive/folders/1HTtQ_kcQM_75f_OHVVksTBIZKXhEp1Q7",
+   "status": "duplicate",
+   "duplicate_of": "title:ai for cybersecurity with chatgpt automate security defense",
+   "attempts": 0
+  },
+  {
+   "id": 562,
+   "name": "Complete Ethical Hacking Bootcamp Zero to Mastery_",
+   "url": "https://drive.google.com/drive/folders/1-cMN_pWrCp_djPGuwIeMojfegoZ39JUe",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1-cMN_pWrCp_djPGuwIeMojfegoZ39JUe",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1-cMN_pWrCp_djPGuwIeMojfegoZ39JUe (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 563,
+   "name": "1. Blackhat Exclusive Course_",
+   "url": "https://drive.google.com/drive/folders/1Fk5kTmEYOKxgf9SfVLB-hxRKePKy9LbX",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1Fk5kTmEYOKxgf9SfVLB-hxRKePKy9LbX",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1Fk5kTmEYOKxgf9SfVLB-hxRKePKy9LbX (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 564,
+   "name": "K7 Total Security Complete Course Best Antivirus _",
+   "url": "https://drive.google.com/drive/folders/1LZrHLYfH1tL9LtkHtBnoPlmsUPFKlGbp",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1LZrHLYfH1tL9LtkHtBnoPlmsUPFKlGbp",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1LZrHLYfH1tL9LtkHtBnoPlmsUPFKlGbp (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 565,
+   "name": "Bug Bounty Hunting Full Course_",
+   "url": "https://drive.google.com/drive/folders/1ulSO_sIrRulLSk9-jzGbmCcjNvNWScbQ",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1ulSO_sIrRulLSk9-jzGbmCcjNvNWScbQ",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1ulSO_sIrRulLSk9-jzGbmCcjNvNWScbQ (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 566,
+   "name": "7ASecurity - Hacking Modern Web Apps_",
+   "url": "https://drive.google.com/drive/folders/1BsSC8QN0ouODmqJ5G68jTy6qEXvd-REI",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1BsSC8QN0ouODmqJ5G68jTy6qEXvd-REI",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1BsSC8QN0ouODmqJ5G68jTy6qEXvd-REI (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 567,
+   "name": "Ethics in Cybersecurity_",
+   "url": "https://drive.google.com/drive/folders/1hubXaKNvTWBbnZ7HmLsv0185CQlv0jW-",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1hubXaKNvTWBbnZ7HmLsv0185CQlv0jW-",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1hubXaKNvTWBbnZ7HmLsv0185CQlv0jW- (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 568,
+   "name": "Learn Ethical Hacking From Scratch google",
+   "url": "https://drive.google.com/drive/folders/1SU0D-gZbcYtD05bJ1-gqv9Kjhiv9SMm-",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1SU0D-gZbcYtD05bJ1-gqv9Kjhiv9SMm-",
+   "last_error": "publish_failed: HTTP 422: Validation Failed (https://api.github.com/repos/rutaabali3/COURSES_404/releases/490298559)\ntag_name is not a valid tag\ntag_name is not well-formed\nPublished releases must have a valid tag"
   }
  ]
 }
