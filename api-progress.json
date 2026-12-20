@@ -4495,7 +4495,7 @@
    "id": 539,
    "name": "eCommerce Website",
    "url": "https://drive.google.com/drive/folders/1Qeywf8HZx_rkw_rJgDIVVpoi_Qks1rc3",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1Qeywf8HZx_rkw_rJgDIVVpoi_Qks1rc3",
    "last_error": "incomplete_download (1/1 failed)"
@@ -4504,7 +4504,7 @@
    "id": 540,
    "name": "Software Development",
    "url": "https://drive.google.com/drive/folders/1FYzCu8vxdT_kzEw4jXHxD6z1PWe9FEqt",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1FYzCu8vxdT_kzEw4jXHxD6z1PWe9FEqt",
    "last_error": "incomplete_download (1/1 failed)"
@@ -4513,7 +4513,7 @@
    "id": 541,
    "name": "GAME DEVELOPMENT WITH CONSTRUCT 23 - MASTER COURSE IN HINDI",
    "url": "https://drive.google.com/drive/folders/1TgFvni1fIpzPOU59SMGay1rAgsbQwBwW",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1TgFvni1fIpzPOU59SMGay1rAgsbQwBwW",
    "last_error": "incomplete_download (47/47 failed)"
@@ -4537,7 +4537,7 @@
    "id": 544,
    "name": "Python - The Complete Bootcamp",
    "url": "https://drive.google.com/drive/folders/1ydoBD9BeXTekY5lZKdKhACMpYozTtyPX",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1ydoBD9BeXTekY5lZKdKhACMpYozTtyPX",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1ydoBD9BeXTekY5lZKdKhACMpYozTtyPX (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -4546,7 +4546,7 @@
    "id": 545,
    "name": "The Complete Computer Forensics Course CFCT+ PRO CFIR DFIR",
    "url": "https://drive.google.com/drive/folders/1rndbj_FroL7jKt1JEDXIfMV_6ZWtFB3I",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1rndbj_FroL7jKt1JEDXIfMV_6ZWtFB3I",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1rndbj_FroL7jKt1JEDXIfMV_6ZWtFB3I (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -4555,38 +4555,91 @@
    "id": 546,
    "name": "The Ultimate Filmora Video Editing Course Beginner to Pro",
    "url": "https://drive.google.com/drive/folders/1EF7EpoJvnZcXtSAKZ9aR7TbNIL-DwcnA",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1EF7EpoJvnZcXtSAKZ9aR7TbNIL-DwcnA",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1EF7EpoJvnZcXtSAKZ9aR7TbNIL-DwcnA (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   },
   {
+   "id": 547,
+   "name": "Mastering AI Chatbots From Voiceflow, StackAI, and Zapier",
+   "url": "https://drive.google.com/drive/folders/1Jz3irxDCk4NJCFgsq30zw6lKMV8_L0BK",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1Jz3irxDCk4NJCFgsq30zw6lKMV8_L0BK",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1Jz3irxDCk4NJCFgsq30zw6lKMV8_L0BK (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
    "id": 548,
    "name": "Master AI-Powered Chatbots, 247 Appointment Booking with AI",
    "url": "https://drive.google.com/drive/folders/1jaZKA-NxPvunVTn6tCwXFta5_AYCncvf",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1jaZKA-NxPvunVTn6tCwXFta5_AYCncvf",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1jaZKA-NxPvunVTn6tCwXFta5_AYCncvf (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 549,
+   "name": "9 iNeuron.ai - Be A Devops Pro",
+   "url": "https://drive.google.com/drive/folders/1YNjRpOBq2BP57FYWggQ44xEE4I5fPleN",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1YNjRpOBq2BP57FYWggQ44xEE4I5fPleN",
+   "assets": 70
   },
   {
    "id": 550,
    "name": "Youtube Professional Course By Al-Suffa Online",
    "url": "https://drive.google.com/drive/folders/1IgqznVvyQNKs5grPVQKj7FFYj5cs8JNI",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1IgqznVvyQNKs5grPVQKj7FFYj5cs8JNI",
+   "assets": 21
+  },
+  {
+   "id": 551,
+   "name": "15 Mern Stack Hindi course By Love Babar",
+   "url": "https://drive.google.com/drive/folders/1wu6uDnAZgup7Jg6DMpd9wryzhPeTEdIb",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1wu6uDnAZgup7Jg6DMpd9wryzhPeTEdIb",
+   "assets": 31
   },
   {
    "id": 552,
    "name": "Certified Kubernetes Security Specialist Masterclass",
    "url": "https://drive.google.com/drive/folders/11162nf6iusHJMFp7dBrDTa_FL8RrRT_T",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-11162nf6iusHJMFp7dBrDTa_FL8RrRT_T",
+   "assets": 51
+  },
+  {
+   "id": 553,
+   "name": "Artificial Intelligence & ChatGPT for Cyber Security 2025",
+   "url": "https://drive.google.com/drive/folders/1M8PEFARwEfzGOYz_VDHPcL33tLFHQwcQ",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1M8PEFARwEfzGOYz_VDHPcL33tLFHQwcQ",
+   "assets": 50
   },
   {
    "id": 554,
    "name": "AI for CyberSecurity with ChatGPT Automate Security Defense",
    "url": "https://drive.google.com/drive/folders/1UeTT4WAwQAGcPB_pafFeMjC5tmCmufdr",
-   "attempts": 0,
-   "status": "pending_requeue"
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1UeTT4WAwQAGcPB_pafFeMjC5tmCmufdr",
+   "assets": 63
+  },
+  {
+   "id": 555,
+   "name": "Masters in Ethical Hacking with Android",
+   "url": "https://drive.google.com/drive/folders/1BK1T7MKID0pZ9mH5cBlN2GgXSqaTpdG-",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1BK1T7MKID0pZ9mH5cBlN2GgXSqaTpdG-",
+   "last_error": "publish_failed: HTTP 422: Validation Failed (https://api.github.com/repos/rutaabali3/COURSES_404/releases/490005348)\ntag_name is not a valid tag\ntag_name is not well-formed\nPublished releases must have a valid tag"
   }
  ]
 }
