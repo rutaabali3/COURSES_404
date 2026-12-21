@@ -4761,7 +4761,7 @@
    "id": 569,
    "name": "The Ultimate Dark Web, Anonymity, Privacy & Security Course_",
    "url": "https://drive.google.com/drive/folders/1aeeAPj2ksnQm0Afd9o0tDSJEw89Ryq31",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1aeeAPj2ksnQm0Afd9o0tDSJEw89Ryq31",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1aeeAPj2ksnQm0Afd9o0tDSJEw89Ryq31 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -4770,7 +4770,7 @@
    "id": 570,
    "name": "Wi_Fi_Hacking__Penetration_and_Security_of_Wireless_Networks_Full @HackingWithFreeAPI",
    "url": "https://drive.google.com/drive/folders/1T9C-IVNyqwQF03BkwoOd3rki9vIEdy77",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1T9C-IVNyqwQF03BkwoOd3rki9vIEdy77",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1T9C-IVNyqwQF03BkwoOd3rki9vIEdy77 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -4779,7 +4779,7 @@
    "id": 571,
    "name": "HackTheBox & TryHackMe- Cyber Security Upskilling Platforms_",
    "url": "https://drive.google.com/drive/folders/1fE8Btocgy1Ut5HJIbuM21ZRpZctp17gn",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1fE8Btocgy1Ut5HJIbuM21ZRpZctp17gn",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1fE8Btocgy1Ut5HJIbuM21ZRpZctp17gn (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -4788,7 +4788,7 @@
    "id": 572,
    "name": "termux comeplete course in urdu by @HackingWithFreeAPI",
    "url": "https://drive.google.com/drive/folders/1d2jNNY5O5SMrPVZdSxEv33BHvbY9pTOg",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1d2jNNY5O5SMrPVZdSxEv33BHvbY9pTOg",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1d2jNNY5O5SMrPVZdSxEv33BHvbY9pTOg (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -4797,7 +4797,7 @@
    "id": 573,
    "name": "Ethical Hacking The most Advanced level Nmap",
    "url": "https://drive.google.com/drive/folders/1VkQ4JuyYsRNTqWp4ajeQ83isFVp18jmd",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1VkQ4JuyYsRNTqWp4ajeQ83isFVp18jmd",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1VkQ4JuyYsRNTqWp4ajeQ83isFVp18jmd (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -4806,10 +4806,91 @@
    "id": 574,
    "name": "Cyber Twinkle Mastering Kali Linux for Ethical Hackers_",
    "url": "https://drive.google.com/drive/folders/1i8ZAZKIeCEQIa3N5qF7iDu1eRiXtIYu7",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1i8ZAZKIeCEQIa3N5qF7iDu1eRiXtIYu7",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1i8ZAZKIeCEQIa3N5qF7iDu1eRiXtIYu7 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 575,
+   "name": "Ethical Hacking Tutorial (Hindi) - Full Course Module CEH v 10 - Theory & Practicals - Kali Linux in Urdu",
+   "url": "https://drive.google.com/drive/folders/1l4TCqgI_d43EoTp1Qn_ueEJ5e_Q2gXHO",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1l4TCqgI_d43EoTp1Qn_ueEJ5e_Q2gXHO",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1l4TCqgI_d43EoTp1Qn_ueEJ5e_Q2gXHO (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 576,
+   "name": "Start Kali Linux with Ethical Hacking and Penetration Testing 2024.mp4",
+   "url": "https://drive.google.com/drive/folders/17A_UPDUoG6tqqrGHkghp2Cuj7iskkj4I",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-17A_UPDUoG6tqqrGHkghp2Cuj7iskkj4I",
+   "last_error": "no_videos_found"
+  },
+  {
+   "id": 577,
+   "name": "live-camera-hacking",
+   "url": "https://drive.google.com/drive/folders/1m5DfU--H34NqUyJRcC4h3nf4A_EvGTfb",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1m5DfU--H34NqUyJRcC4h3nf4A_EvGTfb",
+   "assets": 1
+  },
+  {
+   "id": 578,
+   "name": "The Complete Ethical Hacking Course",
+   "url": "https://drive.google.com/drive/folders/101sL4JpmPeusFfKLLdyv8LzjV3UBi0Ae",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-101sL4JpmPeusFfKLLdyv8LzjV3UBi0Ae",
+   "last_error": "incomplete_processing (87 failed)"
+  },
+  {
+   "id": 579,
+   "name": "Complete Ethical Hacking Course Go From Zero to Hero",
+   "url": "https://drive.google.com/drive/folders/13xsgFhZJMsBurDryP_VE52tf7KQHu7ug",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-13xsgFhZJMsBurDryP_VE52tf7KQHu7ug",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 13xsgFhZJMsBurDryP_VE52tf7KQHu7ug (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 580,
+   "name": "advance class about android hacking _",
+   "url": "https://drive.google.com/drive/folders/15TlPSpbu75FBzfS417sOf90KEkYzyNpi",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-15TlPSpbu75FBzfS417sOf90KEkYzyNpi",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 15TlPSpbu75FBzfS417sOf90KEkYzyNpi (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 581,
+   "name": "AHC Course By AndyHook",
+   "url": "https://drive.google.com/drive/folders/15mwwZp_5CoiRusZ0NULY1dZHOrjWb4z8",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-15mwwZp_5CoiRusZ0NULY1dZHOrjWb4z8",
+   "assets": 17
+  },
+  {
+   "id": 582,
+   "name": "Complete Ethical Hacking Masterclass Go from Zero to Hero",
+   "url": "https://drive.google.com/drive/folders/1Z7pZqmhczg5st_EPso5HgH-n22odwMko",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1Z7pZqmhczg5st_EPso5HgH-n22odwMko",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1Z7pZqmhczg5st_EPso5HgH-n22odwMko (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 583,
+   "name": "React JS",
+   "url": "https://drive.google.com/drive/folders/1wO5GDHY2pdEt_X-RlLle63i8AUJoKm1i",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1wO5GDHY2pdEt_X-RlLle63i8AUJoKm1i",
+   "assets": 1
   }
  ]
 }
