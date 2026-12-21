@@ -4905,7 +4905,7 @@
    "id": 585,
    "name": "Carding Combo Courses",
    "url": "https://drive.google.com/drive/folders/1f_6bWHVyasGhzBj3GtUNPChUhXjoGfG6",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1f_6bWHVyasGhzBj3GtUNPChUhXjoGfG6",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1f_6bWHVyasGhzBj3GtUNPChUhXjoGfG6 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -4914,7 +4914,7 @@
    "id": 586,
    "name": "𝗛𝗮𝗰𝗸𝗶𝗻𝗴 𝗔𝗻𝗱𝗿𝗼𝗶𝗱 & 𝗦𝗼𝗰𝗶𝗮𝗹 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴 𝗖𝗼𝗺𝗽𝗹𝗲𝘁𝗲 𝗖𝗼𝘂𝗿𝘀𝗲",
    "url": "https://drive.google.com/drive/folders/1dmjFiZimEP99dvv_1UHbdQaEfdguDGHc",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1dmjFiZimEP99dvv_1UHbdQaEfdguDGHc",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1dmjFiZimEP99dvv_1UHbdQaEfdguDGHc (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -4932,7 +4932,7 @@
    "id": 588,
    "name": "RDP Creating And Using",
    "url": "https://drive.google.com/drive/folders/1UeFRXX0_4AWCqCw3eYYsL9C7pbTaKRq8",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1UeFRXX0_4AWCqCw3eYYsL9C7pbTaKRq8",
    "last_error": "incomplete_processing (2 failed)"
@@ -4968,10 +4968,109 @@
    "id": 592,
    "name": "The Complete Android Ethical Hacking Practical Course",
    "url": "https://drive.google.com/drive/folders/121A7s3LLvqNSAIsrz_tx5VPE1bU90ENg",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-121A7s3LLvqNSAIsrz_tx5VPE1bU90ENg",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 121A7s3LLvqNSAIsrz_tx5VPE1bU90ENg (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 593,
+   "name": "Cyber Security Course",
+   "url": "https://drive.google.com/drive/folders/1IbZiR9HsrwfKTx-lQnBiqacHZFe1tEbC",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1IbZiR9HsrwfKTx-lQnBiqacHZFe1tEbC",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1IbZiR9HsrwfKTx-lQnBiqacHZFe1tEbC (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 594,
+   "name": "Python Full Course Basic to Advance",
+   "url": "https://drive.google.com/drive/folders/185pFBNIJ-9aj5FVpSYSnMNB-l4z14kav",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-185pFBNIJ-9aj5FVpSYSnMNB-l4z14kav",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 185pFBNIJ-9aj5FVpSYSnMNB-l4z14kav (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 595,
+   "name": "Learn Social Engineering From Scratch",
+   "url": "https://drive.google.com/drive/folders/1S17SVvrpAO4afgfk02bEiRagCHQnLiNH",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1S17SVvrpAO4afgfk02bEiRagCHQnLiNH",
+   "assets": 109
+  },
+  {
+   "id": 596,
+   "name": "How To Study Phyton And Why",
+   "url": "https://drive.google.com/drive/folders/1aGOvc--inXEl4sEuchnJ2dKxVgBpVuzj",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1aGOvc--inXEl4sEuchnJ2dKxVgBpVuzj",
+   "assets": 13
+  },
+  {
+   "id": 597,
+   "name": "1. Blackhat Exclusive Course",
+   "url": "https://drive.google.com/drive/folders/1x5f-xgJjIrW_1iWIYnT_ocMLnaKWQR2b",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1x5f-xgJjIrW_1iWIYnT_ocMLnaKWQR2b",
+   "assets": 29
+  },
+  {
+   "id": 598,
+   "name": "Instagram Hacking",
+   "url": "https://drive.google.com/drive/folders/1PKcFvPs91ecHdL0PRD09fB-cGLgs2f4z",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1PKcFvPs91ecHdL0PRD09fB-cGLgs2f4z",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1PKcFvPs91ecHdL0PRD09fB-cGLgs2f4z (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 599,
+   "name": "Facebook Unlimited Accounts",
+   "url": "https://drive.google.com/drive/folders/11kLDrJvb7AEP16WZb7WZDwYaVPldBI8V",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-11kLDrJvb7AEP16WZb7WZDwYaVPldBI8V",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 11kLDrJvb7AEP16WZb7WZDwYaVPldBI8V (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 600,
+   "name": "ahmddos",
+   "url": "https://drive.google.com/drive/folders/14mKpUKxLzHPzB-hWGKMI4-NPHhMyxzoS",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-14mKpUKxLzHPzB-hWGKMI4-NPHhMyxzoS",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 14mKpUKxLzHPzB-hWGKMI4-NPHhMyxzoS (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 601,
+   "name": "Web Coding",
+   "url": "https://drive.google.com/drive/folders/1Lsu4O0x5pebhl84G1u_WaDBxQ4aH2RXJ",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1Lsu4O0x5pebhl84G1u_WaDBxQ4aH2RXJ",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1Lsu4O0x5pebhl84G1u_WaDBxQ4aH2RXJ (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 602,
+   "name": "Learn Ethical Hacking and Penetration Testing EHPT+",
+   "url": "https://drive.google.com/drive/folders/1pR65Rb97x6bzPSdpAGLvP-WHdoXWDmZ8",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1pR65Rb97x6bzPSdpAGLvP-WHdoXWDmZ8",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1pR65Rb97x6bzPSdpAGLvP-WHdoXWDmZ8 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 603,
+   "name": "ETHICAL HACKING WITH PYTHON AND KALI LINUX",
+   "url": "https://drive.google.com/drive/folders/1gONre1yHAaYJTwLMeDU_f9WhUq7P12gq",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1gONre1yHAaYJTwLMeDU_f9WhUq7P12gq",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1gONre1yHAaYJTwLMeDU_f9WhUq7P12gq (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   }
  ]
 }
