@@ -5353,7 +5353,7 @@
    "id": 637,
    "name": "MAKE MONEY FROM HOME WRITING WORDS (Copywriting Course)",
    "url": "https://drive.google.com/drive/folders/176NcyCn1zf-1aGT2Vlw6hdoi26dUCnSK",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-176NcyCn1zf-1aGT2Vlw6hdoi26dUCnSK",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 176NcyCn1zf-1aGT2Vlw6hdoi26dUCnSK (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -5362,7 +5362,7 @@
    "id": 638,
    "name": "Learn Adobe After Effect with Motion Graphics and Animation",
    "url": "https://drive.google.com/drive/folders/1aeYpf7dr8QNbCcg9Jxv2ivp0-h62q0AO",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1aeYpf7dr8QNbCcg9Jxv2ivp0-h62q0AO",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1aeYpf7dr8QNbCcg9Jxv2ivp0-h62q0AO (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -5393,6 +5393,131 @@
    "status": "done",
    "tag": "drive-1nai2B_RAgj-TwK8ZwysEPbtScYRinXPQ",
    "assets": 6
+  },
+  {
+   "id": 642,
+   "name": "Microsoft Excel - Excel Course For Beginners By Web Oral",
+   "url": "https://drive.google.com/drive/folders/1JxqHxo8VC5TVUGUuYyPfwZZzil3GEKLU",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1JxqHxo8VC5TVUGUuYyPfwZZzil3GEKLU",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1JxqHxo8VC5TVUGUuYyPfwZZzil3GEKLU (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 643,
+   "name": "Viral TikTok & YouTube Shorts ChatGPT & CapCut Mastery By Passive Income Gen Z",
+   "url": "https://drive.google.com/drive/folders/1wSiedvCA4xF5OdwlrpBIkGCOxi1aY6Em",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1wSiedvCA4xF5OdwlrpBIkGCOxi1aY6Em",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1wSiedvCA4xF5OdwlrpBIkGCOxi1aY6Em (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 644,
+   "name": "Creating Viral Short Form Content with Generative AI",
+   "url": "https://drive.google.com/drive/folders/1sdKAO0I0uzq-Kp7NpEEzkmftzX0ny6lX",
+   "status": "duplicate",
+   "duplicate_of": "title:creating viral short form content with generative ai",
+   "attempts": 0
+  },
+  {
+   "id": 645,
+   "name": "Launch Your Own Profitable Digital Educational Game Business With Zero Design Skills",
+   "url": "https://drive.google.com/drive/folders/1Ei3pDcZjD76g1v2vr09aIXnoUJwPf5nv",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1Ei3pDcZjD76g1v2vr09aIXnoUJwPf5nv",
+   "assets": 6
+  },
+  {
+   "id": 646,
+   "name": "Digital Income Project – Content MBA",
+   "url": "https://drive.google.com/drive/folders/1bqtILtVVfpB-Uhd0vSb3PUPm_vCoNIDT",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1bqtILtVVfpB-Uhd0vSb3PUPm_vCoNIDT",
+   "assets": 40
+  },
+  {
+   "id": 647,
+   "name": "Christine Carrillo – The 20 Hour CEO",
+   "url": "https://drive.google.com/drive/folders/1qA1uIEl9Vq6FrNwbTpXttqWCDcJuCQUh",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1qA1uIEl9Vq6FrNwbTpXttqWCDcJuCQUh",
+   "assets": 5
+  },
+  {
+   "id": 648,
+   "name": "The Way OF Life And Mananging Your Income To Earn",
+   "url": "https://drive.google.com/drive/folders/1z30WzB56V-7PV_wxD9Vd7clpD6-hiUIs",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1z30WzB56V-7PV_wxD9Vd7clpD6-hiUIs",
+   "last_error": "no_videos_found"
+  },
+  {
+   "id": 649,
+   "name": "Done But",
+   "url": "https://drive.google.com/drive/folders/1aRFFr2yrZULTIDQQC8sMQxpwCTQrlAVW",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1aRFFr2yrZULTIDQQC8sMQxpwCTQrlAVW",
+   "last_error": "incomplete_download (134/747 failed)"
+  },
+  {
+   "id": 650,
+   "name": "Make Money with AI-Powered Video Marketing: AI Viral Videos",
+   "url": "https://drive.google.com/drive/folders/1GxcK03PiUxCDcGXGXv9bBTP1dn9Gw1_Z",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1GxcK03PiUxCDcGXGXv9bBTP1dn9Gw1_Z",
+   "assets": 46
+  },
+  {
+   "id": 651,
+   "name": "00000",
+   "url": "https://drive.google.com/drive/folders/1Uwu0b1wVoiOu6jCD0GitxK9KJVMlcayJ",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1Uwu0b1wVoiOu6jCD0GitxK9KJVMlcayJ",
+   "last_error": "empty_drive_folder"
+  },
+  {
+   "id": 652,
+   "name": "0 37 E-COMMERCE/Business/Marketing Courses",
+   "url": "https://drive.google.com/drive/folders/1UjPthpS3rMfql4qAme1hgLqb2Rsu4Zvx",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1UjPthpS3rMfql4qAme1hgLqb2Rsu4Zvx",
+   "last_error": "empty_drive_folder"
+  },
+  {
+   "id": 653,
+   "name": "A (37) Digital Marketing/E-Commerce Courses",
+   "url": "https://drive.google.com/drive/folders/1_atXP3IGgdkIdKPmH4y-tLJso-vWpT7u",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1_atXP3IGgdkIdKPmH4y-tLJso-vWpT7u",
+   "last_error": "incomplete_download (2/626 failed)"
+  },
+  {
+   "id": 654,
+   "name": "Ben Adkins - The $10 Day Local Ad System",
+   "url": "https://drive.google.com/drive/folders/10ml1z66c91LRqtbPlJ1ZUTTHiQ9rOsF9",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-10ml1z66c91LRqtbPlJ1ZUTTHiQ9rOsF9",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 10ml1z66c91LRqtbPlJ1ZUTTHiQ9rOsF9 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 655,
+   "name": "Ginny and Laura - 400K Instagram Launches",
+   "url": "https://drive.google.com/drive/folders/1ZAzBMWjRxSzANNQtgqofFT9Hu1Gc976b",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1ZAzBMWjRxSzANNQtgqofFT9Hu1Gc976b",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1ZAzBMWjRxSzANNQtgqofFT9Hu1Gc976b (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   }
  ]
 }
