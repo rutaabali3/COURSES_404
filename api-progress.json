@@ -5076,7 +5076,7 @@
    "id": 604,
    "name": "Ddos",
    "url": "https://drive.google.com/drive/folders/17tRzTSHq39PPJlDKFK_reobP1ATicCvr",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-17tRzTSHq39PPJlDKFK_reobP1ATicCvr",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 17tRzTSHq39PPJlDKFK_reobP1ATicCvr (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -5085,7 +5085,7 @@
    "id": 605,
    "name": "python course",
    "url": "https://drive.google.com/drive/folders/1_rmoat2Ln4mKDHTaTHkQgqVC1zynDaMq",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1_rmoat2Ln4mKDHTaTHkQgqVC1zynDaMq",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1_rmoat2Ln4mKDHTaTHkQgqVC1zynDaMq (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -5094,7 +5094,7 @@
    "id": 606,
    "name": "Call Spoofing",
    "url": "https://drive.google.com/drive/folders/1GwZ4DoBoCE9AzdErBGbT_dmbTLq8rZS6",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1GwZ4DoBoCE9AzdErBGbT_dmbTLq8rZS6",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1GwZ4DoBoCE9AzdErBGbT_dmbTLq8rZS6 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -5103,7 +5103,7 @@
    "id": 607,
    "name": "LINUX BASIC",
    "url": "https://drive.google.com/drive/folders/1KX7wAQaO0KQ_TIcmTa2fk0pjmwg-fxEx",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1KX7wAQaO0KQ_TIcmTa2fk0pjmwg-fxEx",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1KX7wAQaO0KQ_TIcmTa2fk0pjmwg-fxEx (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -5134,6 +5134,265 @@
    "status": "done",
    "tag": "drive-1m5kP-mxNgqgPmRHJInTxQjMxEr5VSEyY",
    "assets": 36
+  },
+  {
+   "id": 611,
+   "name": "Web Development Course",
+   "url": "https://drive.google.com/drive/folders/1bQpUnsyscGrY07_nIjNahPrF_uw4sGTb",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1bQpUnsyscGrY07_nIjNahPrF_uw4sGTb",
+   "assets": 1
+  },
+  {
+   "id": 612,
+   "name": "Followers To Clients: Instagram Marketing + Lead Generation",
+   "url": "https://drive.google.com/drive/folders/1E4MsGs8_xi6KFK4OHTBIS32pkGhHosWH",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1E4MsGs8_xi6KFK4OHTBIS32pkGhHosWH",
+   "assets": 13
+  },
+  {
+   "id": 613,
+   "name": "Exploring The DarkWeb ALL LINKS REVEAL",
+   "url": "https://drive.google.com/drive/folders/1nXCaGAsUy0Q640VFKBJJZgNMXyG2XycV",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1nXCaGAsUy0Q640VFKBJJZgNMXyG2XycV",
+   "assets": 10
+  },
+  {
+   "id": 614,
+   "name": "Whatsapp Automation: Whatsapp Bots Using Python & Twilio",
+   "url": "https://drive.google.com/drive/folders/1iu0N20m9kyifgbwlXnYvtVjNWZAF2q2d",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1iu0N20m9kyifgbwlXnYvtVjNWZAF2q2d",
+   "assets": 25
+  },
+  {
+   "id": 615,
+   "name": "Crafting Comics Using Custom GPT",
+   "url": "https://drive.google.com/drive/folders/1giKbWEGmG88Y_C4l1ACdkkGNsdupiP_J",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1giKbWEGmG88Y_C4l1ACdkkGNsdupiP_J",
+   "assets": 10
+  },
+  {
+   "id": 616,
+   "name": "Complete AI WordPress Creation Course",
+   "url": "https://drive.google.com/drive/folders/1UXuKytrnPmqsP6jW3CumiMHcOMwdxwIC",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1UXuKytrnPmqsP6jW3CumiMHcOMwdxwIC",
+   "assets": 11
+  },
+  {
+   "id": 617,
+   "name": "Websites Hacking",
+   "url": "https://drive.google.com/drive/folders/1r_Fg5--GvzvqkwygB5VBk9XDlplf8fEw",
+   "status": "duplicate",
+   "duplicate_of": "drive:1r_Fg5--GvzvqkwygB5VBk9XDlplf8fEw",
+   "attempts": 0
+  },
+  {
+   "id": 618,
+   "name": "Learn Reverse Engineering By Taking Apart Android Games",
+   "url": "https://drive.google.com/drive/folders/1dSVRv4Cl2QntJYlX1MQET5Sdo5EbCkIA",
+   "status": "duplicate",
+   "duplicate_of": "drive:1dSVRv4Cl2QntJYlX1MQET5Sdo5EbCkIA",
+   "attempts": 0
+  },
+  {
+   "id": 619,
+   "name": "Real world of Website hacking and penetration Testing",
+   "url": "https://drive.google.com/drive/folders/1b9UQqh6MwbNTrvBZsoQt3cII69B_QPU5",
+   "status": "duplicate",
+   "duplicate_of": "drive:1b9UQqh6MwbNTrvBZsoQt3cII69B_QPU5",
+   "attempts": 0
+  },
+  {
+   "id": 620,
+   "name": "The Complete Android Ethical Hacking Practical Course",
+   "url": "https://drive.google.com/drive/folders/121A7s3LLvqNSAIsrz_tx5VPE1bU90ENg",
+   "status": "duplicate",
+   "duplicate_of": "failed_drive:121A7s3LLvqNSAIsrz_tx5VPE1bU90ENg",
+   "attempts": 0
+  },
+  {
+   "id": 621,
+   "name": "Cyber Security Course",
+   "url": "https://drive.google.com/drive/folders/1IbZiR9HsrwfKTx-lQnBiqacHZFe1tEbC",
+   "status": "duplicate",
+   "duplicate_of": "failed_drive:1IbZiR9HsrwfKTx-lQnBiqacHZFe1tEbC",
+   "attempts": 0
+  },
+  {
+   "id": 622,
+   "name": "𝗛𝗮𝗰𝗸𝗶𝗻𝗴 𝗔𝗻𝗱𝗿𝗼𝗶𝗱 & 𝗦𝗼𝗰𝗶𝗮𝗹 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴 𝗖𝗼𝗺𝗽𝗹𝗲𝘁𝗲 𝗖𝗼𝘂𝗿𝘀𝗲",
+   "url": "https://drive.google.com/drive/folders/1dmjFiZimEP99dvv_1UHbdQaEfdguDGHc",
+   "status": "duplicate",
+   "duplicate_of": "failed_drive:1dmjFiZimEP99dvv_1UHbdQaEfdguDGHc",
+   "attempts": 0
+  },
+  {
+   "id": 623,
+   "name": "Python Full Course Basic to Advance",
+   "url": "https://drive.google.com/drive/folders/185pFBNIJ-9aj5FVpSYSnMNB-l4z14kav",
+   "status": "duplicate",
+   "duplicate_of": "failed_drive:185pFBNIJ-9aj5FVpSYSnMNB-l4z14kav",
+   "attempts": 0
+  },
+  {
+   "id": 624,
+   "name": "Carding Combo Courses",
+   "url": "https://drive.google.com/drive/folders/1f_6bWHVyasGhzBj3GtUNPChUhXjoGfG6",
+   "status": "duplicate",
+   "duplicate_of": "failed_drive:1f_6bWHVyasGhzBj3GtUNPChUhXjoGfG6",
+   "attempts": 0
+  },
+  {
+   "id": 625,
+   "name": "How To Study Phyton And Why",
+   "url": "https://drive.google.com/drive/folders/1aGOvc--inXEl4sEuchnJ2dKxVgBpVuzj",
+   "status": "duplicate",
+   "duplicate_of": "drive:1aGOvc--inXEl4sEuchnJ2dKxVgBpVuzj",
+   "attempts": 0
+  },
+  {
+   "id": 626,
+   "name": "1. Blackhat Exclusive Course",
+   "url": "https://drive.google.com/drive/folders/1x5f-xgJjIrW_1iWIYnT_ocMLnaKWQR2b",
+   "status": "duplicate",
+   "duplicate_of": "drive:1x5f-xgJjIrW_1iWIYnT_ocMLnaKWQR2b",
+   "attempts": 0
+  },
+  {
+   "id": 627,
+   "name": "RDP Creating And Using",
+   "url": "https://drive.google.com/drive/folders/1UeFRXX0_4AWCqCw3eYYsL9C7pbTaKRq8",
+   "status": "duplicate",
+   "duplicate_of": "failed_drive:1UeFRXX0_4AWCqCw3eYYsL9C7pbTaKRq8",
+   "attempts": 0
+  },
+  {
+   "id": 628,
+   "name": "Instagram Hacking",
+   "url": "https://drive.google.com/drive/folders/1PKcFvPs91ecHdL0PRD09fB-cGLgs2f4z",
+   "status": "duplicate",
+   "duplicate_of": "failed_drive:1PKcFvPs91ecHdL0PRD09fB-cGLgs2f4z",
+   "attempts": 0
+  },
+  {
+   "id": 629,
+   "name": "Facebook Unlimited Accounts",
+   "url": "https://drive.google.com/drive/folders/11kLDrJvb7AEP16WZb7WZDwYaVPldBI8V",
+   "status": "duplicate",
+   "duplicate_of": "failed_drive:11kLDrJvb7AEP16WZb7WZDwYaVPldBI8V",
+   "attempts": 0
+  },
+  {
+   "id": 630,
+   "name": "ahmddos",
+   "url": "https://drive.google.com/drive/folders/14mKpUKxLzHPzB-hWGKMI4-NPHhMyxzoS",
+   "status": "duplicate",
+   "duplicate_of": "failed_drive:14mKpUKxLzHPzB-hWGKMI4-NPHhMyxzoS",
+   "attempts": 0
+  },
+  {
+   "id": 631,
+   "name": "Web Coding",
+   "url": "https://drive.google.com/drive/folders/1Lsu4O0x5pebhl84G1u_WaDBxQ4aH2RXJ",
+   "status": "duplicate",
+   "duplicate_of": "failed_drive:1Lsu4O0x5pebhl84G1u_WaDBxQ4aH2RXJ",
+   "attempts": 0
+  },
+  {
+   "id": 632,
+   "name": "ETHICAL HACKING WITH PYTHON AND KALI LINUX",
+   "url": "https://drive.google.com/drive/folders/1gONre1yHAaYJTwLMeDU_f9WhUq7P12gq",
+   "status": "duplicate",
+   "duplicate_of": "failed_drive:1gONre1yHAaYJTwLMeDU_f9WhUq7P12gq",
+   "attempts": 0
+  },
+  {
+   "id": 633,
+   "name": "Ddos",
+   "url": "https://drive.google.com/drive/folders/17tRzTSHq39PPJlDKFK_reobP1ATicCvr",
+   "status": "duplicate",
+   "duplicate_of": "in_batch",
+   "attempts": 0
+  },
+  {
+   "id": 634,
+   "name": "python course",
+   "url": "https://drive.google.com/drive/folders/1_rmoat2Ln4mKDHTaTHkQgqVC1zynDaMq",
+   "status": "duplicate",
+   "duplicate_of": "in_batch",
+   "attempts": 0
+  },
+  {
+   "id": 635,
+   "name": "Call Spoofing",
+   "url": "https://drive.google.com/drive/folders/1GwZ4DoBoCE9AzdErBGbT_dmbTLq8rZS6",
+   "status": "duplicate",
+   "duplicate_of": "in_batch",
+   "attempts": 0
+  },
+  {
+   "id": 636,
+   "name": "LINUX BASIC",
+   "url": "https://drive.google.com/drive/folders/1KX7wAQaO0KQ_TIcmTa2fk0pjmwg-fxEx",
+   "status": "duplicate",
+   "duplicate_of": "in_batch",
+   "attempts": 0
+  },
+  {
+   "id": 637,
+   "name": "MAKE MONEY FROM HOME WRITING WORDS (Copywriting Course)",
+   "url": "https://drive.google.com/drive/folders/176NcyCn1zf-1aGT2Vlw6hdoi26dUCnSK",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-176NcyCn1zf-1aGT2Vlw6hdoi26dUCnSK",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 176NcyCn1zf-1aGT2Vlw6hdoi26dUCnSK (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 638,
+   "name": "Learn Adobe After Effect with Motion Graphics and Animation",
+   "url": "https://drive.google.com/drive/folders/1aeYpf7dr8QNbCcg9Jxv2ivp0-h62q0AO",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1aeYpf7dr8QNbCcg9Jxv2ivp0-h62q0AO",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1aeYpf7dr8QNbCcg9Jxv2ivp0-h62q0AO (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 639,
+   "name": "Most ADVANCED MASTERMIND & Technical Local $EO Course Ever Created",
+   "url": "https://drive.google.com/drive/folders/1wyoqKn6ZEDNLdHPs5IPb1plAyyQMOCXh",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1wyoqKn6ZEDNLdHPs5IPb1plAyyQMOCXh",
+   "assets": 41
+  },
+  {
+   "id": 640,
+   "name": "Fiverr Pro Online Course 2024 - Become a Fiverr Pro",
+   "url": "https://drive.google.com/drive/folders/1RHSIvHYycEwOGsc5n15S3IH7ozG0aR8_",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1RHSIvHYycEwOGsc5n15S3IH7ozG0aR8_",
+   "assets": 63
+  },
+  {
+   "id": 641,
+   "name": "Mastering the Growth Mindset",
+   "url": "https://drive.google.com/drive/folders/1nai2B_RAgj-TwK8ZwysEPbtScYRinXPQ",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1nai2B_RAgj-TwK8ZwysEPbtScYRinXPQ",
+   "assets": 6
   }
  ]
 }
