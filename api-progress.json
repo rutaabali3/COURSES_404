@@ -5523,7 +5523,7 @@
    "id": 656,
    "name": "0 French Trader – Trading Book 2024 -",
    "url": "https://drive.google.com/drive/folders/1q9toSfOpnQ1WgJbJfpoaOGnv08ds9hln",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1q9toSfOpnQ1WgJbJfpoaOGnv08ds9hln",
    "last_error": "no_videos_found"
@@ -5541,7 +5541,7 @@
    "id": 658,
    "name": "iMovie for Mac - Beginner to Advanced Video Editing Course By Masuk Sarker Batista",
    "url": "https://drive.google.com/drive/folders/19n-VOFJisRZrebZLApkLDJXv8vC_W38u",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-19n-VOFJisRZrebZLApkLDJXv8vC_W38u",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 19n-VOFJisRZrebZLApkLDJXv8vC_W38u (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -5550,7 +5550,7 @@
    "id": 659,
    "name": "Writing with Impact Compelling Articles and Letters By Prabh Kirpa Classes",
    "url": "https://drive.google.com/drive/folders/1t3pLvmyMVShRe_DPYcoFKDyh1_sERtMn",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1t3pLvmyMVShRe_DPYcoFKDyh1_sERtMn",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1t3pLvmyMVShRe_DPYcoFKDyh1_sERtMn (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -5559,7 +5559,7 @@
    "id": 660,
    "name": "Deep Web- The complete Introduction to the hidden web Yassin Marco",
    "url": "https://drive.google.com/drive/folders/1PNSa858rjJBophUa6Jd8YWM5o42ejBPi",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1PNSa858rjJBophUa6Jd8YWM5o42ejBPi",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1PNSa858rjJBophUa6Jd8YWM5o42ejBPi (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -5572,6 +5572,105 @@
    "status": "done",
    "tag": "drive-1ma0ckBvF6WdUg5NWJ9ZWPOb1gIJxEbLr",
    "assets": 48
+  },
+  {
+   "id": 662,
+   "name": "Mastering AI on AWS Training AWS Certified AI Practitioner By Vivian Aranha",
+   "url": "https://drive.google.com/drive/folders/1_CnxeM6HEAFnMsBMNO-UqFzcdznZc_H6",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1_CnxeM6HEAFnMsBMNO-UqFzcdznZc_H6",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1_CnxeM6HEAFnMsBMNO-UqFzcdznZc_H6 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 663,
+   "name": "Essential Photoshop Course for Beginner to Advanced By Stephen Koel Soren",
+   "url": "https://drive.google.com/drive/folders/1taCX2ZWbQvvntyZvg37RoofeBuFRJRUm",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1taCX2ZWbQvvntyZvg37RoofeBuFRJRUm",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1taCX2ZWbQvvntyZvg37RoofeBuFRJRUm (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 664,
+   "name": "Building Your First Simple Game / No Coding Required",
+   "url": "https://drive.google.com/drive/folders/1n3lqHfSG-vwO_e6Go1IorviltfEYcX25",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1n3lqHfSG-vwO_e6Go1IorviltfEYcX25",
+   "assets": 7
+  },
+  {
+   "id": 665,
+   "name": "eBay Dropshipping Mastery with ChatGPT",
+   "url": "https://drive.google.com/drive/folders/15rRTkCNyGyVWmC_1aVf4gl3dm_gfv-Ul",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-15rRTkCNyGyVWmC_1aVf4gl3dm_gfv-Ul",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 15rRTkCNyGyVWmC_1aVf4gl3dm_gfv-Ul (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 666,
+   "name": "How to create a Shopify Store 2024 Beginner guide to setup a Shopify Store & Theme Design",
+   "url": "https://drive.google.com/drive/folders/1xSsnvImKUUXJblnBwEts1ZFxIJbT_9ot",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1xSsnvImKUUXJblnBwEts1ZFxIJbT_9ot",
+   "assets": 22
+  },
+  {
+   "id": 667,
+   "name": "Figma 2024 Monster Course: Mastering Design & Prototyping",
+   "url": "https://drive.google.com/drive/folders/1DQbwAEJhObN90WEz4HxeAqaSvzr7weIh",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1DQbwAEJhObN90WEz4HxeAqaSvzr7weIh",
+   "assets": 55
+  },
+  {
+   "id": 668,
+   "name": "Learn C# from Basic to Advance in Urdu/Hindi",
+   "url": "https://drive.google.com/drive/folders/16EatCwsIHkmPLQdrT60N8GKsQmCk2Oum",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-16EatCwsIHkmPLQdrT60N8GKsQmCk2Oum",
+   "assets": 15
+  },
+  {
+   "id": 669,
+   "name": "AI & Manual Content Writing, Keyword Research, & Formatting By Tunde Victor Olonitola",
+   "url": "https://drive.google.com/drive/folders/1WzBxIVz5wWjxENMR9JiJR4_aJQgL_Uq4",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1WzBxIVz5wWjxENMR9JiJR4_aJQgL_Uq4",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1WzBxIVz5wWjxENMR9JiJR4_aJQgL_Uq4 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 670,
+   "name": "42 ETSY COURSE",
+   "url": "https://drive.google.com/drive/folders/15rw7La1XwyyWQOWgI-vl9mUNnFsAfEmI",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-15rw7La1XwyyWQOWgI-vl9mUNnFsAfEmI",
+   "last_error": "incomplete_download (27/27 failed)"
+  },
+  {
+   "id": 671,
+   "name": "Python Programming Complete Beginners Course Bootcamp 2024 BY Toppers Bootcamp",
+   "url": "https://drive.google.com/drive/folders/1agyjPARLCyLmY07MrHtImegVLfZvW618",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1agyjPARLCyLmY07MrHtImegVLfZvW618",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1agyjPARLCyLmY07MrHtImegVLfZvW618 (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 672,
+   "name": "Build a Creative Portfolio: Showcase, Get Hired, Earn More",
+   "url": "https://drive.google.com/drive/folders/1UBBjyJpmuh85tBWj-QbLKVHTP4spyohu",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1UBBjyJpmuh85tBWj-QbLKVHTP4spyohu",
+   "assets": 6
   }
  ]
 }
