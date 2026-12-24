@@ -5900,10 +5900,10 @@
    "id": 698,
    "name": "16 Launch Your LinkedIn",
    "url": "https://drive.google.com/drive/folders/1ZEpLI0N8HhPgoeEi8uKgO0XiB4F8RFzr",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1ZEpLI0N8HhPgoeEi8uKgO0XiB4F8RFzr",
-   "last_error": "incomplete_download (47/200 failed)"
+   "last_error": "incomplete_download (188/200 failed)"
   },
   {
    "id": 699,
@@ -5918,10 +5918,10 @@
    "id": 700,
    "name": "14 Ali Abdaal 6 Courses",
    "url": "https://drive.google.com/drive/folders/1jUYs-8Ob9VQEuFFZsSBTYJEPKXCHXAyc",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1jUYs-8Ob9VQEuFFZsSBTYJEPKXCHXAyc",
-   "last_error": "incomplete_download (74/164 failed)"
+   "last_error": "incomplete_download (159/164 failed)"
   },
   {
    "id": 701,
@@ -5954,19 +5954,19 @@
    "id": 704,
    "name": "Ecommerce Accelerator Course 2024 By Chase Chappell",
    "url": "https://drive.google.com/drive/folders/1vYIueeM4CU4J4h4I9J0Cx8b7A35PoyxX",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1vYIueeM4CU4J4h4I9J0Cx8b7A35PoyxX",
-   "last_error": "incomplete_download (247/249 failed)"
+   "last_error": "incomplete_download (245/249 failed)"
   },
   {
    "id": 705,
    "name": "Learn Mind Reading Secrets",
    "url": "https://drive.google.com/drive/folders/1ouLwk3hRSysiF0cTzvCAF_Z7eRfcrmOp",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1ouLwk3hRSysiF0cTzvCAF_Z7eRfcrmOp",
-   "last_error": "incomplete_download (10/40 failed)"
+   "last_error": "incomplete_download (31/40 failed)"
   },
   {
    "id": 706,
@@ -5993,6 +5993,105 @@
    "status": "done",
    "tag": "drive-1eUM2OdvFpiiGhE2e8F71_tW9v25kZOjD",
    "assets": 5
+  },
+  {
+   "id": 709,
+   "name": "Digital Social Marketing Consultant By Tai Lopez",
+   "url": "https://drive.google.com/drive/folders/1ByH2ZCC95ZtpYTNwjZcL0694Gm8bOHah",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1ByH2ZCC95ZtpYTNwjZcL0694Gm8bOHah",
+   "last_error": "incomplete_download (28/28 failed)"
+  },
+  {
+   "id": 710,
+   "name": "13 Ebay Dropshipping Masterclass",
+   "url": "https://drive.google.com/drive/folders/1nfpoF_3KDaHajxcnoKp4LIv0IXFd3Tmf",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1nfpoF_3KDaHajxcnoKp4LIv0IXFd3Tmf",
+   "last_error": "incomplete_download (77/77 failed)"
+  },
+  {
+   "id": 711,
+   "name": "12 Ecommerce Course By Askimtinan 2024",
+   "url": "https://drive.google.com/drive/folders/1L1ertLhWFd3f31Ub1ZVqilYrEPlxG3f8",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1L1ertLhWFd3f31Ub1ZVqilYrEPlxG3f8",
+   "last_error": "incomplete_download (74/74 failed)"
+  },
+  {
+   "id": 712,
+   "name": "Ecom Hustler By Luqman Walayat",
+   "url": "https://drive.google.com/drive/folders/1zIN1t_KFmwJgYIoAEsFTUJ0XQ2dRzq9f",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1zIN1t_KFmwJgYIoAEsFTUJ0XQ2dRzq9f",
+   "last_error": "incomplete_download (46/46 failed)"
+  },
+  {
+   "id": 713,
+   "name": "Seo Basics Complete By Zain Raza Private Batch",
+   "url": "https://drive.google.com/drive/folders/1-FsYBxVwCzEJqts7RvvOqZirZsJZfmCF",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1-FsYBxVwCzEJqts7RvvOqZirZsJZfmCF",
+   "last_error": "incomplete_download (65/66 failed)"
+  },
+  {
+   "id": 714,
+   "name": "09 Al Suffa Online Academy) All Courses Bundle 2024",
+   "url": "https://drive.google.com/drive/folders/1dC0GB9vDkJEUOscgOTDiEHZj-_5SHh0t",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1dC0GB9vDkJEUOscgOTDiEHZj-_5SHh0t",
+   "last_error": "incomplete_download (358/360 failed)"
+  },
+  {
+   "id": 715,
+   "name": "08 Become a Cybersecurity Expert",
+   "url": "https://drive.google.com/drive/folders/1msL7nbW87t1qfTvAzoZrM1PUCexLROOh",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1msL7nbW87t1qfTvAzoZrM1PUCexLROOh",
+   "last_error": "no_videos_found"
+  },
+  {
+   "id": 716,
+   "name": "07 Dropshipping Business Course By Sara Finance",
+   "url": "https://drive.google.com/drive/folders/17R9AgIYB9EyT4e3cVqt0XWKmnZ4Lzq_T",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-17R9AgIYB9EyT4e3cVqt0XWKmnZ4Lzq_T",
+   "last_error": "incomplete_download (50/50 failed)"
+  },
+  {
+   "id": 717,
+   "name": "06 Art_of_Hooks_Creator_Course",
+   "url": "https://drive.google.com/drive/folders/11pnineofH1GvS5ngppYG8_Pn279vGUn_",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-11pnineofH1GvS5ngppYG8_Pn279vGUn_",
+   "last_error": "incomplete_download (8/8 failed)"
+  },
+  {
+   "id": 718,
+   "name": "Translate Your Videos",
+   "url": "https://drive.google.com/drive/folders/1NFVMQEyfBTI1oHi8-W_P5e4UoXH3eePk",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1NFVMQEyfBTI1oHi8-W_P5e4UoXH3eePk",
+   "last_error": "incomplete_download (2/2 failed)"
+  },
+  {
+   "id": 719,
+   "name": "Graphics Designing Course",
+   "url": "https://drive.google.com/drive/folders/1-r1QrrLTE60SeIPaVSXGfHQm-HdoVSes",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1-r1QrrLTE60SeIPaVSXGfHQm-HdoVSes",
+   "last_error": "incomplete_download (5/5 failed)"
   }
  ]
 }
