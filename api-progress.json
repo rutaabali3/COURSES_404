@@ -5676,7 +5676,7 @@
    "id": 673,
    "name": "Full Stack Mobile Application Development - Master Class The Apps Firm",
    "url": "https://drive.google.com/drive/folders/1JdAd76EcqVkpdihV99NcDDHzAthgOJdu",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1JdAd76EcqVkpdihV99NcDDHzAthgOJdu",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1JdAd76EcqVkpdihV99NcDDHzAthgOJdu (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -5685,7 +5685,7 @@
    "id": 674,
    "name": "Facebook Ads Marketing - Start Lead Generation Business By Yasir Ahmed, MBA",
    "url": "https://drive.google.com/drive/folders/1DHVyR9ek6itijEFkk1ey_n9Y451fljAA",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1DHVyR9ek6itijEFkk1ey_n9Y451fljAA",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1DHVyR9ek6itijEFkk1ey_n9Y451fljAA (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -5694,7 +5694,7 @@
    "id": 675,
    "name": "Youtube Thumbnail By Niraj Kumar Singh",
    "url": "https://drive.google.com/drive/folders/19S5a0qtwwHzhhdAollWJg3BCGRj7fY1p",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-19S5a0qtwwHzhhdAollWJg3BCGRj7fY1p",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 19S5a0qtwwHzhhdAollWJg3BCGRj7fY1p (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -5756,10 +5756,109 @@
    "id": 682,
    "name": "Skype Video Presentations By TJ Walker",
    "url": "https://drive.google.com/drive/folders/1wLjyo4ynF3riAABSy3h7UwdbkS6GDLmb",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1wLjyo4ynF3riAABSy3h7UwdbkS6GDLmb",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1wLjyo4ynF3riAABSy3h7UwdbkS6GDLmb (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 683,
+   "name": "Mobile Graphic Desiging Course By Al Suffa Online",
+   "url": "https://drive.google.com/drive/folders/1UlMyr5pr-t_8aJq0Hw6LnmmEBYUc7B07",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1UlMyr5pr-t_8aJq0Hw6LnmmEBYUc7B07",
+   "assets": 21
+  },
+  {
+   "id": 684,
+   "name": "Wild-Powerpoint-Presentation",
+   "url": "https://drive.google.com/drive/folders/1UVDJxZrbE0exgnuIjhbGcHaURQzbN1W6",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1UVDJxZrbE0exgnuIjhbGcHaURQzbN1W6",
+   "last_error": "incomplete_download (1/158 failed)"
+  },
+  {
+   "id": 685,
+   "name": "Dankash SMM",
+   "url": "https://drive.google.com/drive/folders/1-IgM-OX9-FKNONg_1ic1i9b0K2ZfO-IU",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1-IgM-OX9-FKNONg_1ic1i9b0K2ZfO-IU",
+   "assets": 10
+  },
+  {
+   "id": 686,
+   "name": "Youtube Automation Course",
+   "url": "https://drive.google.com/drive/folders/1uKV9oNwH1c40M-mWFs7VK7_Zyw20Agol",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1uKV9oNwH1c40M-mWFs7VK7_Zyw20Agol",
+   "assets": 12
+  },
+  {
+   "id": 687,
+   "name": "22 Search Engine Optimization (SEO) Course",
+   "url": "https://drive.google.com/drive/folders/120mMWmpPG7urxegDebKWLOvBtDFLGVz3",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-120mMWmpPG7urxegDebKWLOvBtDFLGVz3",
+   "assets": 104
+  },
+  {
+   "id": 688,
+   "name": "23 Raheem Dawar Upwork Master Class",
+   "url": "https://drive.google.com/drive/folders/1-zl6VtO68hKwzJegQis5Q096N5g51ctg",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1-zl6VtO68hKwzJegQis5Q096N5g51ctg",
+   "assets": 39
+  },
+  {
+   "id": 689,
+   "name": "26 PHOTOGRAPHY COURSE",
+   "url": "https://drive.google.com/drive/folders/1dMvRCnIYLO2sjL2tEWFfzE5oc__1J7_r",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1dMvRCnIYLO2sjL2tEWFfzE5oc__1J7_r",
+   "assets": 22
+  },
+  {
+   "id": 690,
+   "name": "Exploring The DarkWeb",
+   "url": "https://drive.google.com/drive/folders/1G0x1vG1mXQZe6BAww6QrcTqgxeaC_ViV",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1G0x1vG1mXQZe6BAww6QrcTqgxeaC_ViV",
+   "assets": 10
+  },
+  {
+   "id": 691,
+   "name": "26 Fiverr Marketing Course",
+   "url": "https://drive.google.com/drive/folders/1tUhO2Ivxb29h2FottZ3c7G9xIfgrv8wx",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1tUhO2Ivxb29h2FottZ3c7G9xIfgrv8wx",
+   "assets": 25
+  },
+  {
+   "id": 692,
+   "name": "LinkedIn for CEOs By Matt Gray",
+   "url": "https://drive.google.com/drive/folders/1rwim669RkmN5ai3s7fcLxxX_c8QIX-L2",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1rwim669RkmN5ai3s7fcLxxX_c8QIX-L2",
+   "assets": 21
+  },
+  {
+   "id": 693,
+   "name": "MS Office Expert Course By Al Suffa Online",
+   "url": "https://drive.google.com/drive/folders/1h45Aq7aS3A3YkvDQUlv3ojqdFOQGj6r1",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1h45Aq7aS3A3YkvDQUlv3ojqdFOQGj6r1",
+   "assets": 49
   }
  ]
 }
