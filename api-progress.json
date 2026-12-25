@@ -6106,19 +6106,19 @@
    "id": 721,
    "name": "04 HAMZA AHMED ADONIS ACADEMY",
    "url": "https://drive.google.com/drive/folders/1WQmssoXPXs0XmLRwKfaSknngLCkXYJHs",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1WQmssoXPXs0XmLRwKfaSknngLCkXYJHs",
-   "last_error": "incomplete_download (40/157 failed)"
+   "last_error": "incomplete_download (155/157 failed)"
   },
   {
    "id": 722,
    "name": "05 KASHIF MAJEED YOUTUBE",
    "url": "https://drive.google.com/drive/folders/1-VHk6Klo29vdWgEXiJ0sRySrT9_AG3ng",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1-VHk6Klo29vdWgEXiJ0sRySrT9_AG3ng",
-   "last_error": "incomplete_download (15/75 failed)"
+   "last_error": "incomplete_download (75/75 failed)"
   },
   {
    "id": 723,
@@ -6128,6 +6128,130 @@
    "status": "done",
    "tag": "drive-1pE7WcgurrugyrYVxpl7clr4T3yn5wSsB",
    "assets": 9
+  },
+  {
+   "id": 724,
+   "name": "Fountain-Of-Craft Shopify Course",
+   "url": "https://drive.google.com/drive/folders/18RAb53CiAd_QlmiJsUkIr7nQHwZbVLuv",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-18RAb53CiAd_QlmiJsUkIr7nQHwZbVLuv",
+   "assets": 13
+  },
+  {
+   "id": 725,
+   "name": "Ecom Surgent",
+   "url": "https://drive.google.com/drive/folders/1ZG3_XaDOiHUcNmsLcyTUEz9nXx5-5rxy",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1ZG3_XaDOiHUcNmsLcyTUEz9nXx5-5rxy",
+   "assets": 20
+  },
+  {
+   "id": 726,
+   "name": "03 𝟳𝟬+ 𝗦𝗵𝗼𝗽𝗶𝗳𝘆 𝗧𝗵𝗲𝗺𝗲𝘀",
+   "url": "https://drive.google.com/drive/folders/1vorUfcSZZjfnZrONyIbTBHhK7C9Swxj4",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1vorUfcSZZjfnZrONyIbTBHhK7C9Swxj4",
+   "last_error": "incomplete_download (72/72 failed)"
+  },
+  {
+   "id": 727,
+   "name": "02 2D Animation Course Advanced",
+   "url": "https://drive.google.com/drive/folders/1f38fjQ37vuwOwY7wmHXUCmGJ-N3-YrS4",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1f38fjQ37vuwOwY7wmHXUCmGJ-N3-YrS4",
+   "assets": 15
+  },
+  {
+   "id": 728,
+   "name": "04 75 𝙋𝙧𝙤𝙛𝙚𝙨𝙨𝙞𝙤𝙣𝙖𝙡 𝙁𝙐𝙍 𝘽𝘼𝘽𝙄𝙀𝙎 𝙋𝙃𝙊𝙏𝙊𝙎𝙃𝙊𝙋 𝘼𝘾𝙏𝙄𝙊𝙉𝙎 𝙑2",
+   "url": "https://drive.google.com/drive/folders/1w_2q7jgshzOQEwKgoV2oBpIkA-In3pZi",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1w_2q7jgshzOQEwKgoV2oBpIkA-In3pZi",
+   "last_error": "no_videos_found"
+  },
+  {
+   "id": 729,
+   "name": "05 1000+ 𝙉𝙖𝙩𝙪𝙧𝙚 𝙑𝙞𝙙𝙚𝙤𝙨 𝙍𝙚𝙚𝙡𝙨",
+   "url": "https://drive.google.com/drive/folders/1IYtNXV4CAOUyMefbKIMjJ6y4KY9TJkOZ",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1IYtNXV4CAOUyMefbKIMjJ6y4KY9TJkOZ",
+   "last_error": "incomplete_download (556/1000 failed)"
+  },
+  {
+   "id": 730,
+   "name": "1000+ Web Development",
+   "url": "https://drive.google.com/drive/folders/1Aq1WMxLsVDj3bXlaJQypDwdn8XoVi1QD",
+   "attempts": 1,
+   "status": "failed",
+   "last_error": "worker_aborted_or_timed_out"
+  },
+  {
+   "id": 731,
+   "name": "2024 All Premium Softwares",
+   "url": "https://drive.google.com/drive/folders/1es9fj3qOpwpkgSKFRD2NWh-OF1oMfz5W",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1es9fj3qOpwpkgSKFRD2NWh-OF1oMfz5W",
+   "last_error": "incomplete_download (4/25 failed)"
+  },
+  {
+   "id": 732,
+   "name": "2024 CHATGPT For Google ADS CHATGPT & Google ADS Takeover",
+   "url": "https://drive.google.com/drive/folders/1VsSiR-7TLFwQ-Cj3VGqvv_TpR5Tiy5ZC",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1VsSiR-7TLFwQ-Cj3VGqvv_TpR5Tiy5ZC",
+   "last_error": "drive_404_or_inaccessible: Retrieving folder 1sgHUl3uryN_NuDwNclpOQo_e-yd8ILab Join Our Community  | ahm7tech.vercel.app |"
+  },
+  {
+   "id": 733,
+   "name": "Mananging Your Income To Earn More",
+   "url": "https://drive.google.com/drive/folders/1z30WzB56V-7PV_wxD9Vd7clpD6-hiUIs",
+   "status": "duplicate",
+   "duplicate_of": "failed_drive:1z30WzB56V-7PV_wxD9Vd7clpD6-hiUIs",
+   "attempts": 0
+  },
+  {
+   "id": 734,
+   "name": "Video Editing Basic to Advanced Course",
+   "url": "https://drive.google.com/drive/folders/1nmXYCff7SKuphFvI6D_plN5tOELflvx7",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1nmXYCff7SKuphFvI6D_plN5tOELflvx7",
+   "last_error": "no_videos_found"
+  },
+  {
+   "id": 735,
+   "name": "English Typing Full Course [AHM7 COURSES]",
+   "url": "https://drive.google.com/drive/folders/1Qjf-rRgTr1SB6TRRKfdRZwgv-stlpvGh",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1Qjf-rRgTr1SB6TRRKfdRZwgv-stlpvGh",
+   "assets": 1
+  },
+  {
+   "id": 736,
+   "name": "2",
+   "url": "https://drive.google.com/drive/folders/1t9PeAqsn06eRtzXlnc1PCwDx5b6Bz_e8",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1t9PeAqsn06eRtzXlnc1PCwDx5b6Bz_e8",
+   "last_error": "empty_drive_folder"
+  },
+  {
+   "id": 737,
+   "name": "Facebook Ads",
+   "url": "https://drive.google.com/drive/folders/11wdEmXGbjaP9xWFeSEDDY0nE__Ni_qcm",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-11wdEmXGbjaP9xWFeSEDDY0nE__Ni_qcm",
+   "assets": 5
   }
  ]
 }
