@@ -5998,61 +5998,61 @@
    "id": 709,
    "name": "Digital Social Marketing Consultant By Tai Lopez",
    "url": "https://drive.google.com/drive/folders/1ByH2ZCC95ZtpYTNwjZcL0694Gm8bOHah",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1ByH2ZCC95ZtpYTNwjZcL0694Gm8bOHah",
-   "last_error": "incomplete_download (28/28 failed)"
+   "last_error": "incomplete_processing (2 failed)"
   },
   {
    "id": 710,
    "name": "13 Ebay Dropshipping Masterclass",
    "url": "https://drive.google.com/drive/folders/1nfpoF_3KDaHajxcnoKp4LIv0IXFd3Tmf",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1nfpoF_3KDaHajxcnoKp4LIv0IXFd3Tmf",
-   "last_error": "incomplete_download (77/77 failed)"
+   "assets": 37
   },
   {
    "id": 711,
    "name": "12 Ecommerce Course By Askimtinan 2024",
    "url": "https://drive.google.com/drive/folders/1L1ertLhWFd3f31Ub1ZVqilYrEPlxG3f8",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1L1ertLhWFd3f31Ub1ZVqilYrEPlxG3f8",
-   "last_error": "incomplete_download (74/74 failed)"
+   "assets": 54
   },
   {
    "id": 712,
    "name": "Ecom Hustler By Luqman Walayat",
    "url": "https://drive.google.com/drive/folders/1zIN1t_KFmwJgYIoAEsFTUJ0XQ2dRzq9f",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1zIN1t_KFmwJgYIoAEsFTUJ0XQ2dRzq9f",
-   "last_error": "incomplete_download (46/46 failed)"
+   "last_error": "incomplete_download (3/46 failed)"
   },
   {
    "id": 713,
    "name": "Seo Basics Complete By Zain Raza Private Batch",
    "url": "https://drive.google.com/drive/folders/1-FsYBxVwCzEJqts7RvvOqZirZsJZfmCF",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1-FsYBxVwCzEJqts7RvvOqZirZsJZfmCF",
-   "last_error": "incomplete_download (65/66 failed)"
+   "assets": 62
   },
   {
    "id": 714,
    "name": "09 Al Suffa Online Academy) All Courses Bundle 2024",
    "url": "https://drive.google.com/drive/folders/1dC0GB9vDkJEUOscgOTDiEHZj-_5SHh0t",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1dC0GB9vDkJEUOscgOTDiEHZj-_5SHh0t",
-   "last_error": "incomplete_download (358/360 failed)"
+   "last_error": "incomplete_download (253/360 failed)"
   },
   {
    "id": 715,
    "name": "08 Become a Cybersecurity Expert",
    "url": "https://drive.google.com/drive/folders/1msL7nbW87t1qfTvAzoZrM1PUCexLROOh",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1msL7nbW87t1qfTvAzoZrM1PUCexLROOh",
    "last_error": "no_videos_found"
@@ -6061,37 +6061,73 @@
    "id": 716,
    "name": "07 Dropshipping Business Course By Sara Finance",
    "url": "https://drive.google.com/drive/folders/17R9AgIYB9EyT4e3cVqt0XWKmnZ4Lzq_T",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-17R9AgIYB9EyT4e3cVqt0XWKmnZ4Lzq_T",
-   "last_error": "incomplete_download (50/50 failed)"
+   "assets": 44
   },
   {
    "id": 717,
    "name": "06 Art_of_Hooks_Creator_Course",
    "url": "https://drive.google.com/drive/folders/11pnineofH1GvS5ngppYG8_Pn279vGUn_",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-11pnineofH1GvS5ngppYG8_Pn279vGUn_",
-   "last_error": "incomplete_download (8/8 failed)"
+   "assets": 7
   },
   {
    "id": 718,
    "name": "Translate Your Videos",
    "url": "https://drive.google.com/drive/folders/1NFVMQEyfBTI1oHi8-W_P5e4UoXH3eePk",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1NFVMQEyfBTI1oHi8-W_P5e4UoXH3eePk",
-   "last_error": "incomplete_download (2/2 failed)"
+   "assets": 2
   },
   {
    "id": 719,
    "name": "Graphics Designing Course",
    "url": "https://drive.google.com/drive/folders/1-r1QrrLTE60SeIPaVSXGfHQm-HdoVSes",
+   "attempts": 2,
+   "status": "done",
+   "tag": "drive-1-r1QrrLTE60SeIPaVSXGfHQm-HdoVSes",
+   "assets": 5
+  },
+  {
+   "id": 720,
+   "name": "Reel Editing Course By Fatima Akbar",
+   "url": "https://drive.google.com/drive/folders/1YtFrUWSP0B8uQn8d2qQc959Zo76_opRU",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1YtFrUWSP0B8uQn8d2qQc959Zo76_opRU",
+   "assets": 1
+  },
+  {
+   "id": 721,
+   "name": "04 HAMZA AHMED ADONIS ACADEMY",
+   "url": "https://drive.google.com/drive/folders/1WQmssoXPXs0XmLRwKfaSknngLCkXYJHs",
    "attempts": 1,
    "status": "failed",
-   "tag": "drive-1-r1QrrLTE60SeIPaVSXGfHQm-HdoVSes",
-   "last_error": "incomplete_download (5/5 failed)"
+   "tag": "drive-1WQmssoXPXs0XmLRwKfaSknngLCkXYJHs",
+   "last_error": "incomplete_download (40/157 failed)"
+  },
+  {
+   "id": 722,
+   "name": "05 KASHIF MAJEED YOUTUBE",
+   "url": "https://drive.google.com/drive/folders/1-VHk6Klo29vdWgEXiJ0sRySrT9_AG3ng",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1-VHk6Klo29vdWgEXiJ0sRySrT9_AG3ng",
+   "last_error": "incomplete_download (15/75 failed)"
+  },
+  {
+   "id": 723,
+   "name": "03 Faceless Digital Business",
+   "url": "https://drive.google.com/drive/folders/1pE7WcgurrugyrYVxpl7clr4T3yn5wSsB",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1pE7WcgurrugyrYVxpl7clr4T3yn5wSsB",
+   "assets": 9
   }
  ]
 }
