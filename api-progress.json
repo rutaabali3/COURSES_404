@@ -6151,7 +6151,7 @@
    "id": 726,
    "name": "03 𝟳𝟬+ 𝗦𝗵𝗼𝗽𝗶𝗳𝘆 𝗧𝗵𝗲𝗺𝗲𝘀",
    "url": "https://drive.google.com/drive/folders/1vorUfcSZZjfnZrONyIbTBHhK7C9Swxj4",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1vorUfcSZZjfnZrONyIbTBHhK7C9Swxj4",
    "last_error": "incomplete_download (72/72 failed)"
@@ -6169,25 +6169,25 @@
    "id": 728,
    "name": "04 75 𝙋𝙧𝙤𝙛𝙚𝙨𝙨𝙞𝙤𝙣𝙖𝙡 𝙁𝙐𝙍 𝘽𝘼𝘽𝙄𝙀𝙎 𝙋𝙃𝙊𝙏𝙊𝙎𝙃𝙊𝙋 𝘼𝘾𝙏𝙄𝙊𝙉𝙎 𝙑2",
    "url": "https://drive.google.com/drive/folders/1w_2q7jgshzOQEwKgoV2oBpIkA-In3pZi",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1w_2q7jgshzOQEwKgoV2oBpIkA-In3pZi",
-   "last_error": "no_videos_found"
+   "last_error": "incomplete_download (1/1 failed)"
   },
   {
    "id": 729,
    "name": "05 1000+ 𝙉𝙖𝙩𝙪𝙧𝙚 𝙑𝙞𝙙𝙚𝙤𝙨 𝙍𝙚𝙚𝙡𝙨",
    "url": "https://drive.google.com/drive/folders/1IYtNXV4CAOUyMefbKIMjJ6y4KY9TJkOZ",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1IYtNXV4CAOUyMefbKIMjJ6y4KY9TJkOZ",
-   "last_error": "incomplete_download (556/1000 failed)"
+   "last_error": "worker_aborted_or_timed_out"
   },
   {
    "id": 730,
    "name": "1000+ Web Development",
    "url": "https://drive.google.com/drive/folders/1Aq1WMxLsVDj3bXlaJQypDwdn8XoVi1QD",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "last_error": "worker_aborted_or_timed_out"
   },
@@ -6195,16 +6195,16 @@
    "id": 731,
    "name": "2024 All Premium Softwares",
    "url": "https://drive.google.com/drive/folders/1es9fj3qOpwpkgSKFRD2NWh-OF1oMfz5W",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1es9fj3qOpwpkgSKFRD2NWh-OF1oMfz5W",
-   "last_error": "incomplete_download (4/25 failed)"
+   "last_error": "incomplete_download (25/25 failed)"
   },
   {
    "id": 732,
    "name": "2024 CHATGPT For Google ADS CHATGPT & Google ADS Takeover",
    "url": "https://drive.google.com/drive/folders/1VsSiR-7TLFwQ-Cj3VGqvv_TpR5Tiy5ZC",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1VsSiR-7TLFwQ-Cj3VGqvv_TpR5Tiy5ZC",
    "last_error": "drive_404_or_inaccessible: Retrieving folder 1sgHUl3uryN_NuDwNclpOQo_e-yd8ILab Join Our Community  | ahm7tech.vercel.app |"
@@ -6221,7 +6221,7 @@
    "id": 734,
    "name": "Video Editing Basic to Advanced Course",
    "url": "https://drive.google.com/drive/folders/1nmXYCff7SKuphFvI6D_plN5tOELflvx7",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1nmXYCff7SKuphFvI6D_plN5tOELflvx7",
    "last_error": "no_videos_found"
@@ -6239,7 +6239,7 @@
    "id": 736,
    "name": "2",
    "url": "https://drive.google.com/drive/folders/1t9PeAqsn06eRtzXlnc1PCwDx5b6Bz_e8",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1t9PeAqsn06eRtzXlnc1PCwDx5b6Bz_e8",
    "last_error": "empty_drive_folder"
@@ -6252,6 +6252,69 @@
    "status": "done",
    "tag": "drive-11wdEmXGbjaP9xWFeSEDDY0nE__Ni_qcm",
    "assets": 5
+  },
+  {
+   "id": 738,
+   "name": "Luqman Wilayat Shopify Dropshipping Full Course",
+   "url": "https://drive.google.com/drive/folders/1xMj9UGIQscP1w4FvdObFj_qrS0iMC0am",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1xMj9UGIQscP1w4FvdObFj_qrS0iMC0am",
+   "last_error": "incomplete_download (29/29 failed)"
+  },
+  {
+   "id": 739,
+   "name": "Zero To Hero",
+   "url": "https://drive.google.com/drive/folders/1Z0aE7MZ7MDqqtKKqqo2pv76SPKUgwcRh",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1Z0aE7MZ7MDqqtKKqqo2pv76SPKUgwcRh",
+   "last_error": "incomplete_download (11/11 failed)"
+  },
+  {
+   "id": 740,
+   "name": "Sidra Naseem Digital Marketing Batch #9",
+   "url": "https://drive.google.com/drive/folders/1I2-LU6UhwsImvp-Ola1d41c-FEW_GtQB",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1I2-LU6UhwsImvp-Ola1d41c-FEW_GtQB",
+   "last_error": "incomplete_download (5/5 failed)"
+  },
+  {
+   "id": 741,
+   "name": "Gufran Hadi Zoom Batch",
+   "url": "https://drive.google.com/drive/folders/1DM7OfN9oQ2YcdlvB44NLFYuRM1_O39-Q",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1DM7OfN9oQ2YcdlvB44NLFYuRM1_O39-Q",
+   "last_error": "incomplete_download (14/14 failed)"
+  },
+  {
+   "id": 742,
+   "name": "How To Earn money By Adstera",
+   "url": "https://drive.google.com/drive/folders/104I30LRAjbbyOVkp1xPWswcZkwSq9xgH",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-104I30LRAjbbyOVkp1xPWswcZkwSq9xgH",
+   "last_error": "incomplete_download (2/2 failed)"
+  },
+  {
+   "id": 743,
+   "name": "Daniel Kordan – Photo Editing Masterclass Complete Bundle",
+   "url": "https://drive.google.com/drive/folders/1McQuKnzWSW1cSg1ROivuIiZgcZfDGFGD",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1McQuKnzWSW1cSg1ROivuIiZgcZfDGFGD",
+   "last_error": "incomplete_download (7/7 failed)"
+  },
+  {
+   "id": 744,
+   "name": "Youtube Automation By Saad Rashid Full Course",
+   "url": "https://drive.google.com/drive/folders/1TycgorzFiEg0blx-5XEwoG2tedtYC1s0",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1TycgorzFiEg0blx-5XEwoG2tedtYC1s0",
+   "last_error": "incomplete_download (115/115 failed)"
   }
  ]
 }
