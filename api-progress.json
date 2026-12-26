@@ -6535,10 +6535,10 @@
    "id": 769,
    "name": "MS OFFICE COURSE",
    "url": "https://drive.google.com/drive/folders/12gX-aohbbIyhef8NGdX1OrDre87iUR01",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-12gX-aohbbIyhef8NGdX1OrDre87iUR01",
-   "last_error": "incomplete_download (21/25 failed)"
+   "last_error": "incomplete_download (25/25 failed)"
   },
   {
    "id": 770,
@@ -6571,28 +6571,28 @@
    "id": 773,
    "name": "Nexlev - Youtube Automation",
    "url": "https://drive.google.com/drive/folders/1vIyIUxFeyn1df2E0ypDKIWctVn9fhHY3",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1vIyIUxFeyn1df2E0ypDKIWctVn9fhHY3",
-   "last_error": "incomplete_download (95/98 failed)"
+   "last_error": "incomplete_download (98/98 failed)"
   },
   {
    "id": 774,
    "name": "33 JeremyB - Youtube Growth & Automation Mastery Bundle",
    "url": "https://drive.google.com/drive/folders/16Nqjpa9q0AS7uyGUGRLZFoBovLIUBl6a",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-16Nqjpa9q0AS7uyGUGRLZFoBovLIUBl6a",
-   "last_error": "incomplete_download (7/75 failed)"
+   "last_error": "incomplete_download (71/75 failed)"
   },
   {
    "id": 775,
    "name": "Online Digital Marketing Course",
    "url": "https://drive.google.com/drive/folders/1XcgkZrBzVuDHPZa3QGDdQfO1rugn5Dd9",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1XcgkZrBzVuDHPZa3QGDdQfO1rugn5Dd9",
-   "last_error": "incomplete_download (40/46 failed)"
+   "last_error": "incomplete_download (45/46 failed)"
   },
   {
    "id": 776,
@@ -6606,7 +6606,7 @@
    "id": 777,
    "name": "Sheikh Zaheer Abbas Course",
    "url": "https://drive.google.com/drive/folders/1EUVfdG7OUsvaCNnwZDKnZ7FqcVqcPymM",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1EUVfdG7OUsvaCNnwZDKnZ7FqcVqcPymM",
    "last_error": "incomplete_download (2/2 failed)"
@@ -6615,7 +6615,7 @@
    "id": 778,
    "name": "Sheryians Coding School - Front-End Domination",
    "url": "https://drive.google.com/drive/folders/17CipdgPB6VkJULpWGWhvkKHSvKQFawwz",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-17CipdgPB6VkJULpWGWhvkKHSvKQFawwz",
    "last_error": "no_videos_found"
@@ -6624,7 +6624,7 @@
    "id": 779,
    "name": "Shopify Drop Shipping Course",
    "url": "https://drive.google.com/drive/folders/1zjiU24eFfOtSrNPaRVpUMa_y4mtGeSVU",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1zjiU24eFfOtSrNPaRVpUMa_y4mtGeSVU",
    "last_error": "incomplete_download (17/17 failed)"
@@ -6642,10 +6642,73 @@
    "id": 781,
    "name": "Social Media Video Editing With Premiere Pro Canva Filmora",
    "url": "https://drive.google.com/drive/folders/1F3MkDCj5k0cWJVFIOf0vcUUmAw0oNS8Z",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1F3MkDCj5k0cWJVFIOf0vcUUmAw0oNS8Z",
    "last_error": "incomplete_download (19/19 failed)"
+  },
+  {
+   "id": 782,
+   "name": "Stock Market course for Beginners a complete guide",
+   "url": "https://drive.google.com/drive/folders/1TMhWbZ8oN2wg79ZQh1hKG_2myFTHhS2D",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1TMhWbZ8oN2wg79ZQh1hKG_2myFTHhS2D",
+   "last_error": "incomplete_download (22/22 failed)"
+  },
+  {
+   "id": 783,
+   "name": "StudioPlanet Animated Fonts Bundle",
+   "url": "https://drive.google.com/drive/folders/1BPR3lBR5-4Bu0Pb45k_cYjn6hSqWaepf",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1BPR3lBR5-4Bu0Pb45k_cYjn6hSqWaepf",
+   "last_error": "incomplete_download (1/1 failed)"
+  },
+  {
+   "id": 784,
+   "name": "40 eCommerce Website",
+   "url": "https://drive.google.com/drive/folders/19W_P-lOgPIyBZczVWk7-c57PWwrxr3QN",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-19W_P-lOgPIyBZczVWk7-c57PWwrxr3QN",
+   "last_error": "incomplete_download (1/1 failed)"
+  },
+  {
+   "id": 785,
+   "name": "Talha Reviews Shopify Course",
+   "url": "https://drive.google.com/drive/folders/10iQXrWcWbq9orrm88SkntLTJ5UJSNSTn",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-10iQXrWcWbq9orrm88SkntLTJ5UJSNSTn",
+   "last_error": "incomplete_download (17/17 failed)"
+  },
+  {
+   "id": 786,
+   "name": "41 Editing With Rachit",
+   "url": "https://drive.google.com/drive/folders/1zDJrXHQJ8UjCgOVp0BqLTFIX4BtirOFi",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1zDJrXHQJ8UjCgOVp0BqLTFIX4BtirOFi",
+   "last_error": "incomplete_download (14/14 failed)"
+  },
+  {
+   "id": 787,
+   "name": "LUKE BELMAR — FULL CAPITAL CLUB",
+   "url": "https://drive.google.com/drive/folders/162oBVbahopPyqUnCSfYhcSLtMLhY9bSz",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-162oBVbahopPyqUnCSfYhcSLtMLhY9bSz",
+   "last_error": "incomplete_download (194/214 failed)"
+  },
+  {
+   "id": 788,
+   "name": "World No#1 Blogging Course On Blogspot",
+   "url": "https://drive.google.com/drive/folders/1gOXyzRwqlUY5-X6MHExevmtkDddlZh7C",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1gOXyzRwqlUY5-X6MHExevmtkDddlZh7C",
+   "assets": 15
   }
  ]
 }
