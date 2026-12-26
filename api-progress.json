@@ -6320,7 +6320,7 @@
    "id": 745,
    "name": "Waqar Zaka complete crypto course",
    "url": "https://drive.google.com/drive/folders/1UwN42ALrRtukGgudxGQpeEkP-Jv14erp",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1UwN42ALrRtukGgudxGQpeEkP-Jv14erp",
    "last_error": "incomplete_download (16/16 failed)"
@@ -6329,7 +6329,7 @@
    "id": 746,
    "name": "CINEGRAMS - The Full LUT Bundle",
    "url": "https://drive.google.com/drive/folders/13R-c7TDkZiaTKV4bktzTAcIhnCS1N-IF",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-13R-c7TDkZiaTKV4bktzTAcIhnCS1N-IF",
    "last_error": "incomplete_download (51/51 failed)"
@@ -6338,7 +6338,7 @@
    "id": 747,
    "name": "Creating a Data Model",
    "url": "https://drive.google.com/drive/folders/1XnFKGl7NENxq8t55WEz7Y7SpovohPGrk",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1XnFKGl7NENxq8t55WEz7Y7SpovohPGrk",
    "last_error": "incomplete_download (19/19 failed)"
@@ -6347,7 +6347,7 @@
    "id": 748,
    "name": "Ebook Google Ads",
    "url": "https://drive.google.com/drive/folders/1gvG8iDbrSqjojlXB-84dqpbvruVNL72l",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1gvG8iDbrSqjojlXB-84dqpbvruVNL72l",
    "last_error": "no_videos_found_in_listing"
@@ -6356,7 +6356,7 @@
    "id": 749,
    "name": "English Grammar Mastery Course",
    "url": "https://drive.google.com/drive/folders/1kGHY_ErbDr-sAsrQKRxiKJuzNyeyIzeP",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1kGHY_ErbDr-sAsrQKRxiKJuzNyeyIzeP",
    "last_error": "incomplete_download (7/7 failed)"
@@ -6365,7 +6365,7 @@
    "id": 750,
    "name": "ESP (E-commerce Success Pakistan)",
    "url": "https://drive.google.com/drive/folders/1Y2V4oVYfRmQW1nMOwQD-ulztTlWNkE4y",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1Y2V4oVYfRmQW1nMOwQD-ulztTlWNkE4y",
    "last_error": "incomplete_download (15/15 failed)"
@@ -6374,7 +6374,7 @@
    "id": 751,
    "name": "Filmora Editing Course",
    "url": "https://drive.google.com/drive/folders/1yPD6XLYkwOno0G0tpPgC6WbVVBpmt77E",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1yPD6XLYkwOno0G0tpPgC6WbVVBpmt77E",
    "last_error": "incomplete_download (20/20 failed)"
@@ -6391,10 +6391,73 @@
    "id": 753,
    "name": "Fitness Academy",
    "url": "https://drive.google.com/drive/folders/1VsKi4qgUjcbJegDL-6ZOU7uppSs-HJai",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1VsKi4qgUjcbJegDL-6ZOU7uppSs-HJai",
    "last_error": "incomplete_download (5/5 failed)"
+  },
+  {
+   "id": 754,
+   "name": "Free Version Trading Books",
+   "url": "https://drive.google.com/drive/folders/1w5zQXZRTQuRffcEe5lDr9Om0xw6csCHp",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1w5zQXZRTQuRffcEe5lDr9Om0xw6csCHp",
+   "last_error": "no_videos_found_in_listing"
+  },
+  {
+   "id": 755,
+   "name": "Frontrow - Learn Storytelling from Zakir Khan",
+   "url": "https://drive.google.com/drive/folders/1iwZ2vJXVyF13AadCMNKjHQ11TJXtbooU",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1iwZ2vJXVyF13AadCMNKjHQ11TJXtbooU",
+   "last_error": "incomplete_download (11/11 failed)"
+  },
+  {
+   "id": 756,
+   "name": "Graphic X Studio",
+   "url": "https://drive.google.com/drive/folders/1b2bqdPGKSeBw-k2R_hmSIEZkKsVe0tsG",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1b2bqdPGKSeBw-k2R_hmSIEZkKsVe0tsG",
+   "last_error": "incomplete_download (38/38 failed)"
+  },
+  {
+   "id": 757,
+   "name": "Gufran Haadi Guest Posting Course",
+   "url": "https://drive.google.com/drive/folders/1B5ENmqGRWnq7Dz0yoxk-kkJYjERQq2XB",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1B5ENmqGRWnq7Dz0yoxk-kkJYjERQq2XB",
+   "last_error": "incomplete_download (27/27 failed)"
+  },
+  {
+   "id": 758,
+   "name": "Gulam Ali 3 Days Work Shop",
+   "url": "https://drive.google.com/drive/folders/1O2Ufc8obV0hnFr4_Tei9ywjTXzgiQc4H",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1O2Ufc8obV0hnFr4_Tei9ywjTXzgiQc4H",
+   "last_error": "incomplete_download (3/3 failed)"
+  },
+  {
+   "id": 759,
+   "name": "Books Recommend By Iman Gadzhi )",
+   "url": "https://drive.google.com/drive/folders/1_QiH3usnsJ5XtwVbjyjIon6eeO6H3-J-",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1_QiH3usnsJ5XtwVbjyjIon6eeO6H3-J-",
+   "last_error": "no_videos_found_in_listing"
+  },
+  {
+   "id": 760,
+   "name": "High Income Consultants By Ask Jamal",
+   "url": "https://drive.google.com/drive/folders/12YrlScOS8GAXnPjIgAsp_C1qI2K3O6tE",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-12YrlScOS8GAXnPjIgAsp_C1qI2K3O6tE",
+   "last_error": "incomplete_download (12/12 failed)"
   }
  ]
 }
