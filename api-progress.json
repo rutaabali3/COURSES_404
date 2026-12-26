@@ -6400,64 +6400,135 @@
    "id": 754,
    "name": "Free Version Trading Books",
    "url": "https://drive.google.com/drive/folders/1w5zQXZRTQuRffcEe5lDr9Om0xw6csCHp",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1w5zQXZRTQuRffcEe5lDr9Om0xw6csCHp",
-   "last_error": "no_videos_found_in_listing"
+   "last_error": "no_videos_found"
   },
   {
    "id": 755,
    "name": "Frontrow - Learn Storytelling from Zakir Khan",
    "url": "https://drive.google.com/drive/folders/1iwZ2vJXVyF13AadCMNKjHQ11TJXtbooU",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1iwZ2vJXVyF13AadCMNKjHQ11TJXtbooU",
-   "last_error": "incomplete_download (11/11 failed)"
+   "assets": 11
   },
   {
    "id": 756,
    "name": "Graphic X Studio",
    "url": "https://drive.google.com/drive/folders/1b2bqdPGKSeBw-k2R_hmSIEZkKsVe0tsG",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1b2bqdPGKSeBw-k2R_hmSIEZkKsVe0tsG",
-   "last_error": "incomplete_download (38/38 failed)"
+   "assets": 38
   },
   {
    "id": 757,
    "name": "Gufran Haadi Guest Posting Course",
    "url": "https://drive.google.com/drive/folders/1B5ENmqGRWnq7Dz0yoxk-kkJYjERQq2XB",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1B5ENmqGRWnq7Dz0yoxk-kkJYjERQq2XB",
-   "last_error": "incomplete_download (27/27 failed)"
+   "assets": 27
   },
   {
    "id": 758,
    "name": "Gulam Ali 3 Days Work Shop",
    "url": "https://drive.google.com/drive/folders/1O2Ufc8obV0hnFr4_Tei9ywjTXzgiQc4H",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1O2Ufc8obV0hnFr4_Tei9ywjTXzgiQc4H",
-   "last_error": "incomplete_download (3/3 failed)"
+   "assets": 3
   },
   {
    "id": 759,
    "name": "Books Recommend By Iman Gadzhi )",
    "url": "https://drive.google.com/drive/folders/1_QiH3usnsJ5XtwVbjyjIon6eeO6H3-J-",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1_QiH3usnsJ5XtwVbjyjIon6eeO6H3-J-",
-   "last_error": "no_videos_found_in_listing"
+   "last_error": "no_videos_found"
   },
   {
    "id": 760,
    "name": "High Income Consultants By Ask Jamal",
    "url": "https://drive.google.com/drive/folders/12YrlScOS8GAXnPjIgAsp_C1qI2K3O6tE",
+   "attempts": 2,
+   "status": "done",
+   "tag": "drive-12YrlScOS8GAXnPjIgAsp_C1qI2K3O6tE",
+   "assets": 12
+  },
+  {
+   "id": 761,
+   "name": "iNeuron.ai - Cyber Security Masters",
+   "url": "https://drive.google.com/drive/folders/1AAs5Sw7awnMowi831dM_5HstEMm7Ayly",
    "attempts": 1,
    "status": "failed",
-   "tag": "drive-12YrlScOS8GAXnPjIgAsp_C1qI2K3O6tE",
-   "last_error": "incomplete_download (12/12 failed)"
+   "last_error": "worker_aborted_or_timed_out"
+  },
+  {
+   "id": 762,
+   "name": "Ismail Blogger Paid Blogging And Affiliate Marketing Course",
+   "url": "https://drive.google.com/drive/folders/1ysBy8EAYIkgkpFX0O_YX9oYYa8YmzmKr",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1ysBy8EAYIkgkpFX0O_YX9oYYa8YmzmKr",
+   "assets": 60
+  },
+  {
+   "id": 763,
+   "name": "Jumma Reels + Islamic Urdu Quotes",
+   "url": "https://drive.google.com/drive/folders/1YRcD0c5hpc5HTdzURi5wkNwN8ddQMf98",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1YRcD0c5hpc5HTdzURi5wkNwN8ddQMf98",
+   "last_error": "no_videos_found"
+  },
+  {
+   "id": 764,
+   "name": "02 Ali Abdaal 6 Courses",
+   "url": "https://drive.google.com/drive/folders/1_IRBw7qk3IQE9ZLoYdDwQGbGjlA4tpXT",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1_IRBw7qk3IQE9ZLoYdDwQGbGjlA4tpXT",
+   "assets": 103
+  },
+  {
+   "id": 765,
+   "name": "Complete 3D FPS Game",
+   "url": "https://drive.google.com/drive/folders/1T9CnY1faVLMIQJyCx_57KXuZANk-QJCH",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1T9CnY1faVLMIQJyCx_57KXuZANk-QJCH",
+   "assets": 63
+  },
+  {
+   "id": 766,
+   "name": "Making Hacking Tools with GO Language",
+   "url": "https://drive.google.com/drive/folders/1wZG9ZCjpFV3LsbN4J505gLNT-oTMf6_V",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1wZG9ZCjpFV3LsbN4J505gLNT-oTMf6_V",
+   "assets": 115
+  },
+  {
+   "id": 767,
+   "name": "Mobile Graphic Designing Paid Course",
+   "url": "https://drive.google.com/drive/folders/18zPxeJ9yQlTeaXDdsi-E-c8GQ1iRHzoT",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-18zPxeJ9yQlTeaXDdsi-E-c8GQ1iRHzoT",
+   "assets": 24
+  },
+  {
+   "id": 768,
+   "name": "Motion Bro Bundle for After Effects - 5000 Transitions",
+   "url": "https://drive.google.com/drive/folders/1f63zN2D7jNQvdWivVcfLLj_V48PrLWdD",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1f63zN2D7jNQvdWivVcfLLj_V48PrLWdD",
+   "last_error": "incomplete_processing (1 failed)"
   }
  ]
 }
