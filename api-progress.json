@@ -6463,9 +6463,10 @@
    "id": 761,
    "name": "iNeuron.ai - Cyber Security Masters",
    "url": "https://drive.google.com/drive/folders/1AAs5Sw7awnMowi831dM_5HstEMm7Ayly",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
-   "last_error": "worker_aborted_or_timed_out"
+   "last_error": "incomplete_download (40/42 failed)",
+   "tag": "drive-1AAs5Sw7awnMowi831dM_5HstEMm7Ayly"
   },
   {
    "id": 762,
@@ -6480,7 +6481,7 @@
    "id": 763,
    "name": "Jumma Reels + Islamic Urdu Quotes",
    "url": "https://drive.google.com/drive/folders/1YRcD0c5hpc5HTdzURi5wkNwN8ddQMf98",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1YRcD0c5hpc5HTdzURi5wkNwN8ddQMf98",
    "last_error": "no_videos_found"
@@ -6525,10 +6526,126 @@
    "id": 768,
    "name": "Motion Bro Bundle for After Effects - 5000 Transitions",
    "url": "https://drive.google.com/drive/folders/1f63zN2D7jNQvdWivVcfLLj_V48PrLWdD",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1f63zN2D7jNQvdWivVcfLLj_V48PrLWdD",
-   "last_error": "incomplete_processing (1 failed)"
+   "last_error": "incomplete_download (11/15 failed)"
+  },
+  {
+   "id": 769,
+   "name": "MS OFFICE COURSE",
+   "url": "https://drive.google.com/drive/folders/12gX-aohbbIyhef8NGdX1OrDre87iUR01",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-12gX-aohbbIyhef8NGdX1OrDre87iUR01",
+   "last_error": "incomplete_download (21/25 failed)"
+  },
+  {
+   "id": 770,
+   "name": "25 Professional Voice Over Course In Urdu",
+   "url": "https://drive.google.com/drive/folders/1eNu5qXvkDHfCy_Q_mbcA5Cxryc6YjGzu",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1eNu5qXvkDHfCy_Q_mbcA5Cxryc6YjGzu",
+   "assets": 26
+  },
+  {
+   "id": 771,
+   "name": "27Paul James – Passive AI Money Machines",
+   "url": "https://drive.google.com/drive/folders/1O8PO6wsT-GGgkdGcouAB5ihz5r8uQ0Wy",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1O8PO6wsT-GGgkdGcouAB5ihz5r8uQ0Wy",
+   "assets": 99
+  },
+  {
+   "id": 772,
+   "name": "30 Master AI Prompting By Tech Burner",
+   "url": "https://drive.google.com/drive/folders/1IZ2PxmCK5YQQu4B_4kfcC4O258OGB96n",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1IZ2PxmCK5YQQu4B_4kfcC4O258OGB96n",
+   "assets": 25
+  },
+  {
+   "id": 773,
+   "name": "Nexlev - Youtube Automation",
+   "url": "https://drive.google.com/drive/folders/1vIyIUxFeyn1df2E0ypDKIWctVn9fhHY3",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1vIyIUxFeyn1df2E0ypDKIWctVn9fhHY3",
+   "last_error": "incomplete_download (95/98 failed)"
+  },
+  {
+   "id": 774,
+   "name": "33 JeremyB - Youtube Growth & Automation Mastery Bundle",
+   "url": "https://drive.google.com/drive/folders/16Nqjpa9q0AS7uyGUGRLZFoBovLIUBl6a",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-16Nqjpa9q0AS7uyGUGRLZFoBovLIUBl6a",
+   "last_error": "incomplete_download (7/75 failed)"
+  },
+  {
+   "id": 775,
+   "name": "Online Digital Marketing Course",
+   "url": "https://drive.google.com/drive/folders/1XcgkZrBzVuDHPZa3QGDdQfO1rugn5Dd9",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1XcgkZrBzVuDHPZa3QGDdQfO1rugn5Dd9",
+   "last_error": "incomplete_download (40/46 failed)"
+  },
+  {
+   "id": 776,
+   "name": "Professional Voice Over Course In Urdu",
+   "url": "https://drive.google.com/drive/folders/1PvfFnY95z-ZSiLs6OmsY8fyT8CehNopW",
+   "status": "duplicate",
+   "duplicate_of": "title:professional voice over course in urdu",
+   "attempts": 0
+  },
+  {
+   "id": 777,
+   "name": "Sheikh Zaheer Abbas Course",
+   "url": "https://drive.google.com/drive/folders/1EUVfdG7OUsvaCNnwZDKnZ7FqcVqcPymM",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1EUVfdG7OUsvaCNnwZDKnZ7FqcVqcPymM",
+   "last_error": "incomplete_download (2/2 failed)"
+  },
+  {
+   "id": 778,
+   "name": "Sheryians Coding School - Front-End Domination",
+   "url": "https://drive.google.com/drive/folders/17CipdgPB6VkJULpWGWhvkKHSvKQFawwz",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-17CipdgPB6VkJULpWGWhvkKHSvKQFawwz",
+   "last_error": "no_videos_found"
+  },
+  {
+   "id": 779,
+   "name": "Shopify Drop Shipping Course",
+   "url": "https://drive.google.com/drive/folders/1zjiU24eFfOtSrNPaRVpUMa_y4mtGeSVU",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1zjiU24eFfOtSrNPaRVpUMa_y4mtGeSVU",
+   "last_error": "incomplete_download (17/17 failed)"
+  },
+  {
+   "id": 780,
+   "name": "37 ECOMMERCE OUTSET",
+   "url": "https://drive.google.com/drive/folders/1ok4H_mAJNs2Jw0hKeiBwj_XVM5Gfkgcx",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1ok4H_mAJNs2Jw0hKeiBwj_XVM5Gfkgcx",
+   "assets": 35
+  },
+  {
+   "id": 781,
+   "name": "Social Media Video Editing With Premiere Pro Canva Filmora",
+   "url": "https://drive.google.com/drive/folders/1F3MkDCj5k0cWJVFIOf0vcUUmAw0oNS8Z",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1F3MkDCj5k0cWJVFIOf0vcUUmAw0oNS8Z",
+   "last_error": "incomplete_download (19/19 failed)"
   }
  ]
 }
