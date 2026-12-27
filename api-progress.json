@@ -6651,7 +6651,7 @@
    "id": 782,
    "name": "Stock Market course for Beginners a complete guide",
    "url": "https://drive.google.com/drive/folders/1TMhWbZ8oN2wg79ZQh1hKG_2myFTHhS2D",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1TMhWbZ8oN2wg79ZQh1hKG_2myFTHhS2D",
    "last_error": "incomplete_download (22/22 failed)"
@@ -6660,7 +6660,7 @@
    "id": 783,
    "name": "StudioPlanet Animated Fonts Bundle",
    "url": "https://drive.google.com/drive/folders/1BPR3lBR5-4Bu0Pb45k_cYjn6hSqWaepf",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1BPR3lBR5-4Bu0Pb45k_cYjn6hSqWaepf",
    "last_error": "incomplete_download (1/1 failed)"
@@ -6669,7 +6669,7 @@
    "id": 784,
    "name": "40 eCommerce Website",
    "url": "https://drive.google.com/drive/folders/19W_P-lOgPIyBZczVWk7-c57PWwrxr3QN",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-19W_P-lOgPIyBZczVWk7-c57PWwrxr3QN",
    "last_error": "incomplete_download (1/1 failed)"
@@ -6678,7 +6678,7 @@
    "id": 785,
    "name": "Talha Reviews Shopify Course",
    "url": "https://drive.google.com/drive/folders/10iQXrWcWbq9orrm88SkntLTJ5UJSNSTn",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-10iQXrWcWbq9orrm88SkntLTJ5UJSNSTn",
    "last_error": "incomplete_download (17/17 failed)"
@@ -6687,7 +6687,7 @@
    "id": 786,
    "name": "41 Editing With Rachit",
    "url": "https://drive.google.com/drive/folders/1zDJrXHQJ8UjCgOVp0BqLTFIX4BtirOFi",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1zDJrXHQJ8UjCgOVp0BqLTFIX4BtirOFi",
    "last_error": "incomplete_download (14/14 failed)"
@@ -6696,10 +6696,10 @@
    "id": 787,
    "name": "LUKE BELMAR — FULL CAPITAL CLUB",
    "url": "https://drive.google.com/drive/folders/162oBVbahopPyqUnCSfYhcSLtMLhY9bSz",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-162oBVbahopPyqUnCSfYhcSLtMLhY9bSz",
-   "last_error": "incomplete_download (194/214 failed)"
+   "last_error": "incomplete_download (214/214 failed)"
   },
   {
    "id": 788,
@@ -6709,6 +6709,95 @@
    "status": "done",
    "tag": "drive-1gOXyzRwqlUY5-X6MHExevmtkDddlZh7C",
    "assets": 15
+  },
+  {
+   "id": 789,
+   "name": "Shahid Anwar's Mentorship Program",
+   "url": "https://drive.google.com/drive/folders/1c2jMsbIlrj3owbKAoI3fZCSSTCdt0YUl",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1c2jMsbIlrj3owbKAoI3fZCSSTCdt0YUl",
+   "last_error": "incomplete_download (178/226 failed)"
+  },
+  {
+   "id": 790,
+   "name": "LEARN HOW TO CREATE TIKTOK VIRAL CONTENT",
+   "url": "https://drive.google.com/drive/folders/1hbdcf-T3t4U3CfWXOFsfS1HdhBZtDeai",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1hbdcf-T3t4U3CfWXOFsfS1HdhBZtDeai",
+   "last_error": "incomplete_download (37/38 failed)"
+  },
+  {
+   "id": 791,
+   "name": "Crypto Courses",
+   "url": "https://drive.google.com/drive/folders/1z30WzB56V-7PV_wxD9Vd7clpD6-hiUIs",
+   "status": "duplicate",
+   "duplicate_of": "failed_drive:1z30WzB56V-7PV_wxD9Vd7clpD6-hiUIs",
+   "attempts": 0
+  },
+  {
+   "id": 792,
+   "name": "Bilal EDU Latest 3 Courses",
+   "url": "https://drive.google.com/drive/folders/1qc4-c0hbUWjT8zm7CV7poDyso-SetdY5",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1qc4-c0hbUWjT8zm7CV7poDyso-SetdY5",
+   "last_error": "incomplete_download (3/3 failed)"
+  },
+  {
+   "id": 793,
+   "name": "TikTok SEO",
+   "url": "https://drive.google.com/drive/folders/1EZDZvyKI62KnK8KZilypRe5wf-yHiseP",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1EZDZvyKI62KnK8KZilypRe5wf-yHiseP",
+   "last_error": "incomplete_download (6/7 failed)"
+  },
+  {
+   "id": 794,
+   "name": "Alexunder Hess – The Landing Page Mastery",
+   "url": "https://drive.google.com/drive/folders/1BpfVFpUwLKdgTK3h5tMCosWSMvCZ1Jij",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1BpfVFpUwLKdgTK3h5tMCosWSMvCZ1Jij",
+   "last_error": "incomplete_download (15/15 failed)"
+  },
+  {
+   "id": 795,
+   "name": "Camtasia Mastery: Beginner to Pro in Video Editing",
+   "url": "https://drive.google.com/drive/folders/1jV9CZeI0p1TjhpYMgu2iTdRToywfrxsB",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1jV9CZeI0p1TjhpYMgu2iTdRToywfrxsB",
+   "last_error": "incomplete_download (24/24 failed)"
+  },
+  {
+   "id": 796,
+   "name": "DeepFakes Masterclass",
+   "url": "https://drive.google.com/drive/folders/11O7jBV6_rpSJ5CT8cI752OyUEzpqKltG",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-11O7jBV6_rpSJ5CT8cI752OyUEzpqKltG",
+   "last_error": "incomplete_download (6/6 failed)"
+  },
+  {
+   "id": 797,
+   "name": "Trading Busters - London Strategy 2024_",
+   "url": "https://drive.google.com/drive/folders/1bSsj7Z6lU-HYcYNsd20_VuB_xL3jGEr-",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1bSsj7Z6lU-HYcYNsd20_VuB_xL3jGEr-",
+   "last_error": "incomplete_download (3/3 failed)"
+  },
+  {
+   "id": 798,
+   "name": "Charlie Morgan - E.G",
+   "url": "https://drive.google.com/drive/folders/1nQ1mIQszyrKzoy53AUZswfakQQ5_4zMl",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1nQ1mIQszyrKzoy53AUZswfakQQ5_4zMl",
+   "last_error": "incomplete_download (386/387 failed)"
   }
  ]
 }
