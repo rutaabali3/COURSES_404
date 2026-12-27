@@ -6803,55 +6803,136 @@
    "id": 799,
    "name": "SOCIAL MEDIA MARKETING COURSE",
    "url": "https://drive.google.com/drive/folders/1fFPe6UFYUzGeeI4oFVPpACf5egcM9u-R",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1fFPe6UFYUzGeeI4oFVPpACf5egcM9u-R",
-   "last_error": "incomplete_download (50/50 failed)"
+   "last_error": "incomplete_download (16/50 failed)"
   },
   {
    "id": 800,
    "name": "Course By Ask Jamal",
    "url": "https://drive.google.com/drive/folders/1g4ZndqEBZm725ieyqd1TQgSrIfxxdx3h",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1g4ZndqEBZm725ieyqd1TQgSrIfxxdx3h",
-   "last_error": "incomplete_download (12/12 failed)"
+   "assets": 12
   },
   {
    "id": 801,
    "name": "Justin Goff - Crypto Training",
    "url": "https://drive.google.com/drive/folders/1liIW-U4ZvOZwoEU0KEBHJslHlWex5TPo",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1liIW-U4ZvOZwoEU0KEBHJslHlWex5TPo",
-   "last_error": "incomplete_download (3/3 failed)"
+   "assets": 3
   },
   {
    "id": 802,
    "name": "Magnates Media – The YouTube Business Blueprint",
    "url": "https://drive.google.com/drive/folders/1gWrnqMjXQ4KoR4WAZ7sK9np0MHje2aYA",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1gWrnqMjXQ4KoR4WAZ7sK9np0MHje2aYA",
-   "last_error": "incomplete_download (7/7 failed)"
+   "last_error": "no_videos_found"
   },
   {
    "id": 803,
    "name": "BLOGGING COURSE BY HISHAM SARWAR",
    "url": "https://drive.google.com/drive/folders/1_ypQISRdoB6ERRJoajrk-JA_lC2vr6Mr",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1_ypQISRdoB6ERRJoajrk-JA_lC2vr6Mr",
-   "last_error": "incomplete_download (18/18 failed)"
+   "assets": 18
   },
   {
    "id": 804,
    "name": "EBAY COURSE",
    "url": "https://drive.google.com/drive/folders/1PctsPpwPIETajsqTThWUi1-DEtVO8wtf",
+   "attempts": 2,
+   "status": "done",
+   "tag": "drive-1PctsPpwPIETajsqTThWUi1-DEtVO8wtf",
+   "assets": 9
+  },
+  {
+   "id": 805,
+   "name": "Freelance Instagram Influencer Research Job by HBA Services",
+   "url": "https://drive.google.com/drive/folders/1cW_Fz6LoPkd6kzh4CZEsOQy3fVRqarEW",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1cW_Fz6LoPkd6kzh4CZEsOQy3fVRqarEW",
+   "assets": 10
+  },
+  {
+   "id": 806,
+   "name": "LWE AMAZON COURSE",
+   "url": "https://drive.google.com/drive/folders/12eQ7JAuhAh_BvE_f2_JGMw_lyKubovWW",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-12eQ7JAuhAh_BvE_f2_JGMw_lyKubovWW",
+   "assets": 19
+  },
+  {
+   "id": 807,
+   "name": "AI Guy Academy",
+   "url": "https://drive.google.com/drive/folders/1iIEpaoq8baIw9U2HCe3fv1W2VvM2UcVz",
    "attempts": 1,
    "status": "failed",
-   "tag": "drive-1PctsPpwPIETajsqTThWUi1-DEtVO8wtf",
-   "last_error": "incomplete_download (9/9 failed)"
+   "tag": "drive-1iIEpaoq8baIw9U2HCe3fv1W2VvM2UcVz",
+   "last_error": "incomplete_download (143/217 failed)"
+  },
+  {
+   "id": 808,
+   "name": "Kazi Zafar Ahmad Sabbir Video Editing",
+   "url": "https://drive.google.com/drive/folders/1n9IhW8GIX877seTN1kWArTHQ-mkH_d69",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1n9IhW8GIX877seTN1kWArTHQ-mkH_d69",
+   "assets": 41
+  },
+  {
+   "id": 809,
+   "name": "Imran Zayn Youtube Copyright Course",
+   "url": "https://drive.google.com/drive/folders/1Xorp0j59g0IcuNgDmcnkztUB0Rnw7s0h",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1Xorp0j59g0IcuNgDmcnkztUB0Rnw7s0h",
+   "last_error": "incomplete_processing (3 failed)"
+  },
+  {
+   "id": 810,
+   "name": "Hayden Hillier Video Editing Course",
+   "url": "https://drive.google.com/drive/folders/1HS3y_1J3jy9N_07fku6mzBG1Gg6jS2KZ",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1HS3y_1J3jy9N_07fku6mzBG1Gg6jS2KZ",
+   "last_error": "incomplete_download (8/40 failed)"
+  },
+  {
+   "id": 811,
+   "name": "Stefan Georgi - TikTok Shop Sales Machine",
+   "url": "https://drive.google.com/drive/folders/11TKHLeO3kTvQXhNOmdp4IP18yGqc3-BQ",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-11TKHLeO3kTvQXhNOmdp4IP18yGqc3-BQ",
+   "last_error": "incomplete_download (5/23 failed)"
+  },
+  {
+   "id": 812,
+   "name": "The_Ultimate_Drawing_Course_Beginner_to_Advanced-Jaysen_Batchelor_Quinton-",
+   "url": "https://drive.google.com/drive/folders/1K4NIKlo9hWodsVqwZpkgaY16f6653iW8",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1K4NIKlo9hWodsVqwZpkgaY16f6653iW8",
+   "last_error": "incomplete_download (56/126 failed)"
+  },
+  {
+   "id": 813,
+   "name": "Become a Side-Gig Copywriter in 6 Days",
+   "url": "https://drive.google.com/drive/folders/1Rb4j-YEFV0yWH-nXuIqmA-kXuSgGo0BX",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1Rb4j-YEFV0yWH-nXuIqmA-kXuSgGo0BX",
+   "last_error": "incomplete_download (2/10 failed)"
   }
  ]
 }
