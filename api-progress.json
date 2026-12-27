@@ -6875,10 +6875,10 @@
    "id": 807,
    "name": "AI Guy Academy",
    "url": "https://drive.google.com/drive/folders/1iIEpaoq8baIw9U2HCe3fv1W2VvM2UcVz",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1iIEpaoq8baIw9U2HCe3fv1W2VvM2UcVz",
-   "last_error": "incomplete_download (143/217 failed)"
+   "last_error": "incomplete_download (217/217 failed)"
   },
   {
    "id": 808,
@@ -6893,46 +6893,127 @@
    "id": 809,
    "name": "Imran Zayn Youtube Copyright Course",
    "url": "https://drive.google.com/drive/folders/1Xorp0j59g0IcuNgDmcnkztUB0Rnw7s0h",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1Xorp0j59g0IcuNgDmcnkztUB0Rnw7s0h",
-   "last_error": "incomplete_processing (3 failed)"
+   "last_error": "incomplete_download (3/3 failed)"
   },
   {
    "id": 810,
    "name": "Hayden Hillier Video Editing Course",
    "url": "https://drive.google.com/drive/folders/1HS3y_1J3jy9N_07fku6mzBG1Gg6jS2KZ",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1HS3y_1J3jy9N_07fku6mzBG1Gg6jS2KZ",
-   "last_error": "incomplete_download (8/40 failed)"
+   "last_error": "incomplete_download (39/40 failed)"
   },
   {
    "id": 811,
    "name": "Stefan Georgi - TikTok Shop Sales Machine",
    "url": "https://drive.google.com/drive/folders/11TKHLeO3kTvQXhNOmdp4IP18yGqc3-BQ",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-11TKHLeO3kTvQXhNOmdp4IP18yGqc3-BQ",
-   "last_error": "incomplete_download (5/23 failed)"
+   "last_error": "incomplete_download (21/23 failed)"
   },
   {
    "id": 812,
    "name": "The_Ultimate_Drawing_Course_Beginner_to_Advanced-Jaysen_Batchelor_Quinton-",
    "url": "https://drive.google.com/drive/folders/1K4NIKlo9hWodsVqwZpkgaY16f6653iW8",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1K4NIKlo9hWodsVqwZpkgaY16f6653iW8",
-   "last_error": "incomplete_download (56/126 failed)"
+   "last_error": "incomplete_download (115/126 failed)"
   },
   {
    "id": 813,
    "name": "Become a Side-Gig Copywriter in 6 Days",
    "url": "https://drive.google.com/drive/folders/1Rb4j-YEFV0yWH-nXuIqmA-kXuSgGo0BX",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1Rb4j-YEFV0yWH-nXuIqmA-kXuSgGo0BX",
-   "last_error": "incomplete_download (2/10 failed)"
+   "last_error": "incomplete_download (10/10 failed)"
+  },
+  {
+   "id": 814,
+   "name": "AI and Automation for Digital Marketers and Content Creators",
+   "url": "https://drive.google.com/drive/folders/1m_r0QIVfuHjUt2BG__3cPa_Nfcre0mNQ",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1m_r0QIVfuHjUt2BG__3cPa_Nfcre0mNQ",
+   "last_error": "incomplete_download (9/9 failed)"
+  },
+  {
+   "id": 815,
+   "name": "Tharun Speaks Video Editing [UPDATED]",
+   "url": "https://drive.google.com/drive/folders/1VKWC9o2oclxvsDDaWYWecdtP6FaRm9HK",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1VKWC9o2oclxvsDDaWYWecdtP6FaRm9HK",
+   "last_error": "incomplete_download (93/734 failed)"
+  },
+  {
+   "id": 816,
+   "name": "3D Animation in After Effects",
+   "url": "https://drive.google.com/drive/folders/12K3mzcRJItBFBA0aQcd7t7cO8PU3oAXD",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-12K3mzcRJItBFBA0aQcd7t7cO8PU3oAXD",
+   "last_error": "incomplete_download (1/1 failed)"
+  },
+  {
+   "id": 817,
+   "name": "Sartaj Rehman Trading",
+   "url": "https://drive.google.com/drive/folders/1X3RTNXlzAJrP73MlYS2qyfIJGu2oUJrX",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1X3RTNXlzAJrP73MlYS2qyfIJGu2oUJrX",
+   "last_error": "incomplete_download (14/14 failed)"
+  },
+  {
+   "id": 818,
+   "name": "6 HLD Batch 2 - High Level System Design",
+   "url": "https://drive.google.com/drive/folders/1qLPgu5kdhKZ1bMpxrI0cjfWtE2lc63ZS",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1qLPgu5kdhKZ1bMpxrI0cjfWtE2lc63ZS",
+   "last_error": "incomplete_download (16/16 failed)"
+  },
+  {
+   "id": 819,
+   "name": "The Data Scientist's Toolbox - Moad HANI",
+   "url": "https://drive.google.com/drive/folders/1MLLwWCE70OzlYMjFDs0kRpoyRptsTenb",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1MLLwWCE70OzlYMjFDs0kRpoyRptsTenb",
+   "last_error": "no_videos_found"
+  },
+  {
+   "id": 820,
+   "name": "David Kollar - Max Conversion Shopify Course",
+   "url": "https://drive.google.com/drive/folders/1uFmGWBrIzYwM6PCnOqcCwEBXGvsqpWoD",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1uFmGWBrIzYwM6PCnOqcCwEBXGvsqpWoD",
+   "last_error": "incomplete_download (26/26 failed)"
+  },
+  {
+   "id": 821,
+   "name": "Tinytapes – THE ULTIMATE EDITING PACK BUNDLE",
+   "url": "https://drive.google.com/drive/folders/1BblpAC315BLG5D0_MbJDLqZ80ZheQ0Qd",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1BblpAC315BLG5D0_MbJDLqZ80ZheQ0Qd",
+   "last_error": "no_videos_found"
+  },
+  {
+   "id": 822,
+   "name": "Affiliate Marketing Course - Finance Simple",
+   "url": "https://drive.google.com/drive/folders/1UqKWG4bGBMs7UrB5BemuiUFkTBEGpr27",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1UqKWG4bGBMs7UrB5BemuiUFkTBEGpr27",
+   "last_error": "incomplete_download (30/30 failed)"
   }
  ]
 }
