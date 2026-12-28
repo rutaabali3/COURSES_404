@@ -7082,10 +7082,10 @@
    "id": 830,
    "name": "10 Java with DSA and System Design 2.0",
    "url": "https://drive.google.com/drive/folders/1qlTNxk4fPlexmtbly2p0-Rm0F8cd3tYJ",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1qlTNxk4fPlexmtbly2p0-Rm0F8cd3tYJ",
-   "last_error": "incomplete_download (107/182 failed)"
+   "last_error": "incomplete_download (182/182 failed)"
   },
   {
    "id": 831,
@@ -7118,10 +7118,10 @@
    "id": 834,
    "name": "11 Lana Sova - Rapid Email Mastery Course",
    "url": "https://drive.google.com/drive/folders/12tbeQh_d1LO3fhNCZJm_7OccxV4yGw-J",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-12tbeQh_d1LO3fhNCZJm_7OccxV4yGw-J",
-   "last_error": "incomplete_processing (1 failed)"
+   "last_error": "incomplete_download (46/48 failed)"
   },
   {
    "id": 835,
@@ -7136,7 +7136,7 @@
    "id": 836,
    "name": "WerkStrich – Zeichnen fürs Handwerk",
    "url": "https://drive.google.com/drive/folders/1Mo9CzHFdBYOTOg7RnlMm55dAZzTtbs2m",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1Mo9CzHFdBYOTOg7RnlMm55dAZzTtbs2m",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1Mo9CzHFdBYOTOg7RnlMm55dAZzTtbs2m (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
@@ -7145,10 +7145,125 @@
    "id": 837,
    "name": "Vikash Chaudhary",
    "url": "https://drive.google.com/drive/folders/1olXjaHgY-3frGmDX2z35bNjv7HJUlicW",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1olXjaHgY-3frGmDX2z35bNjv7HJUlicW",
    "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1olXjaHgY-3frGmDX2z35bNjv7HJUlicW (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 838,
+   "name": "Easy Figma Animations to Stand Out on Social Media",
+   "url": "https://drive.google.com/drive/folders/1wp60Ba-uugxTWn2UHGZolG6DrgrCL11b",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1wp60Ba-uugxTWn2UHGZolG6DrgrCL11b",
+   "last_error": "incomplete_download (15/15 failed)"
+  },
+  {
+   "id": 839,
+   "name": "12 Linkedln Full Course",
+   "url": "https://drive.google.com/drive/folders/1RzP3lgTclMGCdVq4Xy_0Za_XfeI235_A",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1RzP3lgTclMGCdVq4Xy_0Za_XfeI235_A",
+   "last_error": "incomplete_download (1/1 failed)"
+  },
+  {
+   "id": 840,
+   "name": "Laanscapes-Processing.Mega.Bundle",
+   "url": "https://drive.google.com/drive/folders/1NfxFCGJdY3ffqztCoYwoD87KE-wk4FTT",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1NfxFCGJdY3ffqztCoYwoD87KE-wk4FTT",
+   "last_error": "incomplete_processing (1 failed)"
+  },
+  {
+   "id": 841,
+   "name": "Umer Qureshi Course",
+   "url": "https://drive.google.com/drive/folders/1E8TXU8wsh1-BWAjyB81vshB9hJydkIAE",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1E8TXU8wsh1-BWAjyB81vshB9hJydkIAE",
+   "last_error": "incomplete_download (26/26 failed)"
+  },
+  {
+   "id": 842,
+   "name": "Saad Hashmani H University Shopify Course",
+   "url": "https://drive.google.com/drive/folders/1hXlsChhppFfJvd2tct0_gf2dG9tVUgUi",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1hXlsChhppFfJvd2tct0_gf2dG9tVUgUi",
+   "assets": 9
+  },
+  {
+   "id": 843,
+   "name": "Amazon Wholesale By Saad Hashmani",
+   "url": "https://drive.google.com/drive/folders/1hsMpFKwWFd1iJFjAQ43cUeRwdIB51Vmw",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1hsMpFKwWFd1iJFjAQ43cUeRwdIB51Vmw",
+   "assets": 12
+  },
+  {
+   "id": 844,
+   "name": "EBAY COURSE",
+   "url": "https://drive.google.com/drive/folders/1us3K6-JpbaTJneH2FgAk5jak2poRVNps",
+   "status": "duplicate",
+   "duplicate_of": "title:ebay course",
+   "attempts": 0
+  },
+  {
+   "id": 845,
+   "name": "David Kollar - Max Conversion Shopify Course",
+   "url": "https://drive.google.com/drive/folders/1miaJz1XCp82rgK0jHQVIKjND4aNwdzkK",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1miaJz1XCp82rgK0jHQVIKjND4aNwdzkK",
+   "assets": 12
+  },
+  {
+   "id": 846,
+   "name": "Ultimate Sales Mastery Course By Ask Jamal",
+   "url": "https://drive.google.com/drive/folders/1SPhnngughzF5ElRWZRCWgUn1qrEUcEsY",
+   "status": "duplicate",
+   "duplicate_of": "title:ultimate sales mastery course by ask jamal",
+   "attempts": 0
+  },
+  {
+   "id": 847,
+   "name": "HAMza ALI FACEBOOK ADS COURSES",
+   "url": "https://drive.google.com/drive/folders/1BfIW5hO4HsYLG0n0SNjn_fFigSc9D94T",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1BfIW5hO4HsYLG0n0SNjn_fFigSc9D94T",
+   "assets": 90
+  },
+  {
+   "id": 848,
+   "name": "Chad Salesman",
+   "url": "https://drive.google.com/drive/folders/1P01mqag8XyHej9nJBYJqIRQVNZtRnuho",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1P01mqag8XyHej9nJBYJqIRQVNZtRnuho",
+   "assets": 20
+  },
+  {
+   "id": 849,
+   "name": "Shopify Dropshipping By Engineering Digital India",
+   "url": "https://drive.google.com/drive/folders/1q-qKiOvVqZtE_HVQAiNN8e9mGCX9xT-2",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1q-qKiOvVqZtE_HVQAiNN8e9mGCX9xT-2",
+   "assets": 1
+  },
+  {
+   "id": 850,
+   "name": "shopify complete course by Raza Business School",
+   "url": "https://drive.google.com/drive/folders/1X60DHYUQeuz5Pjpc1Aw3zM0uSFi36JA8",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1X60DHYUQeuz5Pjpc1Aw3zM0uSFi36JA8",
+   "assets": 1
   }
  ]
 }
