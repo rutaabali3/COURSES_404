@@ -7019,55 +7019,136 @@
    "id": 823,
    "name": "1 Waqar Zaka School (Latest Updated)",
    "url": "https://drive.google.com/drive/folders/1F3Yfar9OPt4kUeZ4tKcTG0u9eQ_RBXsD",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1F3Yfar9OPt4kUeZ4tKcTG0u9eQ_RBXsD",
-   "last_error": "incomplete_download (218/218 failed)"
+   "last_error": "incomplete_download (100/218 failed)"
   },
   {
    "id": 824,
    "name": "Meredith Cancilla – Dream Big Designer",
    "url": "https://drive.google.com/drive/folders/1C2_pqI1XZmAIlr0EAxebf8IzgRursU2Z",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1C2_pqI1XZmAIlr0EAxebf8IzgRursU2Z",
-   "last_error": "incomplete_download (128/128 failed)"
+   "assets": 49
   },
   {
    "id": 825,
    "name": "3 ALPHA CODING BATCH (3.0) By Apna College",
    "url": "https://drive.google.com/drive/folders/1dCDTT-Hz5XgoOG70hWoahJPwO8BJFaKq",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1dCDTT-Hz5XgoOG70hWoahJPwO8BJFaKq",
-   "last_error": "incomplete_download (108/108 failed)"
+   "last_error": "incomplete_download (49/108 failed)"
   },
   {
    "id": 826,
    "name": "4D Copywriting Academy",
    "url": "https://drive.google.com/drive/folders/1Fo6H466YhtPVA8lZ3IzFHKWYhiBF36-a",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1Fo6H466YhtPVA8lZ3IzFHKWYhiBF36-a",
-   "last_error": "incomplete_download (181/181 failed)"
+   "last_error": "incomplete_download (113/181 failed)"
   },
   {
    "id": 827,
    "name": "2 Delta Full Stack Web Development By Apna College",
    "url": "https://drive.google.com/drive/folders/1irISRQoW-JOOdWwGJxOVX_MBso_jdfR4",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1irISRQoW-JOOdWwGJxOVX_MBso_jdfR4",
-   "last_error": "incomplete_download (165/165 failed)"
+   "last_error": "incomplete_download (91/165 failed)"
   },
   {
    "id": 828,
    "name": "The Complete WordPress Website Course",
    "url": "https://drive.google.com/drive/folders/1r7jXGIaEAixjmWkUNwyBAWX8ZPLaqBY5",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1r7jXGIaEAixjmWkUNwyBAWX8ZPLaqBY5",
-   "last_error": "incomplete_download (392/392 failed)"
+   "last_error": "incomplete_download (176/392 failed)"
+  },
+  {
+   "id": 829,
+   "name": "44 Fountain Of Craft ( Shopify Course)",
+   "url": "https://drive.google.com/drive/folders/1svQPkpzE-ltsbGd-IMbN4SWMVvnEFJfu",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1svQPkpzE-ltsbGd-IMbN4SWMVvnEFJfu",
+   "assets": 13
+  },
+  {
+   "id": 830,
+   "name": "10 Java with DSA and System Design 2.0",
+   "url": "https://drive.google.com/drive/folders/1qlTNxk4fPlexmtbly2p0-Rm0F8cd3tYJ",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1qlTNxk4fPlexmtbly2p0-Rm0F8cd3tYJ",
+   "last_error": "incomplete_download (107/182 failed)"
+  },
+  {
+   "id": 831,
+   "name": "13 Marketing Mindset By Ashutosh Pratihast",
+   "url": "https://drive.google.com/drive/folders/1q2XMsaTTCxg3CJACs5FG5HDn_culr57C",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1q2XMsaTTCxg3CJACs5FG5HDn_culr57C",
+   "assets": 9
+  },
+  {
+   "id": 832,
+   "name": "1 Waqar Zaka School Private Group Lectures On Crypto 2024",
+   "url": "https://drive.google.com/drive/folders/11MZaIlue6BMavXnqCwPhin29Hv-bCqiJ",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-11MZaIlue6BMavXnqCwPhin29Hv-bCqiJ",
+   "assets": 82
+  },
+  {
+   "id": 833,
+   "name": "Full Stack Web Development using Python",
+   "url": "https://drive.google.com/drive/folders/1o92I_oKrLUsSGEAiMiyhx6beEBmesXL5",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1o92I_oKrLUsSGEAiMiyhx6beEBmesXL5",
+   "assets": 173
+  },
+  {
+   "id": 834,
+   "name": "11 Lana Sova - Rapid Email Mastery Course",
+   "url": "https://drive.google.com/drive/folders/12tbeQh_d1LO3fhNCZJm_7OccxV4yGw-J",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-12tbeQh_d1LO3fhNCZJm_7OccxV4yGw-J",
+   "last_error": "incomplete_processing (1 failed)"
+  },
+  {
+   "id": 835,
+   "name": "3 WordPress Theme Development with Bootstrap in Urdu Hindi",
+   "url": "https://drive.google.com/drive/folders/15b7uxJ_Ru8ceprkwPXGk5Ge1e9DxDUBw",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-15b7uxJ_Ru8ceprkwPXGk5Ge1e9DxDUBw",
+   "assets": 23
+  },
+  {
+   "id": 836,
+   "name": "WerkStrich – Zeichnen fürs Handwerk",
+   "url": "https://drive.google.com/drive/folders/1Mo9CzHFdBYOTOg7RnlMm55dAZzTtbs2m",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1Mo9CzHFdBYOTOg7RnlMm55dAZzTtbs2m",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1Mo9CzHFdBYOTOg7RnlMm55dAZzTtbs2m (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
+  },
+  {
+   "id": 837,
+   "name": "Vikash Chaudhary",
+   "url": "https://drive.google.com/drive/folders/1olXjaHgY-3frGmDX2z35bNjv7HJUlicW",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1olXjaHgY-3frGmDX2z35bNjv7HJUlicW",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1olXjaHgY-3frGmDX2z35bNjv7HJUlicW (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   }
  ]
 }
