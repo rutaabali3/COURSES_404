@@ -6938,7 +6938,7 @@
    "id": 814,
    "name": "AI and Automation for Digital Marketers and Content Creators",
    "url": "https://drive.google.com/drive/folders/1m_r0QIVfuHjUt2BG__3cPa_Nfcre0mNQ",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1m_r0QIVfuHjUt2BG__3cPa_Nfcre0mNQ",
    "last_error": "incomplete_download (9/9 failed)"
@@ -6947,16 +6947,16 @@
    "id": 815,
    "name": "Tharun Speaks Video Editing [UPDATED]",
    "url": "https://drive.google.com/drive/folders/1VKWC9o2oclxvsDDaWYWecdtP6FaRm9HK",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1VKWC9o2oclxvsDDaWYWecdtP6FaRm9HK",
-   "last_error": "incomplete_download (93/734 failed)"
+   "last_error": "incomplete_download (717/734 failed)"
   },
   {
    "id": 816,
    "name": "3D Animation in After Effects",
    "url": "https://drive.google.com/drive/folders/12K3mzcRJItBFBA0aQcd7t7cO8PU3oAXD",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-12K3mzcRJItBFBA0aQcd7t7cO8PU3oAXD",
    "last_error": "incomplete_download (1/1 failed)"
@@ -6965,7 +6965,7 @@
    "id": 817,
    "name": "Sartaj Rehman Trading",
    "url": "https://drive.google.com/drive/folders/1X3RTNXlzAJrP73MlYS2qyfIJGu2oUJrX",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1X3RTNXlzAJrP73MlYS2qyfIJGu2oUJrX",
    "last_error": "incomplete_download (14/14 failed)"
@@ -6974,7 +6974,7 @@
    "id": 818,
    "name": "6 HLD Batch 2 - High Level System Design",
    "url": "https://drive.google.com/drive/folders/1qLPgu5kdhKZ1bMpxrI0cjfWtE2lc63ZS",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1qLPgu5kdhKZ1bMpxrI0cjfWtE2lc63ZS",
    "last_error": "incomplete_download (16/16 failed)"
@@ -6983,16 +6983,16 @@
    "id": 819,
    "name": "The Data Scientist's Toolbox - Moad HANI",
    "url": "https://drive.google.com/drive/folders/1MLLwWCE70OzlYMjFDs0kRpoyRptsTenb",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1MLLwWCE70OzlYMjFDs0kRpoyRptsTenb",
-   "last_error": "no_videos_found"
+   "last_error": "incomplete_download (32/33 failed)"
   },
   {
    "id": 820,
    "name": "David Kollar - Max Conversion Shopify Course",
    "url": "https://drive.google.com/drive/folders/1uFmGWBrIzYwM6PCnOqcCwEBXGvsqpWoD",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1uFmGWBrIzYwM6PCnOqcCwEBXGvsqpWoD",
    "last_error": "incomplete_download (26/26 failed)"
@@ -7001,19 +7001,73 @@
    "id": 821,
    "name": "Tinytapes – THE ULTIMATE EDITING PACK BUNDLE",
    "url": "https://drive.google.com/drive/folders/1BblpAC315BLG5D0_MbJDLqZ80ZheQ0Qd",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1BblpAC315BLG5D0_MbJDLqZ80ZheQ0Qd",
-   "last_error": "no_videos_found"
+   "last_error": "incomplete_download (13/20 failed)"
   },
   {
    "id": 822,
    "name": "Affiliate Marketing Course - Finance Simple",
    "url": "https://drive.google.com/drive/folders/1UqKWG4bGBMs7UrB5BemuiUFkTBEGpr27",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1UqKWG4bGBMs7UrB5BemuiUFkTBEGpr27",
    "last_error": "incomplete_download (30/30 failed)"
+  },
+  {
+   "id": 823,
+   "name": "1 Waqar Zaka School (Latest Updated)",
+   "url": "https://drive.google.com/drive/folders/1F3Yfar9OPt4kUeZ4tKcTG0u9eQ_RBXsD",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1F3Yfar9OPt4kUeZ4tKcTG0u9eQ_RBXsD",
+   "last_error": "incomplete_download (218/218 failed)"
+  },
+  {
+   "id": 824,
+   "name": "Meredith Cancilla – Dream Big Designer",
+   "url": "https://drive.google.com/drive/folders/1C2_pqI1XZmAIlr0EAxebf8IzgRursU2Z",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1C2_pqI1XZmAIlr0EAxebf8IzgRursU2Z",
+   "last_error": "incomplete_download (128/128 failed)"
+  },
+  {
+   "id": 825,
+   "name": "3 ALPHA CODING BATCH (3.0) By Apna College",
+   "url": "https://drive.google.com/drive/folders/1dCDTT-Hz5XgoOG70hWoahJPwO8BJFaKq",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1dCDTT-Hz5XgoOG70hWoahJPwO8BJFaKq",
+   "last_error": "incomplete_download (108/108 failed)"
+  },
+  {
+   "id": 826,
+   "name": "4D Copywriting Academy",
+   "url": "https://drive.google.com/drive/folders/1Fo6H466YhtPVA8lZ3IzFHKWYhiBF36-a",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1Fo6H466YhtPVA8lZ3IzFHKWYhiBF36-a",
+   "last_error": "incomplete_download (181/181 failed)"
+  },
+  {
+   "id": 827,
+   "name": "2 Delta Full Stack Web Development By Apna College",
+   "url": "https://drive.google.com/drive/folders/1irISRQoW-JOOdWwGJxOVX_MBso_jdfR4",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1irISRQoW-JOOdWwGJxOVX_MBso_jdfR4",
+   "last_error": "incomplete_download (165/165 failed)"
+  },
+  {
+   "id": 828,
+   "name": "The Complete WordPress Website Course",
+   "url": "https://drive.google.com/drive/folders/1r7jXGIaEAixjmWkUNwyBAWX8ZPLaqBY5",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1r7jXGIaEAixjmWkUNwyBAWX8ZPLaqBY5",
+   "last_error": "incomplete_download (392/392 failed)"
   }
  ]
 }
