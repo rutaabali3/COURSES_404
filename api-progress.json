@@ -7154,7 +7154,7 @@
    "id": 838,
    "name": "Easy Figma Animations to Stand Out on Social Media",
    "url": "https://drive.google.com/drive/folders/1wp60Ba-uugxTWn2UHGZolG6DrgrCL11b",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1wp60Ba-uugxTWn2UHGZolG6DrgrCL11b",
    "last_error": "incomplete_download (15/15 failed)"
@@ -7163,7 +7163,7 @@
    "id": 839,
    "name": "12 Linkedln Full Course",
    "url": "https://drive.google.com/drive/folders/1RzP3lgTclMGCdVq4Xy_0Za_XfeI235_A",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1RzP3lgTclMGCdVq4Xy_0Za_XfeI235_A",
    "last_error": "incomplete_download (1/1 failed)"
@@ -7172,7 +7172,7 @@
    "id": 840,
    "name": "Laanscapes-Processing.Mega.Bundle",
    "url": "https://drive.google.com/drive/folders/1NfxFCGJdY3ffqztCoYwoD87KE-wk4FTT",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1NfxFCGJdY3ffqztCoYwoD87KE-wk4FTT",
    "last_error": "incomplete_processing (1 failed)"
@@ -7181,7 +7181,7 @@
    "id": 841,
    "name": "Umer Qureshi Course",
    "url": "https://drive.google.com/drive/folders/1E8TXU8wsh1-BWAjyB81vshB9hJydkIAE",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1E8TXU8wsh1-BWAjyB81vshB9hJydkIAE",
    "last_error": "incomplete_download (26/26 failed)"
@@ -7263,6 +7263,137 @@
    "attempts": 1,
    "status": "done",
    "tag": "drive-1X60DHYUQeuz5Pjpc1Aw3zM0uSFi36JA8",
+   "assets": 1
+  },
+  {
+   "id": 851,
+   "name": "Ecommerce SEO Bootcamp Course - from $0 to $10000 per Month",
+   "url": "https://drive.google.com/drive/folders/14B_r9-ODyaIReLB0pi9bT3ioon2Cg_Op",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-14B_r9-ODyaIReLB0pi9bT3ioon2Cg_Op",
+   "assets": 28
+  },
+  {
+   "id": 852,
+   "name": "IDM Digital Marketing Course",
+   "url": "https://drive.google.com/drive/folders/1zFDddhiNTxjExzunU4LP4qApcIc0rsC2",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1zFDddhiNTxjExzunU4LP4qApcIc0rsC2",
+   "assets": 41
+  },
+  {
+   "id": 853,
+   "name": "Amazon Business From Pakistan",
+   "url": "https://drive.google.com/drive/folders/1j3h3BYEdi4VdpRxKSvA4uy9RxsmuTe-0",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1j3h3BYEdi4VdpRxKSvA4uy9RxsmuTe-0",
+   "assets": 19
+  },
+  {
+   "id": 854,
+   "name": "Amazon FBA Global Selling - Shahid Anwar",
+   "url": "https://drive.google.com/drive/folders/1suYE3NmTlHbvdK_oV_igBEMkJPX3hvQE",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1suYE3NmTlHbvdK_oV_igBEMkJPX3hvQE",
+   "assets": 46
+  },
+  {
+   "id": 855,
+   "name": "Anas Ali Shopify Course",
+   "url": "https://drive.google.com/drive/folders/1PGfve6mEKGfwmEEbn018WqNOFjqb6eWD",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1PGfve6mEKGfwmEEbn018WqNOFjqb6eWD",
+   "assets": 8
+  },
+  {
+   "id": 856,
+   "name": "Ecom Surgent",
+   "url": "https://drive.google.com/drive/folders/18sKjRsR1eha4UU23_ettyw-KrtQKPF06",
+   "status": "duplicate",
+   "duplicate_of": "title:ecom surgent",
+   "attempts": 0
+  },
+  {
+   "id": 857,
+   "name": "Sidra Naseem Google Ads",
+   "url": "https://drive.google.com/drive/folders/19V6mH9Ojpp8o40nyAzqVaL_y8xZrFD-c",
+   "status": "duplicate",
+   "duplicate_of": "title:sidra naseem google ads",
+   "attempts": 0
+  },
+  {
+   "id": 858,
+   "name": "Shopify Drop-shipping",
+   "url": "https://drive.google.com/drive/folders/1B4-ZQ8qPIslbALIowJl-FjjcRk3yTCqM",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1B4-ZQ8qPIslbALIowJl-FjjcRk3yTCqM",
+   "assets": 34
+  },
+  {
+   "id": 859,
+   "name": "Make Money Affiliate Marketing",
+   "url": "https://drive.google.com/drive/folders/1RkeS9Bo093tHNi5fbsKvKdj7iIkr-cD9",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1RkeS9Bo093tHNi5fbsKvKdj7iIkr-cD9",
+   "assets": 8
+  },
+  {
+   "id": 860,
+   "name": "Facebook Ads Course",
+   "url": "https://drive.google.com/drive/folders/1j1_UFB4i8VD9Y_Yz_jAbWkBN8OCQ1NfZ",
+   "status": "duplicate",
+   "duplicate_of": "title:facebook ads course",
+   "attempts": 0
+  },
+  {
+   "id": 861,
+   "name": "Amazon Arbitrage Huzaifa Ali",
+   "url": "https://drive.google.com/drive/folders/1y-fQ_08WLM9mt8Prok2BKPj9O_Bk5v7k",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1y-fQ_08WLM9mt8Prok2BKPj9O_Bk5v7k",
+   "assets": 15
+  },
+  {
+   "id": 862,
+   "name": "Amazon Affiliate Marketing",
+   "url": "https://drive.google.com/drive/folders/1wu6THJywKb9yV_DWRQ1zVNHqaAzDjLub",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1wu6THJywKb9yV_DWRQ1zVNHqaAzDjLub",
+   "assets": 1
+  },
+  {
+   "id": 863,
+   "name": "amazon VA Course",
+   "url": "https://drive.google.com/drive/folders/1GluTX8XEM-3wy7dF8p76slYXkILaMChT",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1GluTX8XEM-3wy7dF8p76slYXkILaMChT",
+   "assets": 1
+  },
+  {
+   "id": 864,
+   "name": "Google ads course",
+   "url": "https://drive.google.com/drive/folders/1r_gn4jbb6vDL9rnxsayNSINpfl7Z2NIm",
+   "status": "duplicate",
+   "duplicate_of": "title:google ads course",
+   "attempts": 0
+  },
+  {
+   "id": 865,
+   "name": "Email marketing course",
+   "url": "https://drive.google.com/drive/folders/14uOZdo9bHqSUYzaTrJYnWB1G36XWXtLf",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-14uOZdo9bHqSUYzaTrJYnWB1G36XWXtLf",
    "assets": 1
   }
  ]
