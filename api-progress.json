@@ -7561,10 +7561,10 @@
    "id": 884,
    "name": "Blender 3D Full Course By Shiekh Nafay 2024",
    "url": "https://drive.google.com/drive/folders/18WQbNqpbHRnJ-lC6qHL4DKukl7bpS_6m",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-18WQbNqpbHRnJ-lC6qHL4DKukl7bpS_6m",
-   "last_error": "incomplete_download (16/48 failed)"
+   "last_error": "incomplete_download (48/48 failed)"
   },
   {
    "id": 885,
@@ -7579,10 +7579,207 @@
    "id": 886,
    "name": "Basic to Advance 2d Adobe Animate Course",
    "url": "https://drive.google.com/drive/folders/12DVNsYWF3f_xpbOeo6lN7u6PrrU8cuIn",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-12DVNsYWF3f_xpbOeo6lN7u6PrrU8cuIn",
-   "last_error": "incomplete_download (22/31 failed)"
+   "last_error": "incomplete_download (31/31 failed)"
+  },
+  {
+   "id": 887,
+   "name": "PROFESSOR OF HOW 3D Course",
+   "url": "https://drive.google.com/drive/folders/1cORmxTbVYGutQ8inf7vBF5dbXrMqdTZk",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1cORmxTbVYGutQ8inf7vBF5dbXrMqdTZk",
+   "last_error": "incomplete_download (171/171 failed)"
+  },
+  {
+   "id": 888,
+   "name": "3D Animation Course in After Effects",
+   "url": "https://drive.google.com/drive/folders/15W5HZaCp2di4iwqINL9GJ1lqJLb1PCTt",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-15W5HZaCp2di4iwqINL9GJ1lqJLb1PCTt",
+   "last_error": "incomplete_download (1/1 failed)"
+  },
+  {
+   "id": 889,
+   "name": "The Complete WordPress Website Course",
+   "url": "https://drive.google.com/drive/folders/1PN1y6SzIn5Xb9LQyNsureQYMd5K7PzlN",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1PN1y6SzIn5Xb9LQyNsureQYMd5K7PzlN",
+   "last_error": "incomplete_download (392/392 failed)"
+  },
+  {
+   "id": 890,
+   "name": "Landing Page Course",
+   "url": "https://drive.google.com/drive/folders/1MbrLRaO-Df_YfvuGvKzhkP1DEwWzIt13",
+   "status": "duplicate",
+   "duplicate_of": "title:landing page course",
+   "attempts": 0
+  },
+  {
+   "id": 891,
+   "name": "E-commerce Website in Wordpress",
+   "url": "https://drive.google.com/drive/folders/16vqvq9Mr4-Vs8pXsVJqAjbUJdfXkAO1j",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-16vqvq9Mr4-Vs8pXsVJqAjbUJdfXkAO1j",
+   "last_error": "incomplete_download (1/1 failed)"
+  },
+  {
+   "id": 892,
+   "name": "Web Application Development",
+   "url": "https://drive.google.com/drive/folders/1Bpc3L8dzxQOdsSGG9HtOrsVU9otTr4NU",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1Bpc3L8dzxQOdsSGG9HtOrsVU9otTr4NU",
+   "last_error": "incomplete_download (1/1 failed)"
+  },
+  {
+   "id": 893,
+   "name": "Bootstrap Responsive Templates",
+   "url": "https://drive.google.com/drive/folders/1FGu_zLbJ8djYKoNIxisGQyi7kOiIm8VK",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1FGu_zLbJ8djYKoNIxisGQyi7kOiIm8VK",
+   "last_error": "incomplete_download (1/1 failed)"
+  },
+  {
+   "id": 894,
+   "name": "Social Media Easy Viral Methods",
+   "url": "https://drive.google.com/drive/folders/1z30WzB56V-7PV_wxD9Vd7clpD6-hiUIs",
+   "status": "duplicate",
+   "duplicate_of": "failed_drive:1z30WzB56V-7PV_wxD9Vd7clpD6-hiUIs",
+   "attempts": 0
+  },
+  {
+   "id": 895,
+   "name": "Learn HTML in one Video",
+   "url": "https://drive.google.com/drive/folders/1zp1bmEUpx0wHhf9GneykKrqmPc7upgYj",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1zp1bmEUpx0wHhf9GneykKrqmPc7upgYj",
+   "last_error": "incomplete_download (1/1 failed)"
+  },
+  {
+   "id": 896,
+   "name": "Wordpress Course",
+   "url": "https://drive.google.com/drive/folders/1NVBTOgyqqn7nAcFP7-ybX9M0zb-wgXh5",
+   "status": "duplicate",
+   "duplicate_of": "title:wordpress course",
+   "attempts": 0
+  },
+  {
+   "id": 897,
+   "name": "WordPress Theme Development with Bootstrap in Urdu Hindi",
+   "url": "https://drive.google.com/drive/folders/14cOa2LvYZdzuZUX4HeHAaf9S4RY1CmOI",
+   "status": "duplicate",
+   "duplicate_of": "title:wordpress theme development with bootstrap in urdu hindi",
+   "attempts": 0
+  },
+  {
+   "id": 898,
+   "name": "The Complete Web Developer Bootcamp - Beginner to Expert",
+   "url": "https://drive.google.com/drive/folders/1HJWOCuGaB_P2BA0ptu1ea87LAO2VBiU0",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1HJWOCuGaB_P2BA0ptu1ea87LAO2VBiU0",
+   "last_error": "incomplete_download (165/165 failed)"
+  },
+  {
+   "id": 899,
+   "name": "Ultimate Web Designer & Developer Course Build 23 Projects",
+   "url": "https://drive.google.com/drive/folders/1QOXkrcoOld3x5n8pOB073mp6qsX8Sib9",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1QOXkrcoOld3x5n8pOB073mp6qsX8Sib9",
+   "last_error": "incomplete_download (241/241 failed)"
+  },
+  {
+   "id": 900,
+   "name": "Delta _ Full Stack Web Development",
+   "url": "https://drive.google.com/drive/folders/1QWuQjePkb8vf4Pc-1yRqJxPMgr9fuCxZ",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1QWuQjePkb8vf4Pc-1yRqJxPMgr9fuCxZ",
+   "last_error": "incomplete_download (90/90 failed)"
+  },
+  {
+   "id": 901,
+   "name": "3D Animation Course in After Effects",
+   "url": "https://drive.google.com/drive/folders/15W5HZaCp2di4iwqINL9GJ1lqJLb1PCTt",
+   "status": "duplicate",
+   "duplicate_of": "in_batch",
+   "attempts": 0
+  },
+  {
+   "id": 902,
+   "name": "PROFESSOR OF HOW 3D Course",
+   "url": "https://drive.google.com/drive/folders/1cORmxTbVYGutQ8inf7vBF5dbXrMqdTZk",
+   "status": "duplicate",
+   "duplicate_of": "in_batch",
+   "attempts": 0
+  },
+  {
+   "id": 903,
+   "name": "Basic to Advance 2d Adobe Animate Course",
+   "url": "https://drive.google.com/drive/folders/12DVNsYWF3f_xpbOeo6lN7u6PrrU8cuIn",
+   "status": "duplicate",
+   "duplicate_of": "in_batch",
+   "attempts": 0
+  },
+  {
+   "id": 904,
+   "name": "Mobile 2d Animation Course",
+   "url": "https://drive.google.com/drive/folders/1kskFXBqgFyUTybrH-NiPYOypEsNbfUFE",
+   "status": "duplicate",
+   "duplicate_of": "drive:1kskFXBqgFyUTybrH-NiPYOypEsNbfUFE",
+   "attempts": 0
+  },
+  {
+   "id": 905,
+   "name": "Blender 3D Full Course By Shiekh Nafay 2024",
+   "url": "https://drive.google.com/drive/folders/18WQbNqpbHRnJ-lC6qHL4DKukl7bpS_6m",
+   "status": "duplicate",
+   "duplicate_of": "in_batch",
+   "attempts": 0
+  },
+  {
+   "id": 906,
+   "name": "Auto Cad (2D & 3D)",
+   "url": "https://drive.google.com/drive/folders/1JTEvDIrQxPZOxL1e2xVSwTbQhBapuM6n",
+   "status": "duplicate",
+   "duplicate_of": "drive:1JTEvDIrQxPZOxL1e2xVSwTbQhBapuM6n",
+   "attempts": 0
+  },
+  {
+   "id": 907,
+   "name": "TinyTapes Ultimate Editing Pack (",
+   "url": "https://drive.google.com/drive/folders/1HgDJoRk4UNdEceSmBlY-RtSi0XM5883V",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1HgDJoRk4UNdEceSmBlY-RtSi0XM5883V",
+   "last_error": "incomplete_download (14/14 failed)"
+  },
+  {
+   "id": 908,
+   "name": "19 GB Editing Assests",
+   "url": "https://drive.google.com/drive/folders/14XxVqedlALcFScxSE0UIfdHkBUWYuJ1s",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-14XxVqedlALcFScxSE0UIfdHkBUWYuJ1s",
+   "last_error": "drive_404_or_inaccessible: Processing file 1j-u6mhHYz7B_ShwrKozDxHF-g0MJH8JDMmdZSn-DLEs Leaked Passwords.pdf"
+  },
+  {
+   "id": 909,
+   "name": "The Ultimate Editing Pack Bundle ( Tiny Tapes) (",
+   "url": "https://drive.google.com/drive/folders/1O9pNvFJMphzvuIX5MgvDaftc9Y-wpF6Y",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1O9pNvFJMphzvuIX5MgvDaftc9Y-wpF6Y",
+   "last_error": "drive_404_or_inaccessible: Failed to retrieve folder contents for folder ID: 1O9pNvFJMphzvuIX5MgvDaftc9Y-wpF6Y (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq."
   }
  ]
 }
