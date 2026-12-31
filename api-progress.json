@@ -7936,19 +7936,144 @@
    "id": 927,
    "name": "Sales",
    "url": "https://drive.google.com/drive/folders/1BP0QedBmOrANzVAgSBV4BRnfZP1RQlV8",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1BP0QedBmOrANzVAgSBV4BRnfZP1RQlV8",
-   "last_error": "incomplete_download (9/12 failed)"
+   "last_error": "incomplete_download (12/12 failed)"
   },
   {
    "id": 928,
    "name": "Public Speaking",
    "url": "https://drive.google.com/drive/folders/1y7saiSqbTl3QyEbpIo6b1i_zrLl-NDiG",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1y7saiSqbTl3QyEbpIo6b1i_zrLl-NDiG",
-   "last_error": "incomplete_download (3/9 failed)"
+   "last_error": "incomplete_download (9/9 failed)"
+  },
+  {
+   "id": 929,
+   "name": "Marketing Mindset By Ashutosh Pratihast",
+   "url": "https://drive.google.com/drive/folders/1bbDoX7B49gaX2WmtNLiSq8Ci5jQHRkOs",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1bbDoX7B49gaX2WmtNLiSq8Ci5jQHRkOs",
+   "last_error": "incomplete_download (10/10 failed)"
+  },
+  {
+   "id": 930,
+   "name": "Shorts Videos preneur",
+   "url": "https://drive.google.com/drive/folders/1vnXZh6HpBV7PhDLvvA7q2rz7pCxG63dB",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1vnXZh6HpBV7PhDLvvA7q2rz7pCxG63dB",
+   "last_error": "incomplete_download (12/12 failed)"
+  },
+  {
+   "id": 931,
+   "name": "Wondershare Filmora Editing",
+   "url": "https://drive.google.com/drive/folders/1YhX4iByY0qaSekPYNc6mSsdMGIk32p4i",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1YhX4iByY0qaSekPYNc6mSsdMGIk32p4i",
+   "last_error": "incomplete_download (18/18 failed)"
+  },
+  {
+   "id": 932,
+   "name": "Zero to Hero Course",
+   "url": "https://drive.google.com/drive/folders/1uLmR0cN-ncgaxw2Eay2LAjrtFrVclSKD",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1uLmR0cN-ncgaxw2Eay2LAjrtFrVclSKD",
+   "last_error": "incomplete_download (10/10 failed)"
+  },
+  {
+   "id": 933,
+   "name": "Crypto",
+   "url": "https://drive.google.com/drive/folders/1z0ymD79p0ocpfx4y0hhOF7jgjyDS-UX2",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1z0ymD79p0ocpfx4y0hhOF7jgjyDS-UX2",
+   "last_error": "incomplete_download (181/186 failed)"
+  },
+  {
+   "id": 934,
+   "name": "Stocks",
+   "url": "https://drive.google.com/drive/folders/1lnShg4icEpb1lgCwnb6xI44n4-E-NlvB",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1lnShg4icEpb1lgCwnb6xI44n4-E-NlvB",
+   "last_error": "incomplete_download (36/36 failed)"
+  },
+  {
+   "id": 935,
+   "name": "Badar trader",
+   "url": "https://drive.google.com/drive/folders/1omAJB2vi8NUuxxTvKc4jEhL0L-Gve9ZZ",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1omAJB2vi8NUuxxTvKc4jEhL0L-Gve9ZZ",
+   "last_error": "incomplete_download (24/24 failed)"
+  },
+  {
+   "id": 936,
+   "name": "Forex Trading",
+   "url": "https://drive.google.com/drive/folders/1R0eKZgtxOlmNEae0y7YXNwRbJphWEj26",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1R0eKZgtxOlmNEae0y7YXNwRbJphWEj26",
+   "last_error": "incomplete_download (12/12 failed)"
+  },
+  {
+   "id": 937,
+   "name": "Trading Hub 4.0",
+   "url": "https://drive.google.com/drive/folders/1v49LubFb_qHpJOmjpZoyfhbULvPlqbz6",
+   "status": "duplicate",
+   "duplicate_of": "title:trading hub 4 0",
+   "attempts": 0
+  },
+  {
+   "id": 938,
+   "name": "Trading Busters - London Strategy 2024_",
+   "url": "https://drive.google.com/drive/folders/11Y7_mjki8qRtJ74YBeRmwHlcM3NG4sg5",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-11Y7_mjki8qRtJ74YBeRmwHlcM3NG4sg5",
+   "last_error": "incomplete_download (3/3 failed)"
+  },
+  {
+   "id": 939,
+   "name": "Tech Burner Master AI Prompting",
+   "url": "https://drive.google.com/drive/folders/1NLa_xON7wDVffnaC7_7i11FU3xohbkZ6",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1NLa_xON7wDVffnaC7_7i11FU3xohbkZ6",
+   "last_error": "incomplete_download (25/25 failed)"
+  },
+  {
+   "id": 940,
+   "name": "Deepfake Clone Yourself with AI Chat with Your Digital Twin",
+   "url": "https://drive.google.com/drive/folders/1lhyE99mj03j9D1mPKI1KblyCX2W64yNl",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1lhyE99mj03j9D1mPKI1KblyCX2W64yNl",
+   "last_error": "incomplete_download (21/21 failed)"
+  },
+  {
+   "id": 941,
+   "name": "Learn Rap From Raftaar",
+   "url": "https://drive.google.com/drive/folders/1VhVq3QJ7lvB6RZKClCKN0AwrFI0FYBYp",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1VhVq3QJ7lvB6RZKClCKN0AwrFI0FYBYp",
+   "last_error": "incomplete_download (18/19 failed)"
+  },
+  {
+   "id": 942,
+   "name": "WhatsApp Status Download",
+   "url": "https://drive.google.com/drive/folders/1XJKo1_KkMtnZoRGFzw6OmZW1HejVpE7P",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1XJKo1_KkMtnZoRGFzw6OmZW1HejVpE7P",
+   "last_error": "incomplete_download (1/1 failed)"
   }
  ]
 }
