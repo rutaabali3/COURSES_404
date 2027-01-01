@@ -8222,10 +8222,10 @@
    "id": 959,
    "name": "Billy Sticker - Agency On Fire Coaching",
    "url": "https://drive.google.com/drive/folders/1SIG1gEX8H1TVjuOTi4osdPVnvyb2N4o5",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1SIG1gEX8H1TVjuOTi4osdPVnvyb2N4o5",
-   "last_error": "incomplete_download (130/220 failed)"
+   "last_error": "incomplete_download (220/220 failed)"
   },
   {
    "id": 960,
@@ -8247,10 +8247,10 @@
    "id": 962,
    "name": "2024 Pre Activated Software",
    "url": "https://drive.google.com/drive/folders/1OPzfy8k_kPARDi5HK1gqCRr45Zfy4qQ4",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1OPzfy8k_kPARDi5HK1gqCRr45Zfy4qQ4",
-   "last_error": "incomplete_download (24/45 failed)"
+   "last_error": "incomplete_download (45/45 failed)"
   },
   {
    "id": 963,
@@ -8260,6 +8260,145 @@
    "status": "done",
    "tag": "drive-1PQCPN7AXfi_F7x_LtmYbhQD8iHb9r6Iy",
    "assets": 20
+  },
+  {
+   "id": 964,
+   "name": "Python Tutorial in Hindi - Great Learning",
+   "url": "https://drive.google.com/drive/folders/13TvXZ4jnUsASMy_FhjVPZ1zexpCoGucG",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-13TvXZ4jnUsASMy_FhjVPZ1zexpCoGucG",
+   "last_error": "incomplete_download (57/57 failed)"
+  },
+  {
+   "id": 965,
+   "name": "Apna College C++ DSA Course April 2024",
+   "url": "https://drive.google.com/drive/folders/1V4arjCPbukxX-aGjZADHGKIIFVw3y-DD",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1V4arjCPbukxX-aGjZADHGKIIFVw3y-DD",
+   "last_error": "incomplete_download (52/52 failed)"
+  },
+  {
+   "id": 966,
+   "name": "ALPHA CODING BATCH (3.0)",
+   "url": "https://drive.google.com/drive/folders/1YmwpsJR0b9nJ0mP1Wg2aOvnjkOjfoVMg",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1YmwpsJR0b9nJ0mP1Wg2aOvnjkOjfoVMg",
+   "last_error": "incomplete_download (150/150 failed)"
+  },
+  {
+   "id": 967,
+   "name": "Resources to Learn English",
+   "url": "https://drive.google.com/drive/folders/15DtIGAUAI_feb3kCrPH-skXPKm2yg5b1",
+   "attempts": 1,
+   "status": "failed",
+   "last_error": "worker_aborted_or_timed_out"
+  },
+  {
+   "id": 968,
+   "name": "UX UI DESIGN PROCESS AND PRINCIPLES",
+   "url": "https://drive.google.com/drive/folders/1FbScK5vxg9Q7yaLJODWvjnOSBPv3qzdb",
+   "status": "duplicate",
+   "duplicate_of": "title:ux ui design process and principles",
+   "attempts": 0
+  },
+  {
+   "id": 969,
+   "name": "Abdul Bari [All Courses]",
+   "url": "https://drive.google.com/drive/folders/14Yhezi9U-4pX0te0v38GHlRHPz5Cft6K",
+   "attempts": 1,
+   "status": "failed",
+   "last_error": "worker_aborted_or_timed_out"
+  },
+  {
+   "id": 970,
+   "name": "Adobe Photo Shop Course By Al Suffa Online",
+   "url": "https://drive.google.com/drive/folders/1E9Oy3qZcxaJSel6IYm2HVLzlIRrgFgVj",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1E9Oy3qZcxaJSel6IYm2HVLzlIRrgFgVj",
+   "assets": 32
+  },
+  {
+   "id": 971,
+   "name": "Adsense Instant Indexing Method",
+   "url": "https://drive.google.com/drive/folders/1xB3suwQkmXtZAzS-GnRKbqpRrgIMq4gR",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1xB3suwQkmXtZAzS-GnRKbqpRrgIMq4gR",
+   "last_error": "incomplete_download (1/2 failed)"
+  },
+  {
+   "id": 972,
+   "name": "Cyber Sec And Hacking Course",
+   "url": "https://drive.google.com/drive/folders/1z30WzB56V-7PV_wxD9Vd7clpD6-hiUIs",
+   "status": "duplicate",
+   "duplicate_of": "failed_drive:1z30WzB56V-7PV_wxD9Vd7clpD6-hiUIs",
+   "attempts": 0
+  },
+  {
+   "id": 973,
+   "name": "Advanced Public Speaking Course",
+   "url": "https://drive.google.com/drive/folders/1Se7z2Td3WTwDfEQbodsxVNKnYKbiGj2T",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1Se7z2Td3WTwDfEQbodsxVNKnYKbiGj2T",
+   "last_error": "incomplete_download (2/11 failed)"
+  },
+  {
+   "id": 974,
+   "name": "Al Nafay Python",
+   "url": "https://drive.google.com/drive/folders/1W7G0GDz6v3OzQ939yAH55aWZOCxbrZXT",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1W7G0GDz6v3OzQ939yAH55aWZOCxbrZXT",
+   "assets": 14
+  },
+  {
+   "id": 975,
+   "name": "Aleena Raees Spoken English 2024",
+   "url": "https://drive.google.com/drive/folders/11DdsCPI1nkvH5teJIVzPFFNOd_5DU76j",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-11DdsCPI1nkvH5teJIVzPFFNOd_5DU76j",
+   "assets": 18
+  },
+  {
+   "id": 976,
+   "name": "Amazon Business From Pakistan",
+   "url": "https://drive.google.com/drive/folders/1WhDzjUh62ry94NDPWaXJyH3QP1cTlJps",
+   "status": "duplicate",
+   "duplicate_of": "title:amazon business from pakistan",
+   "attempts": 0
+  },
+  {
+   "id": 977,
+   "name": "AMAZON FBA GLOBAL SELLING COURSE",
+   "url": "https://drive.google.com/drive/folders/1FTVRNkElyfl9ttc-Ahb-ru5kh-AhWsuQ",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1FTVRNkElyfl9ttc-Ahb-ru5kh-AhWsuQ",
+   "last_error": "incomplete_download (57/57 failed)"
+  },
+  {
+   "id": 978,
+   "name": "Anas Ali Shopify (Price_30k PKR)",
+   "url": "https://drive.google.com/drive/folders/1LoHyfynsfv77KuYqnZgrdAZAEZKJHm6c",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1LoHyfynsfv77KuYqnZgrdAZAEZKJHm6c",
+   "assets": 14
+  },
+  {
+   "id": 979,
+   "name": "Best Books For Data Scientists",
+   "url": "https://drive.google.com/drive/folders/1lLH_9vdWxwtPfACzYLP7uycJynDpO3xM",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1lLH_9vdWxwtPfACzYLP7uycJynDpO3xM",
+   "last_error": "no_videos_found"
   }
  ]
 }
