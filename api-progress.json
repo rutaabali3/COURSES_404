@@ -8265,36 +8265,37 @@
    "id": 964,
    "name": "Python Tutorial in Hindi - Great Learning",
    "url": "https://drive.google.com/drive/folders/13TvXZ4jnUsASMy_FhjVPZ1zexpCoGucG",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-13TvXZ4jnUsASMy_FhjVPZ1zexpCoGucG",
-   "last_error": "incomplete_download (57/57 failed)"
+   "assets": 42
   },
   {
    "id": 965,
    "name": "Apna College C++ DSA Course April 2024",
    "url": "https://drive.google.com/drive/folders/1V4arjCPbukxX-aGjZADHGKIIFVw3y-DD",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1V4arjCPbukxX-aGjZADHGKIIFVw3y-DD",
-   "last_error": "incomplete_download (52/52 failed)"
+   "assets": 40
   },
   {
    "id": 966,
    "name": "ALPHA CODING BATCH (3.0)",
    "url": "https://drive.google.com/drive/folders/1YmwpsJR0b9nJ0mP1Wg2aOvnjkOjfoVMg",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1YmwpsJR0b9nJ0mP1Wg2aOvnjkOjfoVMg",
-   "last_error": "incomplete_download (150/150 failed)"
+   "assets": 122
   },
   {
    "id": 967,
    "name": "Resources to Learn English",
    "url": "https://drive.google.com/drive/folders/15DtIGAUAI_feb3kCrPH-skXPKm2yg5b1",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
-   "last_error": "worker_aborted_or_timed_out"
+   "last_error": "incomplete_download (20/3266 failed)",
+   "tag": "drive-15DtIGAUAI_feb3kCrPH-skXPKm2yg5b1"
   },
   {
    "id": 968,
@@ -8308,7 +8309,7 @@
    "id": 969,
    "name": "Abdul Bari [All Courses]",
    "url": "https://drive.google.com/drive/folders/14Yhezi9U-4pX0te0v38GHlRHPz5Cft6K",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "last_error": "worker_aborted_or_timed_out"
   },
@@ -8325,10 +8326,10 @@
    "id": 971,
    "name": "Adsense Instant Indexing Method",
    "url": "https://drive.google.com/drive/folders/1xB3suwQkmXtZAzS-GnRKbqpRrgIMq4gR",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1xB3suwQkmXtZAzS-GnRKbqpRrgIMq4gR",
-   "last_error": "incomplete_download (1/2 failed)"
+   "last_error": "incomplete_download (2/2 failed)"
   },
   {
    "id": 972,
@@ -8342,10 +8343,10 @@
    "id": 973,
    "name": "Advanced Public Speaking Course",
    "url": "https://drive.google.com/drive/folders/1Se7z2Td3WTwDfEQbodsxVNKnYKbiGj2T",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1Se7z2Td3WTwDfEQbodsxVNKnYKbiGj2T",
-   "last_error": "incomplete_download (2/11 failed)"
+   "last_error": "incomplete_download (11/11 failed)"
   },
   {
    "id": 974,
@@ -8377,7 +8378,7 @@
    "id": 977,
    "name": "AMAZON FBA GLOBAL SELLING COURSE",
    "url": "https://drive.google.com/drive/folders/1FTVRNkElyfl9ttc-Ahb-ru5kh-AhWsuQ",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1FTVRNkElyfl9ttc-Ahb-ru5kh-AhWsuQ",
    "last_error": "incomplete_download (57/57 failed)"
@@ -8395,10 +8396,64 @@
    "id": 979,
    "name": "Best Books For Data Scientists",
    "url": "https://drive.google.com/drive/folders/1lLH_9vdWxwtPfACzYLP7uycJynDpO3xM",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1lLH_9vdWxwtPfACzYLP7uycJynDpO3xM",
-   "last_error": "no_videos_found"
+   "last_error": "no_videos_found_in_listing"
+  },
+  {
+   "id": 980,
+   "name": "𝘼𝙣𝙙𝙧𝙚𝙬 𝙏𝙖𝙩𝙚 - 𝙄𝙧𝙤𝙣 𝙈𝙞𝙣𝙙",
+   "url": "https://drive.google.com/drive/folders/1jnguDMlOX8kmlZmK-3-b5uWX-LwigBbX",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1jnguDMlOX8kmlZmK-3-b5uWX-LwigBbX",
+   "last_error": "incomplete_download (5/5 failed)"
+  },
+  {
+   "id": 981,
+   "name": "All Premium Apps",
+   "url": "https://drive.google.com/drive/folders/1Kco-z0f-cxKykKbazU1B_u5EWN6kmsWY",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1Kco-z0f-cxKykKbazU1B_u5EWN6kmsWY",
+   "last_error": "incomplete_download (7/7 failed)"
+  },
+  {
+   "id": 982,
+   "name": "Canva course",
+   "url": "https://drive.google.com/drive/folders/1zA5TK-sXXXQ-bWD9_-6OExtuDLstrwJV",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1zA5TK-sXXXQ-bWD9_-6OExtuDLstrwJV",
+   "last_error": "incomplete_download (1/1 failed)"
+  },
+  {
+   "id": 983,
+   "name": "Choose Your Enemies Wisely",
+   "url": "https://drive.google.com/drive/folders/18PP3l4kbsoiXNnR5MVA_MHMlrylx53Wk",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-18PP3l4kbsoiXNnR5MVA_MHMlrylx53Wk",
+   "last_error": "no_videos_found_in_listing"
+  },
+  {
+   "id": 984,
+   "name": "Fiverr Course By Soban Tariq",
+   "url": "https://drive.google.com/drive/folders/1SF900tGC9rNz_wyn-TWdUvvKK_PgqlJI",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1SF900tGC9rNz_wyn-TWdUvvKK_PgqlJI",
+   "last_error": "incomplete_download (29/29 failed)"
+  },
+  {
+   "id": 985,
+   "name": "How To Create Islamic Videos",
+   "url": "https://drive.google.com/drive/folders/1jytcDwOxVlDoDXwAKaGnaUSveDq-peeb",
+   "attempts": 1,
+   "status": "failed",
+   "tag": "drive-1jytcDwOxVlDoDXwAKaGnaUSveDq-peeb",
+   "last_error": "incomplete_download (1/1 failed)"
   }
  ]
 }
