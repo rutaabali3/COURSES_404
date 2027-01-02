@@ -8405,55 +8405,144 @@
    "id": 980,
    "name": "𝘼𝙣𝙙𝙧𝙚𝙬 𝙏𝙖𝙩𝙚 - 𝙄𝙧𝙤𝙣 𝙈𝙞𝙣𝙙",
    "url": "https://drive.google.com/drive/folders/1jnguDMlOX8kmlZmK-3-b5uWX-LwigBbX",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1jnguDMlOX8kmlZmK-3-b5uWX-LwigBbX",
-   "last_error": "incomplete_download (5/5 failed)"
+   "assets": 5
   },
   {
    "id": 981,
    "name": "All Premium Apps",
    "url": "https://drive.google.com/drive/folders/1Kco-z0f-cxKykKbazU1B_u5EWN6kmsWY",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-1Kco-z0f-cxKykKbazU1B_u5EWN6kmsWY",
-   "last_error": "incomplete_download (7/7 failed)"
+   "last_error": "no_videos_found"
   },
   {
    "id": 982,
    "name": "Canva course",
    "url": "https://drive.google.com/drive/folders/1zA5TK-sXXXQ-bWD9_-6OExtuDLstrwJV",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1zA5TK-sXXXQ-bWD9_-6OExtuDLstrwJV",
-   "last_error": "incomplete_download (1/1 failed)"
+   "assets": 1
   },
   {
    "id": 983,
    "name": "Choose Your Enemies Wisely",
    "url": "https://drive.google.com/drive/folders/18PP3l4kbsoiXNnR5MVA_MHMlrylx53Wk",
-   "attempts": 1,
+   "attempts": 2,
    "status": "failed",
    "tag": "drive-18PP3l4kbsoiXNnR5MVA_MHMlrylx53Wk",
-   "last_error": "no_videos_found_in_listing"
+   "last_error": "no_videos_found"
   },
   {
    "id": 984,
    "name": "Fiverr Course By Soban Tariq",
    "url": "https://drive.google.com/drive/folders/1SF900tGC9rNz_wyn-TWdUvvKK_PgqlJI",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1SF900tGC9rNz_wyn-TWdUvvKK_PgqlJI",
-   "last_error": "incomplete_download (29/29 failed)"
+   "assets": 29
   },
   {
    "id": 985,
    "name": "How To Create Islamic Videos",
    "url": "https://drive.google.com/drive/folders/1jytcDwOxVlDoDXwAKaGnaUSveDq-peeb",
-   "attempts": 1,
-   "status": "failed",
+   "attempts": 2,
+   "status": "done",
    "tag": "drive-1jytcDwOxVlDoDXwAKaGnaUSveDq-peeb",
-   "last_error": "incomplete_download (1/1 failed)"
+   "assets": 1
+  },
+  {
+   "id": 986,
+   "name": "Motion Design School - Rigging and Animation in Maya",
+   "url": "https://drive.google.com/drive/folders/1ym9fF8_Ixj2n2ooGPqI6Op1-0KjD64ot",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1ym9fF8_Ixj2n2ooGPqI6Op1-0KjD64ot",
+   "assets": 10
+  },
+  {
+   "id": 987,
+   "name": "YouTube Shorts Mastery Course By Kashif Majeed",
+   "url": "https://drive.google.com/drive/folders/1TjDA1p2l0EFTojBacAi_jx8o1thzfNbd",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1TjDA1p2l0EFTojBacAi_jx8o1thzfNbd",
+   "assets": 1
+  },
+  {
+   "id": 988,
+   "name": "AMAZON AFFILIATE MARKETING",
+   "url": "https://drive.google.com/drive/folders/1ZO4zVqOahgGXvT0xMboAHy2QO1r8fopV",
+   "status": "duplicate",
+   "duplicate_of": "title:amazon affiliate marketing",
+   "attempts": 0
+  },
+  {
+   "id": 989,
+   "name": "WordPress Theme Development with Bootstrap",
+   "url": "https://drive.google.com/drive/folders/1B8tAUbu1Wu6Nm66E0-bW4s_zk0MxYKzT",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1B8tAUbu1Wu6Nm66E0-bW4s_zk0MxYKzT",
+   "assets": 23
+  },
+  {
+   "id": 990,
+   "name": "wi-fi-hacking-with-kali",
+   "url": "https://drive.google.com/drive/folders/1KeQsoBncUKUsX9gyNh5muDGBqC7rFTxR",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1KeQsoBncUKUsX9gyNh5muDGBqC7rFTxR",
+   "assets": 23
+  },
+  {
+   "id": 991,
+   "name": "The Complete Web Developer Bootcamp - Beginner to Expert",
+   "url": "https://drive.google.com/drive/folders/1Zn3UDGQ2jbkQRql6vqViTJeqaz9cIfZy",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1Zn3UDGQ2jbkQRql6vqViTJeqaz9cIfZy",
+   "assets": 166
+  },
+  {
+   "id": 992,
+   "name": "The Best Software Testing Training You Will Ever Get",
+   "url": "https://drive.google.com/drive/folders/1Fte6Q1CLtShg9-nHkKJPsnlwogmrKMa7",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1Fte6Q1CLtShg9-nHkKJPsnlwogmrKMa7",
+   "assets": 16
+  },
+  {
+   "id": 993,
+   "name": "Ultimate Web Designer & Developer Course Build 23 Projects",
+   "url": "https://drive.google.com/drive/folders/157akhCJjyV1_sywtIbemCBniR3ZMSFXy",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-157akhCJjyV1_sywtIbemCBniR3ZMSFXy",
+   "assets": 241
+  },
+  {
+   "id": 994,
+   "name": "video-course-c-from-beginner-to-expert",
+   "url": "https://drive.google.com/drive/folders/1HO7_-Kj4jt0Y0wcOgmjwY3drG2GjaNYU",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1HO7_-Kj4jt0Y0wcOgmjwY3drG2GjaNYU",
+   "assets": 52
+  },
+  {
+   "id": 995,
+   "name": "the-complete-android-developer-course Build 14 Apps",
+   "url": "https://drive.google.com/drive/folders/1bbK8B_X_0RNEx4emKrdDQ8S3MTI8ngv3",
+   "attempts": 1,
+   "status": "done",
+   "tag": "drive-1bbK8B_X_0RNEx4emKrdDQ8S3MTI8ngv3",
+   "assets": 129
   }
  ]
 }
